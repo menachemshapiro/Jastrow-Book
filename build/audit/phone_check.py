@@ -40,7 +40,7 @@ main{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px
 .cfm{font-size:14px;color:#1d4f9c;font-weight:600;flex-basis:100%}
 .btns button.cfmok{background:#2f6fd0;color:#fff;border-color:#2f6fd0;font-weight:600}
 .more{margin-top:10px;border-top:1px dashed #ddd;padding-top:8px}
-.core .btns .note{flex:1 1 80px;min-width:70px;width:auto;box-sizing:border-box;margin:0;font-size:14px;padding:6px;transition:flex-basis .15s}
+.core .btns .note{flex:1 1 80px;min-width:70px;width:auto;box-sizing:border-box;margin:0;font-size:16px;padding:6px;transition:flex-basis .15s}
 .core .btns .note:focus,.core .btns .note.has{flex-basis:260px}
 #slidetip{font-size:13px;color:#666;line-height:1.4;margin-top:10px}
 #slide.fit1 .core .txt,#slide.fit1 .core .prev{font-size:18px;line-height:1.35}#slide.fit1 .core .txt [lang=he]{font-size:20px}
@@ -58,6 +58,8 @@ main{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px
 #slide.fit4 .core .flag,#slide.fit4 .core .agree,#slide.fit4 .core .miss{font-size:10px;margin:0;padding:0 3px}
 #slide.fit4 .zin{gap:0}#slide.fit4 #slidecard .card{padding:3px 6px}#slide.fit4 .core .btns{margin-top:2px}#slide.fit4 .core .btns button{padding:5px 10px;font-size:14px}
 #slide.fit4 .core .scan{max-height:46px;width:auto;max-width:100%}
+.rd.mg b{width:auto!important;margin-right:6px}.rd.mg{border-top:1px solid #eee}
+#slide.fit5 .core .rd:not([data-rd=kraken_b1]):not([data-rd=kraken_r6]):not([data-rd=tess_trained]):not([data-rd=tess_r6]):not([data-rd=greek_ocr]){display:none}
 #railtab{display:none}
 @media (orientation:landscape) and (max-height:600px){
  header{position:fixed;top:0;bottom:0;left:0;width:240px;box-sizing:border-box;flex-direction:column;align-items:stretch;flex-wrap:nowrap;gap:12px;overflow:auto;
@@ -80,17 +82,19 @@ main{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px
 @media (max-width:640px){
  header{gap:8px;padding-block:6px}
  header b{display:none}
+ header nav{flex-wrap:wrap;gap:2px 8px;min-width:0;max-width:100%} header select{max-width:100%}
+ header nav label{font-size:13px!important} header nav label input{width:16px!important;height:16px!important;margin:0}
  .card{padding:8px 10px;margin:10px 0}
  .txt,.prev{font-size:19px}.txt [lang=he]{font-size:21px}
  .btns button{font-size:15px;padding:9px 14px}
- .note{width:100%;font-size:15px;padding:6px}
+ .note{width:100%;font-size:16px;padding:6px}
  .edit{font-size:18px}
  .rd b{width:72px}
  .intro{font-size:13px}
 }
 """
 
-HEADER_TOOLS = ('<input id="goto" type="text" inputmode="numeric" placeholder="Go to page:line" aria-label="Go to a line (page:line, as Claude names them)" style="width:9.5em;font-size:14px;padding:3px 6px">'
+HEADER_TOOLS = ('<input id="goto" type="text" inputmode="numeric" placeholder="Go to page:line" aria-label="Go to a line (page:line, as Claude names them)" style="width:9.5em;font-size:16px;padding:3px 6px">'
                 '<button id="ssbtn" type="button">One at a time</button>'
                 '<span id="sync">loading…</span><button id="dbgbtn" type="button">Debug</button>')
 
@@ -131,7 +135,7 @@ function structure(){const c=el("slidecard").querySelector(".card[data-id]"); if
   btns.insertAdjacentHTML("beforeend",NAV); const rest=[];
   const more=document.createElement("div"); more.className="more"; more.append(...rest);
   if(note){note.classList.toggle("has",!!note.value)}
-  c.append(core,more); const im=core.querySelector("img"); if(im) im.loading="eager"; applyZ(); fill()}
+  c.append(core,more); const im=core.querySelector("img"); if(im){im.loading="eager"; im.addEventListener("load",()=>{if(SS.on&&im.isConnected) center("scan loaded")})} applyZ(); fill()}
 function fill(){const n=SS.list.length, marked=SS.list.filter(c=>M[c]&&M[c].status).length;
   el("where").textContent=(SS.i<n?"Line "+(SS.i+1)+" of "+n:"End of "+n);
   document.querySelectorAll("#slidecard [data-ss=back]").forEach(b=>b.disabled=SS.i==0);
@@ -143,8 +147,9 @@ new MutationObserver(mirror).observe(el("sync"),{childList:true,characterData:tr
 function hdrH(){return LAND.matches?0:document.querySelector("header").getBoundingClientRect().height}
 function center(tag){const core=document.querySelector("#slidecard .core"); if(!core) return;
   const im=core.querySelector("img"), go=()=>{const h=hdrH(), avail=innerHeight-h, sl=el("slide");
-    for(fitLevel=0;fitLevel<=4;fitLevel++){sl.className="fit"+fitLevel; if(core.getBoundingClientRect().height<=avail-4) break}
-    if(fitLevel>4) fitLevel=4; sl.className="fit"+fitLevel;
+    const fc=k=>"fit"+k+(k==5?" fit4":"");   // step 5 (29 Nov): step 4, and only the old and new kraken and Tesseract readers
+    for(fitLevel=0;fitLevel<=5;fitLevel++){sl.className=fc(fitLevel); if(core.getBoundingClientRect().height<=avail-4) break}
+    if(fitLevel>5) fitLevel=5; sl.className=fc(fitLevel);
     const r=core.getBoundingClientRect();
     scrollTo(0,Math.max(0,scrollY+r.top-h-Math.max(0,(avail-r.height)/2)));
     requestAnimationFrame(()=>report(tag,false))};
@@ -224,12 +229,18 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-ss]");
   if(document.body.classList.contains("railopen")&&!e.target.closest("header")) document.body.classList.remove("railopen")});
 el("ssbtn").onclick=()=>mode(!SS.on);
 el("dbglayout").onclick=()=>report("check",true);
+if(document.fonts&&document.fonts.addEventListener) document.fonts.addEventListener("loadingdone",()=>{if(SS.on&&!(document.activeElement&&/INPUT|TEXTAREA/.test(document.activeElement.tagName))) center("font loaded")});
 window.recenter=()=>{if(SS.on) center("images loaded")};
 let rt; addEventListener("resize",()=>{clearTimeout(rt); rt=setTimeout(()=>{
   if(!LAND.matches) document.body.classList.remove("railopen");
   const a=document.activeElement; if(!SS.on) return; if(a&&(a.tagName=="INPUT"||a.tagName=="SELECT")) return report("after resize (typing, not moved)",true);
   center("after resize"); setTimeout(()=>report("after resize",true),400)},300)});
 tabCount(); mirror();
+// after a note or an edit box loses focus (the keyboard closes): undo any zoom the phone applied and bring the whole card back into view
+addEventListener("focusout",e=>{const t=e.target; if(!t||!t.matches||!t.matches(".note,.edit,#goto")) return;
+  setTimeout(()=>{const a=document.activeElement; if(a&&a.matches&&a.matches("input,select,textarea")) return;
+    resetZoom(); if(SS.on) center("after typing");
+    setTimeout(()=>{if(zoom()>1.02) resetZoom(); if(SS.on) center("after typing, again")},500)},350)});
 if(SS.on) mode(true);
 })();
 </script>"""
@@ -318,7 +329,7 @@ USE_JS = r"""document.addEventListener("click",e=>{const b=e.target.closest("but
   const t=rd=="greek"?(GREEK[r.page+":"+r.rank]||{}).t:r.readers[rd]; if(!t||!t.trim()) return;
   startEdit(el); const inp=el.querySelector(".edit"); inp.value=lrmText(t.trim()); showPrev(el); inp.dispatchEvent(new Event("change",{bubbles:true}))});
 """
-GREEK_JS = """greekHTML=r=>{const g=GREEK[r.page+":"+r.rank]; if(!g) return ""; return '<div class="rd"><b>Greek OCR</b><span>'+esc(g.t)+'</span><button class="use" data-use="greek" title="use this reading as the line\\'s text">Use</button></div>'+(g.n&&g.n.length?'<div class="miss">'+g.n.map(esc).join("; ")+'</div>':"")}"""
+GREEK_JS = """greekHTML=r=>{const g=GREEK[r.page+":"+r.rank]; if(!g) return ""; return '<div class="rd" data-rd="greek_ocr"><b>Greek OCR</b><span>'+esc(g.t)+'</span><button class="use" data-use="greek" title="use this reading as the line\\'s text">Use</button></div>'+(g.n&&g.n.length?'<div class="miss">'+g.n.map(esc).join("; ")+'</div>':"")}"""
 
 
 def use_buttons(src):
@@ -354,6 +365,7 @@ def build(run, out, pages_=None, src=None, title=None, view_js=""):
     # (check pages built before 9 Nov; linereview has it since)
     src = src.replace('| *\\u2026 *|', '| *\\u2026 *| *[.\\u2026](?: ?[.\\u2026])+ *|', 1)
     src = use_buttons(src)
+    src = src.replace(".note{font-size:13px;width:240px}", ".note{font-size:16px;width:240px}", 1)   # 16px: no zoom on iOS
     src = src.replace("</style></head><body>", CSS_EXTRA + "</style>\n" + PRE_JS, 1)
     src = re.sub(r"</body></html>\s*$", "", src)
     # header: Export / Import give way to the save status (downloads are blocked in the viewer; Claude reads the marks)
@@ -398,6 +410,36 @@ def build(run, out, pages_=None, src=None, title=None, view_js=""):
 
 
 VIEW_JS = r"""
+// "no nikud only" (26 Nov): in any section, hide the lines whose text has vowel points; unticked, every line is back
+const NK=/[\u05b0-\u05bd\u05bf\u05c1\u05c2\u05c4\u05c5\u05c7]/, nkbox=document.getElementById("nonk");
+nkbox.checked=LS.get(KEY+"-nonk")=="1";
+function nkText(r){const m=M[id(r)]; return m&&m.text!=null?m.text:r.site}
+// "English only" (26 Nov): only lines with no Hebrew and no Greek letters at all
+const NONEN=/[\u0590-\u05ff\ufb1d-\ufb4f\u0370-\u03ff\u1f00-\u1fff]/, enbox=document.getElementById("enonly");
+enbox.checked=LS.get(KEY+"-enonly")=="1";
+// "kraken changed" / "Tesseract changed" (29 Nov): only lines where that r6 reader reads otherwise than the old one
+const kcbox=document.getElementById("kchg"), tcbox=document.getElementById("tchg");
+for(const [b,k,n] of [[kcbox,"-kchg","kraken changed"],[tcbox,"-tchg","Tesseract changed"]]){b.checked=LS.get(KEY+k)=="1";
+  b.onchange=()=>{LS.set(KEY+k,b.checked?"1":"0"); start=0; dlog("",n+": "+(b.checked?"on":"off")); render()}}
+function nkOk(r){const t=nkText(r); return (!kcbox.checked||r.kc)&&(!tcbox.checked||r.tc)&&(!nkbox.checked||!NK.test(t))&&(!enbox.checked||!NONEN.test(t))}
+enbox.onchange=()=>{LS.set(KEY+"-enonly",enbox.checked?"1":"0"); start=0; dlog("","English only: "+(enbox.checked?"on":"off")); render()};
+nkbox.onchange=()=>{LS.set(KEY+"-nonk",nkbox.checked?"1":"0"); start=0; dlog("","no nikud only: "+(nkbox.checked?"on":"off")); render()};
+// "merge same" (29 Nov): readers whose reading is exactly the same (letters, points, punctuation; only spacing and
+// direction marks aside) in one row, the reading most readers share first; the Greek OCR keeps its own row
+const mgbox=document.getElementById("merge"); mgbox.checked=LS.get(KEY+"-merge")=="1";
+const RDN={tesseract:["Tess","stock"],pdf:["PDF",""],kraken:["Kraken","stock"],kraken_b1:["Kraken","old"],kraken_r6:["Kraken","r6"],tess_trained:["Tess","old"],tess_r6:["Tess","r6"],gemini:["Gemini",""],vision:["Vision",""]};
+const RDKEY=t=>t.normalize("NFC").replace(/[\u2066-\u2069\u200e\u200f]/g,"").replace(/\s+/g," ").trim(), RDKEEP=["kraken_b1","kraken_r6","tess_trained","tess_r6"];
+function rdGroups(r,rds){const g=new Map(); for(const rd of rds){const t=r.readers[rd]; if(!t||!t.trim()) continue; const k=RDKEY(t); g.has(k)?g.get(k).push(rd):g.set(k,[rd])}
+  return [...g.values()].sort((a,b)=>b.length-a.length)}
+let RDG={};
+function rdOrder(r,rds){if(!mgbox.checked) return rds; RDG={};
+  // a group is shown by one member: one the smallest text step keeps, else not stock kraken (its Hebrew isn't marked)
+  return rdGroups(r,rds).map(g=>{const k=g.find(x=>RDKEEP.includes(x))||g.find(x=>x!="kraken")||g[0]; RDG[k]=g; return k})}
+const rdLabel=g=>{const f=new Map(); for(const rd of g){const [a,b]=RDN[rd]; if(!f.has(a)) f.set(a,[]); if(b) f.get(a).push(b)} return [...f].map(([a,b])=>a+(b.length?" "+b.join("+"):"")).join(" · ")};
+const _readerHTML=readerHTML; readerHTML=function(r,rd){const h=_readerHTML(r,rd); if(!h||!mgbox.checked||!RDG[rd]) return h;
+  return h.replace('<div class="rd"','<div class="rd mg"').replace("<b>"+rd+"</b>","<b>"+rdLabel(RDG[rd])+(RDG[rd].length>1?" ("+RDG[rd].length+")":"")+"</b>")};
+mgbox.onchange=()=>{LS.set(KEY+"-merge",mgbox.checked?"1":"0"); dlog("","merge same: "+(mgbox.checked?"on":"off")); const c=document.querySelector("#slidecard .card[data-id]"), k=c&&c.dataset.id;
+  render(); if(k&&window.ssGoto) window.ssGoto(k)};
 const BLANK="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==";
 const VIEWS=__VIEWS__;
 const IDX=new Map(L.map(r=>[id(r),r])); rec=cid=>IDX.get(cid);
@@ -406,7 +448,7 @@ const vtest=v=>r=>v.ids?IDS[v.id].has(id(r)):v.hard?r.hard>0:(!r.xv&&r.run==v.ru
 let VIEW=(()=>{const v=LS.get(KEY+"-view"); return VIEWS.some(x=>x.id==v)?v:VIEWS[0].id})();
 function curView(){return VIEWS.find(x=>x.id==VIEW)}
 function inView(r){return vtest(curView())(r)}
-const _visible=visible; visible=function(){let V=_visible().filter(inView); if(curView().hard) V=V.slice().sort((a,b)=>b.hard-a.hard); else if(curView().ids) V=V.slice().sort((a,b)=>(+a.page-+b.page)||(a.rank-b.rank)); return V};
+const _visible=visible; visible=function(){let V=_visible().filter(inView).filter(nkOk); if(curView().hard) V=V.slice().sort((a,b)=>b.hard-a.hard); else if(curView().ids) V=V.slice().sort((a,b)=>(+a.page-+b.page)||(a.rank-b.rank)); return V};
 const LOADED={};
 let GOOD=null;   // the address form that worked, kept for the other files
 async function getJSON(f){
@@ -442,7 +484,7 @@ function gotoLine(q){q=(q||"").trim().replace(/\s+/g,"").replace(/[.,;\/-]/g,":"
   if(!r){dlog("w","go to "+q+": no such line on this page"); alert("No line "+q+" on this page (page:line, e.g. 8:35)"); return}
   const v=vtest(curView())(r)?curView():VIEWS.find(x=>vtest(x)(r));
   if(v.id!=VIEW){VIEW=v.id; LS.set(KEY+"-view",VIEW); start=0; loadImgs()}
-  const f=document.getElementById("filter"); if(!visible().includes(r)) f.value="all";
+  const f=document.getElementById("filter"); if(!visible().includes(r)) f.value="all"; if(!visible().includes(r)&&nkbox.checked){nkbox.checked=false; LS.set(KEY+"-nonk","0")} if(!visible().includes(r)&&enbox.checked){enbox.checked=false; LS.set(KEY+"-enonly","0")} if(!visible().includes(r)){kcbox.checked=tcbox.checked=false; LS.set(KEY+"-kchg","0"); LS.set(KEY+"-tchg","0")}
   const V=visible(); start=Math.floor(Math.max(0,V.indexOf(r))/20)*20; render(); viewOpts();
   dlog("","go to "+q+" (view "+VIEW+")");
   if(!(window.ssGoto&&window.ssGoto(q))){const c=document.querySelector('.card[data-id="'+q+'"]'); if(c) c.scrollIntoView({block:"center"})}}
@@ -453,6 +495,41 @@ if(gbox) gbox.addEventListener("change",()=>gotoLine(gbox.value));
 
 
 TESS_VIEWS = os.path.join(paths.WORK, "audit", "lines", "phone", "tess_views.json")
+R6_CHANGED = os.path.join(paths.WORK, "audit", "lines", "phone", "r6_changed.json")
+
+
+def add_r6(L):
+    """29 Nov: on every card both r6 readings (and the old trained Tesseract's, where the card lacked it), and kc / tc:
+    the new kraken / Tesseract reads the line otherwise than the old one (kraken_prep.same_reading: vowel points,
+    spacing and the order of the Hebrew words don't count). The card's text and flags and the old readers' marks stay;
+    the new readers' differences are added to sitew, so "readers disagree" counts them."""
+    import kraken_prep as KP, linereview as LR, tess_lines as TL
+    pg, n, same = {}, {"kc": 0, "tc": 0, "both": 0, "nocmp": 0}, KP.same_reading
+    for r in L:
+        p = r["page"]
+        if p not in pg:
+            d = os.path.join(TL.PAGES, "p%04d" % int(p))
+            pg[p] = ({k["id"]: k["kraken"] for k in LR.kraken_lines(os.path.join(d, "kraken_r6.xml"))},
+                     *(json.load(open(os.path.join(d, f)))["lines"] for f in ("tess_line.json", "tess_line_r6.json")))
+        kr, to, tn = ((m.get(r["kid"]) or "") for m in pg[p])
+        ko = r["readers"].get("kraken_b1") or ""
+        r["kc"] = int(bool(ko.strip() and kr.strip()) and not same(ko, kr))
+        r["tc"] = int(bool(to.strip() and tn.strip()) and not same(TL.word_logical(to), TL.word_logical(tn)))
+        n["kc"] += r["kc"]; n["tc"] += r["tc"]; n["both"] += r["kc"] & r["tc"]
+        n["nocmp"] += not (ko.strip() and kr.strip() and to.strip() and tn.strip())
+        sw, spans = LR.words(r["site"]), LR.word_spans(r["site"])
+        cnt = {tuple(x[:2]): x[2] for x in r["sitew"]}
+        for rd, t in (("kraken_r6", kr), ("tess_trained", TL.logical(to) if to.strip() else ""),
+                      ("tess_r6", TL.logical(tn) if tn.strip() else "")):
+            if not t.strip() or r["readers"].get(rd): continue
+            ba, bb = LR.diff_marks(sw, LR.words(t), latin_only=False)
+            r["readers"][rd] = t
+            r["marks"][rd] = {"site": sorted(ba), "reader": sorted(bb),
+                              "rspans": [[a, b] for i, (a, b, _) in enumerate(LR.word_spans(t)) if i in bb]}
+            for i in ba:
+                k = tuple(spans[i][:2]); cnt[k] = cnt.get(k, 0) + 1
+        r["sitew"] = [[a, b, c] for (a, b), c in sorted(cnt.items())]
+    print("r6 changed on the %d cards: %r" % (len(L), n))
 
 
 def build_all(out, datadir):
@@ -487,14 +564,18 @@ def build_all(out, datadir):
     # where kraken and the trained Tesseract read alike against the site; lines not on a check page are added
     # (marked xv, so the batch views leave them out); every card gets the trained Tesseract as a reader
     tv = json.load(open(TESS_VIEWS, encoding="utf-8")) if os.path.exists(TESS_VIEWS) else {"lines": [], "spot": [], "against": []}
+    # 28 Nov: the lines whose reading changed with r6 (tess_lines.py changed), with the new readers on their cards
+    r6 = json.load(open(R6_CHANGED, encoding="utf-8")) if os.path.exists(R6_CHANGED) else {"lines": []}
     have = {"%s:%d" % (r["page"], r["rank"]): r for r in L}
-    for c in tv["lines"]:
+    for c in tv["lines"] + r6["lines"]:
         k = "%s:%d" % (c["page"], c["rank"])
         if k in have:
             for f in ("readers", "marks", "sitew", "extra"): have[k][f] = c[f]
+            have[k]["flags"] = sorted(set(have[k]["flags"]) | set(c["flags"]))
             continue
         imgs[k] = (c.pop("batch"), c["img"]); c["img"] = ""; c["xv"] = True
         L.append(c); have[k] = c
+    add_r6(L)
     tmpl = open(os.path.join(LINES, "b2", "check.html"), encoding="utf-8").read().split("\n")
     tmpl[42] = 'const RUN="all", L=%s, FLAGS=%s, PRIOR=%s, RECHECK=%s, MADE="%s";' % (
         json.dumps(L, ensure_ascii=False), json.dumps(FL, ensure_ascii=False), json.dumps(PRIOR, ensure_ascii=False),
@@ -502,7 +583,10 @@ def build_all(out, datadir):
     src = "\n".join(tmpl)
     rl = '["tesseract","pdf","kraken","kraken_b1","gemini","vision"]'
     if src.count(rl) != 1: sys.exit("phone_check: the card's readers changed")
-    src = src.replace(rl, '["tesseract","pdf","kraken","kraken_b1","tess_trained","gemini","vision"]')
+    src = src.replace(rl, 'rdOrder(r,["tesseract","pdf","kraken","kraken_b1","kraken_r6","tess_trained","tess_r6","gemini","vision"])')
+    rd = "'<div class=\"rd\"><b>'"
+    if src.count(rd) != 1: sys.exit("phone_check: the reader line changed")
+    src = src.replace(rd, "'<div class=\"rd\" data-rd=\"'+rd+'\"><b>'")     # for the fit step 5 rule (29 Nov)
     a = '<img class="scan" src="${r.img}" loading="lazy">'
     if src.count(a) != 1: sys.exit("phone_check: the card's image changed")
     src = src.replace(a, '<img class="scan" src="${r.img||BLANK}" data-cid="${id(r)}" loading="lazy">')
@@ -522,7 +606,11 @@ def build_all(out, datadir):
         views.append({"id": "greek4", "name": "Greek lines, pp. 101–300", "ids": tv["greek"], "files": ["img-greek4.json"]})
     if tv.get("backed"):
         views.append({"id": "backed", "name": "Admitted, but Tesseract + PDF doubt (%d, 10 Nov)" % len(tv["backed"]), "ids": tv["backed"], "files": ["img-backed.json"]})
-    order = ["greek4", "backed", "spot", "ag1", "ag101", "ag201", "b2", "hard", "b1", "b3a", "b3b", "b3c"]
+    for vid, txt in (("now", "r6: now reads like the site"), ("against", "r6: kraken + Tesseract now against the site"),
+                     ("away", "r6: old kraken read the site, new does not")):
+        if r6.get(vid):
+            views.append({"id": "r6" + vid, "name": "%s (%d)" % (txt, len(r6[vid])), "ids": r6[vid], "files": ["img-r6%s.json" % vid]})
+    order = ["r6now", "r6against", "r6away", "greek4", "backed", "spot", "ag1", "ag101", "ag201", "b2", "hard", "b1", "b3a", "b3b", "b3c"]
     views.sort(key=lambda v: order.index(v["id"]))
     os.makedirs(datadir, exist_ok=True)
     files = {}
@@ -542,6 +630,12 @@ def build_all(out, datadir):
         files[v["files"][0]] = f
         print("  %-24s %4d lines, images %.1f MB" % (v["name"], len(keep), os.path.getsize(f) / 1e6))
     tools = '<select id="view" aria-label="Which lines"></select>'
+    # "no nikud only" / "English only" beside the filter (added in claude.ai, 26 Nov; their script is in VIEW_JS)
+    box = ('<label for="%s" style="font-size:14px;white-space:nowrap;display:inline-flex;align-items:center;gap:4px">'
+           '<input type="checkbox" id="%s" style="width:18px;height:18px">%s</label>')
+    a = '<option value="again">check again</option></select></nav>'
+    if src.count(a) != 1: sys.exit("phone_check: the filter menu changed")
+    src = src.replace(a, a[:-6] + box % ("nonk", "nonk", "no nikud only") + box % ("enonly", "enonly", "English only") + box % ("kchg", "kchg", "kraken changed") + box % ("tchg", "tchg", "Tesseract changed") + box % ("merge", "merge", "merge same") + "</nav>", 1)
     build("all", out, src=src.replace('<button id="export">Export</button>', tools + '<button id="export">Export</button>', 1),
           title="Line Check pp. 1–300", view_js=VIEW_JS.replace("__VIEWS__", json.dumps(views, ensure_ascii=False)))
     print("hard lines: %d (ranked by how rare their characters are in the training)" % sum(1 for r in L if r["hard"] > 0))
@@ -569,7 +663,8 @@ def greek_standins(site, text):
     return "".join(out)
 
 
-CUT = re.compile(r"cut ?off|missing from (the )?scan", re.I)
+# also "BAd scan ... Don't use for training until fixed" (149:32, 26 Nov)
+CUT = re.compile(r"cut ?off|missing from (the )?scan|bad scan|(don.?t|do not) use", re.I)
 # the user's note that a word's vowel points could not be typed (10 Nov: "don't have nikkud for the word"): the
 # text lacks points the image has, so the line is kept out like a cut-off one
 NOPOINTS = re.compile(r"nikk?ud|niqq?ud", re.I)

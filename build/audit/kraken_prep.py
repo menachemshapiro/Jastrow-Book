@@ -127,6 +127,25 @@ def user_text(t):
     return t.replace("\u2026", "...")
 
 
+PHONE_LIST = re.compile("[\u05D0-\u05EA\u0591-\u05C7\u05F3\u05F4']+(?: ,[\u05D0-\u05EA\u0591-\u05C7\u05F3\u05F4']+)+")
+
+
+def phone_list(t):
+    """a list of single Hebrew words typed on the phone as "B ,A" so that it looked right in the edit box (plain
+    bidi), which display() then turns round (its comma-list rule): written "A, B" as the site writes it, so that the
+    label is what the user saw while editing (26 Nov, 64:53, 72:4, 82:93, 101:31: "edit correct, display reversed").
+    Only when the rule changes the order and the rewrite gives the edit box's words in the edit box's order.
+    Takes the text as typed (user_text closes up " ,")"""
+    if not PHONE_LIST.search(t): return t
+    from kraken.lib.bidi import get_display
+    u = user_text(t)
+    box = get_display(unicodedata.normalize("NFD", u), base_dir="L")
+    if display(u) == box: return t
+    c = PHONE_LIST.sub(lambda m: ", ".join(m.group(0).split(" ,")[::-1]), t)
+    sq = lambda x: re.sub(r"[ ,]", "", x)
+    return c if sq(display(user_text(c))) == sq(box) else t
+
+
 def curly(t):
     """straight double quotes typed on the phone as the book's curly ones (the user, 9 Nov: "I don't know how to do
     any other kind"): one opening a word (at the start, after a space or bracket) is \u201c, any other \u201d; a " with a
@@ -187,7 +206,7 @@ def classify(recs, marks, gem, vis=None, kr=None):
         m = marks.get((r["page"], r["kid"]))
         if m and nz(m.get("site")) in (nz(r["site"]), nz(r["text"])):
             if m["status"] in ("ok", "fixed"):
-                r["tier"], r["text"] = "checked", user_text(m["text"])
+                r["tier"], r["text"] = "checked", user_text(phone_list(m["text"]))
             else:
                 r["tier"] = "out"
             continue

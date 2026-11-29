@@ -73,7 +73,8 @@ def lines_of(xml):
     return img, out
 
 
-def prepare(half):
+def prepare(half, tag="", hold=None):
+    """--tag: the lines go to lines/<half><tag> (r6, 26 Nov: the 9 Nov set is kept); --hold: kraken_prep --hold"""
     from PIL import Image
     tmp = os.path.join(ROOT, "lines_export")
     shutil.rmtree(tmp, ignore_errors=True)
@@ -83,10 +84,10 @@ def prepare(half):
         m = marks_for(dlg, ph)
         print("== %s (%d mark files)" % (b, len(m)), flush=True)
         r = subprocess.run([sys.executable, os.path.join(HERE, "kraken_prep.py"), "export", "--review", rev, "--out", tmp] +
-                           (["--marks"] + m if m else []), capture_output=True, text=True)
+                           (["--hold", hold] if hold else []) + (["--marks"] + m if m else []), capture_output=True, text=True)
         print(r.stdout.strip()[-400:] or r.stderr.strip()[-800:])
         if r.returncode: sys.exit("export failed")
-    out = os.path.join(LINES, half)
+    out = os.path.join(LINES, half + tag)
     shutil.rmtree(out, ignore_errors=True); os.makedirs(out)
     n = chars = 0
     for xml in sorted(glob.glob(os.path.join(tmp, half, "*.xml"))):
@@ -112,8 +113,8 @@ def make_cmd(name, start, gt, iterations, extra=()):
             "PY_CMD=" + sys.executable] + list(extra)
 
 
-def run_train(name, start, half, iterations, log):
-    gt = os.path.join(LINES, half)
+def run_train(name, start, half, iterations, log, tag=""):
+    gt = os.path.join(LINES, half + tag)
     if not glob.glob(os.path.join(gt, "*.gt.txt")): sys.exit("run prepare first")
     for f in glob.glob(os.path.join(gt, "*.box")) + glob.glob(os.path.join(gt, "*.lstmf")):
         if os.path.getsize(f) == 0: os.remove(f)
@@ -146,11 +147,11 @@ def bench(start, half):
     shutil.rmtree(os.path.join(ROOT, "data", name), ignore_errors=True)
 
 
-def train(start, half, iterations):
-    name = "jline_%s_%s" % (half, start)
+def train(start, half, iterations, tag=""):
+    name = "jline_%s_%s%s" % (half, start, tag)
     log = os.path.join(ROOT, "train_%s.log" % name)
     print("training %s: %d iterations (log %s)" % (name, iterations, log), flush=True)
-    rc, best, last, secs = run_train(name, start, half, iterations, log)
+    rc, best, last, secs = run_train(name, start, half, iterations, log, tag)
     out = os.path.join(ROOT, "data", name + ".traineddata")
     if rc or not os.path.exists(out): sys.exit("%s: training failed (exit %s); see %s" % (name, rc, log))
     os.makedirs(os.path.join(ROOT, "models"), exist_ok=True)
@@ -231,17 +232,18 @@ def score(model):
     for k in keys[:5]: print("  %s:%d\n    gold %s\n    read %s" % (k[0], k[1], gold[k], got[k]))
 
 
-def model_for(page):
+def model_for(page, tag=""):
     """the model that never saw this page: odd pages are read by the even model and the reverse; a page neither
     trained on (over 100) by the other half's model too, so both halves are used"""
-    want = "jline_%s_eng" % ("even" if int(page) % 2 else "odd")
+    want = "jline_%s_eng%s" % ("even" if int(page) % 2 else "odd", tag)
     if os.path.exists(os.path.join(ROOT, "models", want + ".traineddata")): return want
     return None
 
 
-def read_pages(spec, threads):
+def read_pages(spec, threads, tag=""):
     """every kraken line of these pages read by the trained Tesseract of the other half, in printed order:
-    work/audit/pages/pNNNN/tess_line.json {"model", "lines": {line id: text}}"""
+    work/audit/pages/pNNNN/tess_line.json {"model", "lines": {line id: text}} (with --tag _r6: the _r6 models, into
+    tess_line_r6.json; pages already read are skipped then, so a stopped run goes on where it was)"""
     from PIL import Image
     from concurrent.futures import ThreadPoolExecutor
     pages = []
@@ -252,7 +254,8 @@ def read_pages(spec, threads):
     done = 0
     for pg in pages:
         d = os.path.join(PAGES, "p%04d" % pg); xml = os.path.join(d, "kraken_mccatmus.xml")
-        model = model_for(pg)
+        model = model_for(pg, tag)
+        if tag and os.path.exists(os.path.join(d, "tess_line%s.json" % tag)): continue
         if not os.path.exists(xml): print("p. %d: no kraken lines (not segmented)" % pg); continue
         if not model: print("p. %d: no trained model for it" % pg); continue
         _, lines = lines_of(xml)
@@ -263,7 +266,7 @@ def read_pages(spec, threads):
         def one(j): return j[0], read_visual(j[1], model, td)
         with ThreadPoolExecutor(threads) as ex: got = dict(ex.map(one, jobs))
         for _, f in jobs: os.remove(f)
-        json.dump({"model": model, "lines": got}, open(os.path.join(d, "tess_line.json"), "w"), ensure_ascii=False)
+        json.dump({"model": model, "lines": got}, open(os.path.join(d, "tess_line%s.json" % tag), "w"), ensure_ascii=False)
         done += 1
         print("p. %d: %d lines read by %s" % (pg, len(got), model), flush=True)
     print("%d pages read" % done)
@@ -414,9 +417,85 @@ def views(n_spot=60, seed=9):
           % (len(spot), len(spot_pool), len(against), len(greek_), len(backed), VIEWS_OUT))
 
 
+CHANGED_OUT = os.path.join(LREV, "phone", "r6_changed.json")
+
+
+def changed(tag="_r6", n_now=110, n_against=60, n_away=40, seed=28):
+    """28 Nov: the lines of pp. 1-300 whose reading changed between the old readers (kraken_b1.xml and tess_line.json,
+    9 Nov) and the new ones (kraken_r6.xml and tess_line_r6.json, read by the model of the other half), not
+    marked by the user, not gold, no "..." lines; three views for the phone page, a random sample of each in page order:
+      now      both new readers read the line as the site, and the old kraken did not: did r6 get it right?
+      against  both new readers read it alike, and otherwise than the site, which the old readers did not:
+               a site error found, or a mistake both models share?
+      away     the old kraken read it as the site, the new kraken does not: did r6 get worse here?
+    -> work/audit/lines/phone/r6_changed.json {"lines": [card], "now": [ids], "against": [ids], "away": [ids], "counts"}"""
+    import argparse as AP, random
+    import kraken_prep as KP, linereview as LR
+    KX = "kraken%s.xml" % tag
+    pools, cards = {"now": [], "against": [], "away": []}, {}
+    total = diff = 0
+    for b, dlg, ph in BATCHES:
+        rev = os.path.join(LREV, b, "lines.json")
+        if not os.path.exists(rev): continue
+        a = AP.Namespace(review=rev, marks=marks_for(dlg, ph), xml="kraken_mccatmus.xml")
+        rv, recs = KP.setup(a)
+        tl, kn = {}, {}
+        for r in recs:
+            if r["tier"] in ("held", "out", "checked", "dots") or "…" in r["site"]: continue
+            p = r["page"]
+            if p not in tl:
+                d = os.path.join(PAGES, "p%04d" % int(p))
+                f0, f1, fk = (os.path.join(d, x) for x in ("tess_line.json", "tess_line%s.json" % tag, KX))
+                tl[p] = (json.load(open(f0))["lines"] if os.path.exists(f0) else {},
+                         json.load(open(f1))["lines"] if os.path.exists(f1) else {})
+                kn[p] = {k["id"]: k["kraken"] for k in LR.kraken_lines(fk)} if os.path.exists(fk) else {}
+            ko, kw = r["readers"].get("kraken_b1") or "", kn[p].get(r["kid"]) or ""
+            to, tw = tl[p][0].get(r["kid"]) or "", tl[p][1].get(r["kid"]) or ""
+            if not (ko.strip() and kw.strip() and tw.strip()): continue
+            total += 1
+            st = KP.printed(r["site"])
+            S = lambda x, y: KP.same_reading(x, y)
+            toL, twL = word_logical(to), word_logical(tw)
+            k_site_o, k_site_n = S(st, ko), S(st, kw)
+            t_site_o, t_site_n = bool(to.strip()) and S(st, toL), S(st, twL)
+            if S(ko, kw) and (not to.strip() or S(toL, twL)): continue        # nothing changed
+            diff += 1
+            pick = None
+            if k_site_n and t_site_n and not k_site_o: pick = "now"
+            elif S(kw, twL) and not k_site_n and not (to.strip() and S(ko, toL) and S(ko, kw)): pick = "against"
+            elif k_site_o and not k_site_n: pick = "away"
+            if not pick: continue
+            key = "%s:%d" % (p, r["rank"])
+            r["readers"]["kraken%s" % tag] = kw
+            if to.strip(): r["readers"]["tess_trained"] = logical(to)
+            r["readers"]["tess%s" % tag] = logical(tw)
+            r["site_orig"], r["site"] = r["site"], r["text"]
+            r["flags"] = sorted(set(r["flags"]) | {{"now": "r6: kraken and Tesseract now read the site; the old kraken did not",
+                                                     "against": "r6: kraken and Tesseract now agree, against the site",
+                                                     "away": "r6: the old kraken read the site; the new one does not"}[pick]})
+            LR.mark_readers(r)
+            r["run"] = rv["run"] + "-check"; r["batch"] = b; r["hard"] = 0
+            cards[key] = r; pools[pick].append(key)
+    rnd = random.Random(seed)
+    order = lambda k: (int(k.split(":")[0]), int(k.split(":")[1]))
+    out = {}
+    for name, n in (("now", n_now), ("against", n_against), ("away", n_away)):
+        out[name] = sorted(rnd.sample(pools[name], min(n, len(pools[name]))), key=order)
+    keep = set(out["now"]) | set(out["against"]) | set(out["away"])
+    out["counts"] = {k: len(v) for k, v in pools.items()}
+    out["counts"].update(read=total, changed=diff)
+    out["lines"] = [cards[k] for k in sorted(keep, key=order)]
+    json.dump(out, open(CHANGED_OUT, "w", encoding="utf-8"), ensure_ascii=False)
+    print("unmarked lines read by all three: %d; reading changed: %d" % (total, diff))
+    for name, txt in (("now", "now read as the site by both new readers"), ("against", "new readers agree against the site"),
+                      ("away", "old kraken read the site, new does not")):
+        print("  %-48s %5d  (in the view: %d)" % (txt, len(pools[name]), len(out[name])))
+    print("-> %s" % CHANGED_OUT)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0], epilog=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["prepare", "bench", "train", "score", "read", "compare", "greek", "views"])
+    ap.add_argument("cmd", choices=["prepare", "bench", "train", "score", "read", "compare", "greek", "views", "changed"])
     ap.add_argument("--pages", default="1-100")
     ap.add_argument("--threads", type=int, default=8)
     ap.add_argument("--batches", default="")
@@ -424,15 +503,18 @@ def main():
     ap.add_argument("--start", default="heb", choices=["heb", "eng"])
     ap.add_argument("--iterations", type=int, default=20000)
     ap.add_argument("--model")
+    ap.add_argument("--tag", default="", help="prepare/train: a suffix for the line folder and the model (e.g. _r6)")
+    ap.add_argument("--hold", help="prepare: lines kept out (kraken_prep --hold)")
     a = ap.parse_args()
-    if a.cmd == "prepare": prepare(a.half)
+    if a.cmd == "prepare": prepare(a.half, a.tag, a.hold)
     elif a.cmd == "bench": bench(a.start, a.half)
-    elif a.cmd == "train": train(a.start, a.half, a.iterations)
-    elif a.cmd == "read": read_pages(a.pages, a.threads)
+    elif a.cmd == "train": train(a.start, a.half, a.iterations, a.tag)
+    elif a.cmd == "read": read_pages(a.pages, a.threads, a.tag)
+    elif a.cmd == "changed": changed(a.tag or "_r6")
     elif a.cmd == "views": views()
     elif a.cmd == "greek": greek([x for x in a.batches.split(",") if x], a.threads)
     elif a.cmd == "compare": compare([x for x in a.batches.split(",") if x])
-    else: score(a.model or "jline_%s_%s" % (a.half, a.start))
+    else: score(a.model or "jline_%s_%s%s" % (a.half, a.start, a.tag))
 
 
 if __name__ == "__main__":
