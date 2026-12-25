@@ -1,6 +1,7 @@
 #!/bin/bash
 # The next pages, from the scan to every line's readings, then sent to Jastrow-Notes (send_to_notes.sh).
 #   1. kraken cuts each page into lines            kraken_mccatmus.xml
+#      and lines cut off on the left are made whole  widen_lines.py (the first cut is kept: kraken_mccatmus.cut.xml)
 #   2. kraken r6 reads them                        kraken_r6.xml       (odd pages by the even model and the reverse)
 #   3. Tesseract r6 reads them                     tess_line_r6.json
 #   4. the site's text is laid beside each line    work/audit/lines/bFIRST-LAST/
@@ -52,6 +53,10 @@ seg() { d=$(printf '%s/p%04d' "$1" "$3"); [ -e "$d/kraken_mccatmus.xml" ] && exi
     && mv "$d/seg.part" "$d/kraken_mccatmus.xml" && rm -f "$d/seg.log" && echo "p. $3 cut" || echo "p. $3 FAILED, see $d/seg.log"; }
 export -f seg
 printf '%s\n' "${pages[@]}" | nice xargs -P "$jobs" -I{} bash -c 'seg "$@"' _ "$P" "$SEG" {}
+
+# a headword that hangs out to the left loses its last letters in the cutting; a page this fails on goes on as it was cut
+say "1b. lines cut off on the left made whole"
+nice python3 build/audit/widen_lines.py --pages "$first-$last" || say "NOT widened: the pages go on as they were cut"
 
 say "2. kraken r6 reads them"
 rd() { d=$(printf '%s/p%04d' "$1" "$4"); [ -e "$d/kraken_mccatmus.xml" ] || exit 0; [ -e "$d/kraken_r6.xml" ] && exit 0
