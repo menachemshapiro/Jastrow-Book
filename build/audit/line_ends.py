@@ -9,13 +9,15 @@ each placed on its own, choose the same run.
   python3 build/audit/line_ends.py score   --lines lines.json --marks marks.jsonl --site DIR
   python3 build/audit/line_ends.py propose --lines lines.json --marks marks.jsonl --site DIR --out proposals.json
 
---lines  a list of line records {page, rank, kid, site, readers: {kraken_r6, tess_r6}, ...}
+--lines  (.json or .json.gz) a list of line records {page, rank, kid, site, readers: {kraken_r6, tess_r6}, ...}
 --marks  the Line Check page's marks, one JSON object a line, {id: "page-rank", data: {status, site, text, note}}
 --site   a checkout holding data/ (the corrected site text: branch fixes-nov)
 score    how often the placed ends match the lines a person has marked Right or Fixed (even and odd pages apart)
-propose  the unmarked lines, each with a verdict: same, move (both readers agree on other ends), unsure
+propose  the unmarked lines, each with a verdict: same (both readers, or one, end the line where it ends now), move
+         (both agree on other ends), unsure; "swapped": the site has the two Hebrew words at the break in the
+         wrong order; "clash": the line and its neighbour do not meet
 Nothing is written but --out: marks, training files and the site's text are left alone."""
-import argparse, collections, json, os, re, sys
+import argparse, collections, gzip, json, os, re, sys
 from difflib import SequenceMatcher
 from functools import lru_cache
 
@@ -33,7 +35,16 @@ REACH = 5                                          # how far, in words, the ends
 def letters(s): return "".join(c for c in LR.norm_word(s) if c.isalnum())
 
 
-def words(s): return [k for k in (letters(x) for x in CHUNK.findall(s)) if k]
+AB = re.compile(r"(\d+)\s?(?:\u1d43\u1d47|\u1d9c\u1d48|ab\b|cd\b)")     # the book's 130\u1d43\u1d47 is 130\u1d43; 130\u1d47 on the site
+GLUED = re.compile(r"(?<=[\d\u1d43-\u1d9f])(?=[\u05d0-\u05ea])")       # "15\u1d48\u05d0": a folio run into the Hebrew after it
+
+
+def words(s):
+    s = GLUED.sub(" ", AB.sub(r"\1; \1", s))
+    return [k for k in (letters(x) for x in CHUNK.findall(s)) if k]
+
+
+def is_heb(k): return bool(LR.HEB_LETTER.search(k))
 
 
 @lru_cache(None)
@@ -112,7 +123,16 @@ class Placer:
             else: lost.append(a)
         pen = sum(len(S[a]) + .5 for a in lost) + sum(len(r[b]) + .5 for b in free)
         pen += 12 * sum(self.starts_entry(x) for x in range(i + 1, j + 1))     # an entry always begins a line
-        return {"score": got - pen, "i": i, "j": j, "head": head, "tail": tail}
+        return {"score": got - pen, "i": i, "j": j, "head": head, "tail": tail, "lost": [i + a for a in lost]}
+
+    def swapped(self, f):
+        """the site has two Hebrew words at this line's break the other way round from the book: the line takes the
+        second and not the first (line's end), or the first and not the second (line's start). -> (end, w1, w2) as
+        the site has them, or None"""
+        W, i, j, lost = self.w, f["i"], f["j"], set(f["lost"])
+        def pair(x): return is_heb(W[x]["k"]) and is_heb(W[x + 1]["k"]) and W[x]["eid"] == W[x + 1]["eid"]
+        if j - 1 >= i and j - 1 in lost and j not in lost and pair(j - 1): return ("end", W[j - 1]["k"], W[j]["k"])
+        if i + 1 <= j and i + 1 in lost and i not in lost and pair(i): return ("start", W[i]["k"], W[i + 1]["k"])
 
     def letters_of(self, f):
         S = [w["k"] for w in self.w[f["i"]:f["j"] + 1]]
@@ -169,13 +189,18 @@ def ends_match(a, b):
     return not any(i < 1 or i >= len(a) - 1 for i in lone) and not any(j < 1 or j >= len(b) - 1 for j in left)
 
 
+def load(f):
+    """a JSON file, gzipped or not"""
+    return json.load(gzip.open(f, "rt", encoding="utf-8") if f.endswith(".gz") else open(f, encoding="utf-8"))
+
+
 def key(f): return f and (f["i"], f["j"], f["head"], f["tail"])
 
 
 class Work:
     def __init__(self, a):
         self.book, self.pages = ST.Book(os.path.expanduser(a.site)), {}
-        self.lines = {"%s-%s" % (r["page"], r["rank"]): r for r in json.load(open(a.lines))}
+        self.lines = {"%s-%s" % (r["page"], r["rank"]): r for r in load(a.lines)}
         self.marks = {}
         for l in open(a.marks) if a.marks else ():
             if l.startswith("{"):
@@ -194,7 +219,7 @@ def score(W):
         for id_, d in W.marks.items():
             if d.get("status") not in ("ok", "fixed") or id_ not in W.lines: continue
             if half is not None and int(d["page"]) % 2 != half: continue
-            truth = words(d["text"] if d["status"] == "fixed" and d.get("text") else d["site"])
+            truth = words(d.get("text") or d["site"])           # a line marked Right can carry an edit too
             if not truth: continue
             pl, (k, t) = W.place(W.lines[id_], d["site"])
             g = "right" if ends_match(words(d["site"]), truth) else "wrong"
@@ -218,7 +243,12 @@ def propose(W, out):
             L = pl.letters_of(k)
             rec.update(new=pl.text(k, kr), span=key(k), fit=[k["score"], t["score"]],
                        verdict="same" if ends_match(words(r["site"]), L) else "move",
-                       reads=[sorted(L) == sorted(words(x)) for x in (kr, tr)])
+                       votes=2, reads=[sorted(L) == sorted(words(x)) for x in (kr, tr)])
+            sw = pl.swapped(k)
+            if sw: rec["swapped"] = sw
+        elif any(f and ends_match(words(r["site"]), pl.letters_of(f)) for f in (k, t)):
+            f = next(f for f in (k, t) if f and ends_match(words(r["site"]), pl.letters_of(f)))
+            rec.update(new=pl.text(f, r["readers"][READERS[0 if f is k else 1]]), span=key(f), verdict="same", votes=1)
         else:
             rec.update(verdict="unsure", options=[pl.text(f, r["readers"][n]) if f else "" for f, n in zip((k, t), READERS)])
         recs.append(rec)
@@ -233,6 +263,7 @@ def propose(W, out):
         else: ok = i == j + 1
         c["neighbours"] += 1; c["neighbours meet"] += ok
         if not ok: x["clash"] = y["id"]; y["clash"] = x["id"]
+    c["swapped"] = sum(1 for x in recs if x.get("swapped"))
     c["move, clash with a neighbour"] = sum(1 for x in recs if x["verdict"] == "move" and x.get("clash"))
     json.dump(recs, open(out, "w"), ensure_ascii=False, indent=0)
     for k, v in c.items(): print("%-32s %d" % (k, v))

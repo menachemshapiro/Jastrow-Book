@@ -137,7 +137,19 @@ python3 build/audit/line_ends.py score   --lines lines.json --marks marks.jsonl 
 python3 build/audit/line_ends.py propose --lines lines.json --marks marks.jsonl --site ~/jastrow/jb-site --out proposals.json
 ```
 
-On the 2,047 lines of pp. 1-300 marked Right or Fixed by 25 Dec 2026: of 403 lines whose ends were wrong, both readers agree on 384 and 357 of those are right; of 1,644 whose ends were right, they agree on 1,580 and 1,546 of those are right. It writes proposals only; it is not yet wired into `linereview.py` or `kraken_prep.py`.
+On the 2,047 lines of pp. 1-300 marked Right or Fixed by 25 Dec 2026, by how far the readers bear the placing out:
+
+| Both readers place the line alike, and... | Marked lines | Right |
+|---|---|---|
+| read every word of it; the ends stay | 925 | 924 |
+| read every word of it; an end moves | 303 | 296 |
+| not every word; the ends stay | 636 | 616 |
+| not every word; an end moves | 100 | 68 |
+| (only one reader, and it agrees with the present ends) | 65 | 59 |
+
+So the first two rows can be taken by machine and the rest need a look. It writes proposals only; it is not yet wired into `linereview.py` or `kraken_prep.py`. A proposal also says `swapped` where the site has two Hebrew words at the break the other way round from the book, and `clash` where two neighbouring lines do not meet.
+
+`pack_lines.py` (run in kraken's environment) puts every line's readings from `work/` into one small file that `line_ends.py` reads, to upload to a chat; with `--crops` it packs the images of the lines left open.
 
 ## Measuring it
 
