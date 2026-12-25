@@ -5320,15 +5320,6 @@
    "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan)."
   },
   {
-   "page": "25",
-   "entry": "A00647",
-   "line": "25-44",
-   "card": "q-dotcount",
-   "old": "<sup>b</sup> top. … אוֹכלוֹסַיָּיא ד ",
-   "new": "<sup>b</sup> top. .... אוֹכלוֹסַיָּיא ד ",
-   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan)."
-  },
-  {
    "page": "30",
    "entry": "A00765",
    "line": "30-1",
@@ -5509,15 +5500,6 @@
    "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan)."
   },
   {
-   "page": "135",
-   "entry": "B00027",
-   "line": "135-45",
-   "card": "q-dotcount",
-   "old": " it displeased R. … <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Jerusalem_Talmud_Berakhot.3.1.9\">",
-   "new": " it displeased R. .... <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Jerusalem_Talmud_Berakhot.3.1.9\">",
-   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan)."
-  },
-  {
    "page": "138",
    "entry": "B00095",
    "line": "138-40",
@@ -5533,15 +5515,6 @@
    "card": "q-dotcount",
    "old": "</a>, a. fr. הא דר׳ … ב׳ היא R. …’s acc",
    "new": "</a>, a. fr. הא דר׳ .. ב׳ היא R. …’s acc",
-   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan)."
-  },
-  {
-   "page": "139",
-   "entry": "B00127",
-   "line": "139-66",
-   "card": "q-dotcount",
-   "old": " דר׳ .. ב׳ היא R. …’s account (or opi",
-   "new": " דר׳ .. ב׳ היא R. ....’s account (or opi",
    "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan)."
   },
   {
@@ -5658,7 +5631,7 @@
    "line": "158-85",
    "card": "q-dotcount",
    "old": " the school of R. … taught. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Chullin.42a\">",
-   "new": " the school of R. ..... taught. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Chullin.42a\">",
+   "new": " the school of R. .... taught. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Chullin.42a\">",
    "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan)."
   },
   {
@@ -5770,15 +5743,6 @@
    "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan)."
   },
   {
-   "page": "174",
-   "entry": "B00898",
-   "line": "174-62",
-   "card": "q-dotcount",
-   "old": "<sup>c</sup></a> bot.… שהאור בּוֹלֵעַ בּ",
-   "new": "<sup>c</sup></a> bot..... שהאור בּוֹלֵעַ בּ",
-   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan)."
-  },
-  {
    "page": "175",
    "entry": "B00909",
    "line": "175-51",
@@ -5821,15 +5785,6 @@
    "card": "q-dotcount",
    "old": "</sup></a> formerly … the wine (in Judæ",
    "new": "</sup></a> formerly ..... the wine (in Judæ",
-   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan)."
-  },
-  {
-   "page": "179",
-   "entry": "B01007",
-   "line": "179-82",
-   "card": "q-dotcount",
-   "old": "asan</i> mean? R. … says ב׳ ממש he re",
-   "new": "asan</i> mean? R. .... says ב׳ ממש he re",
    "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan)."
   },
   {
@@ -5947,15 +5902,6 @@
    "card": "q-dotcount",
    "old": "e out אזלון בעיין … ונפקין) while the",
    "new": "e out אזלון בעיין .... ונפקין) while the",
-   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan)."
-  },
-  {
-   "page": "186",
-   "entry": "B01118",
-   "line": "186-4",
-   "card": "q-dotcount",
-   "old": " oth. ed.) was R. … well known to the",
-   "new": " oth. ed.) was R. .... well known to the",
    "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan)."
   },
   {
@@ -6670,15 +6616,6 @@
    "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan)."
   },
   {
-   "page": "284",
-   "entry": "D00231",
-   "line": "284-49",
-   "card": "q-dotcount",
-   "old": "כ׳ what forces R. … (logically) to pu",
-   "new": "כ׳ what forces R. .... (logically) to pu",
-   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan)."
-  },
-  {
    "page": "285",
    "entry": "D00254",
    "line": "285-73",
@@ -6702,7 +6639,7 @@
    "line": "288-3",
    "card": "q-dotcount",
    "old": "אודיק … לקלהון R. … examined into the",
-   "new": "אודיק … לקלהון R. ..... examined into the",
+   "new": "אודיק … לקלהון R. .... examined into the",
    "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan)."
   },
   {
@@ -6830,6 +6767,1104 @@
    "why": "The book has four dots.",
    "old": "business as … weaver.",
    "new": "business as .... weaver."
+  },
+  {
+   "page": "8",
+   "entry": "A00198",
+   "line": "8-81",
+   "card": "q-dotcount",
+   "old": "</sup></a>. דרגש בא׳ … a couch is called",
+   "new": "</sup></a>. דרגש בא׳ ..... a couch is called",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "14",
+   "entry": "A00351",
+   "line": "14-96",
+   "card": "q-dotcount",
+   "old": "<sup>b</sup></a>) לא׳ … מא׳ Ms. M. 2, Mis",
+   "new": "<sup>b</sup></a>) לא׳ .. מא׳ Ms. M. 2, Mis",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "15",
+   "entry": "A00367",
+   "line": "15-56",
+   "card": "q-dotcount",
+   "old": "<a class=\"x\" href=\"#A00449\">אַדְּרַבָּה …</a> of Rabbah (no",
+   "new": "<a class=\"x\" href=\"#A00449\">אַדְּרַבָּה ....</a> of Rabbah (no",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "28",
+   "entry": "A00722",
+   "line": "28-42",
+   "card": "q-dotcount",
+   "old": "</sup></a> לעולם יהא … באוֹנָאַת אשתו וכ",
+   "new": "</sup></a> לעולם יהא .... באוֹנָאַת אשתו וכ",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "35",
+   "entry": "A00914",
+   "line": "35-44",
+   "card": "q-dotcount",
+   "old": "רכות (Ms. M. קראי …) because the bene",
+   "new": "רכות (Ms. M. קראי ....) because the bene",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "36",
+   "entry": "A00935",
+   "line": "36-19",
+   "card": "q-dotcount",
+   "old": "… Ms. M. (ed. נין …). <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Beitzah.4a\">",
+   "new": "… Ms. M. (ed. נין .....). <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Beitzah.4a\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "36",
+   "entry": "A00935",
+   "line": "36-18",
+   "card": "q-dotcount",
+   "old": "</sup></a> פיזכנה … Ms. M. (ed. נין .",
+   "new": "</sup></a> פיזכנה .... Ms. M. (ed. נין .",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "36",
+   "entry": "A00932",
+   "line": "36-5",
+   "card": "q-dotcount",
+   "old": "שפזיכני, read ניה …, v. Rabb. D. S. a",
+   "new": "שפזיכני, read ניה ...., v. Rabb. D. S. a",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "37",
+   "entry": "A00973",
+   "line": "37-87",
+   "card": "q-dotcount",
+   "old": ".</a> לינה מֵיזַל … דנא מיזל וכ׳ I wi",
+   "new": ".</a> לינה מֵיזַל .... דנא מיזל וכ׳ I wi",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "38",
+   "entry": "A00988",
+   "line": "38-51",
+   "card": "q-dotcount",
+   "old": "ed woman (Dinah), … but not to Joseph",
+   "new": "ed woman (Dinah), .... but not to Joseph",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "41",
+   "entry": "A01046",
+   "line": "41-14",
+   "card": "q-dotcount",
+   "old": "ed in the Mishnah … why was it necess",
+   "new": "ed in the Mishnah ..... why was it necess",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "42",
+   "entry": "A01062",
+   "line": "42-2",
+   "card": "q-dotcount",
+   "old": "<span class=\"s\"><span class=\"d\"> … m. pl.(h. <i>satr",
+   "new": "<span class=\"s\"><span class=\"d\"> .... m. pl.(h. <i>satr",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "43",
+   "entry": "A01111",
+   "line": "43-85",
+   "card": "q-dotcount",
+   "old": "f you were to say … <a class=\"x\" href=\"#E00372\">",
+   "new": "f you were to say .... <a class=\"x\" href=\"#E00372\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "46",
+   "entry": "A01176",
+   "line": "46-1",
+   "card": "q-dotcount",
+   "old": " ר׳ אחא כעס הקב\"ה … חזר ופירש את הדבר",
+   "new": " ר׳ אחא כעס הקב\"ה .... חזר ופירש את הדבר",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "47",
+   "entry": "A01232",
+   "line": "47-62",
+   "card": "q-dotcount",
+   "old": "e as</i>. א׳ דתני … תני נמי as the co",
+   "new": "e as</i>. א׳ דתני .... תני נמי as the co",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "49",
+   "entry": "A01292",
+   "line": "49-61",
+   "card": "q-dotcount",
+   "old": " say it refers to … <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Shabbat.150b.13\">",
+   "new": " say it refers to ..... <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Shabbat.150b.13\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "49",
+   "entry": "A01276",
+   "line": "49-0",
+   "card": "q-dotcount",
+   "old": "e case of one who …—כְּאִילּוּ, כְּאִ",
+   "new": "e case of one who .....—כְּאִילּוּ, כְּאִ",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "51",
+   "entry": "A01350",
+   "line": "51-36",
+   "card": "q-dotcount",
+   "old": " they said to him …, חמר למירכב או חמ",
+   "new": " they said to him ...., חמר למירכב או חמ",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "52",
+   "entry": "A01363",
+   "line": "52-29",
+   "card": "q-dotcount",
+   "old": " could only prove …, whence, however,",
+   "new": " could only prove ...., whence, however,",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "52",
+   "entry": "A01363",
+   "line": "52-28",
+   "card": "q-dotcount",
+   "old": " fr.—… אין לי אלא … מניין from this I",
+   "new": " fr.—… אין לי אלא .. מניין from this I",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "52",
+   "entry": "A01363",
+   "line": "52-28",
+   "card": "q-dotcount",
+   "old": "</sup></a>; a. v. fr.—… אין לי אלא .. מני",
+   "new": "</sup></a>; a. v. fr.—.. אין לי אלא .. מני",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "53",
+   "entry": "A01403",
+   "line": "53-55",
+   "card": "q-dotcount",
+   "old": "n. 77</a> לאספטיא … (corr. as above.)",
+   "new": "n. 77</a> לאספטיא ..... (corr. as above.)",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "53",
+   "entry": "A01403",
+   "line": "53-54",
+   "card": "q-dotcount",
+   "old": "17</a> באיספטלייה … (corr. as above.)",
+   "new": "17</a> באיספטלייה .... (corr. as above.)",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "54",
+   "entry": "A01422",
+   "line": "54-96",
+   "card": "q-dotcount",
+   "old": "V, 31, a. e. נֵיה … the balcony (of h",
+   "new": "V, 31, a. e. נֵיה .... the balcony (of h",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "57",
+   "entry": "A01518",
+   "line": "57-82",
+   "card": "q-dotcount",
+   "old": "סְתְּוָורִין, רֵי … <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Aramaic_Targum_to_Ecclesiastes.12.5\">",
+   "new": "סְתְּוָורִין, רֵי .... <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Aramaic_Targum_to_Ecclesiastes.12.5\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "57",
+   "entry": "A01497",
+   "line": "57-1",
+   "card": "q-dotcount",
+   "old": "</a>, quotes היו א׳ … מתוקנות, pl.]</span>",
+   "new": "</a>, quotes היו א׳ .... מתוקנות, pl.]</span>",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "58",
+   "entry": "A01525",
+   "line": "58-8",
+   "card": "q-dotcount",
+   "old": " to IV, 2</a> סיה … (read … <a class=\"x\" href=\"#O00682\">",
+   "new": " to IV, 2</a> סיה .... (read … <a class=\"x\" href=\"#O00682\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "61",
+   "entry": "A01645",
+   "line": "61-64",
+   "card": "q-dotcount",
+   "old": "I, 31<sup>a</sup> … איתי) a loan on t",
+   "new": "I, 31<sup>a</sup> .... איתי) a loan on t",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "61",
+   "entry": "A01639",
+   "line": "61-37",
+   "card": "q-dotcount",
+   "old": " one Tannai reads … <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Rosh_Hashanah.11b\">",
+   "new": " one Tannai reads .... <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Rosh_Hashanah.11b\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "62",
+   "entry": "A01676",
+   "line": "62-67",
+   "card": "q-dotcount",
+   "old": "XXXII, 50</a>, א׳ … קי דמלכיא a royal",
+   "new": "XXXII, 50</a>, א׳ .... קי דמלכיא a royal",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "63",
+   "entry": "A01702",
+   "line": "63-89",
+   "card": "q-dotcount",
+   "old": "<sup>b</sup></a> חיטי … באַכְלְבָאִי (v. ",
+   "new": "<sup>b</sup></a> חיטי .... באַכְלְבָאִי (v. ",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "65",
+   "entry": "A01739",
+   "line": "65-27",
+   "card": "q-dotcount",
+   "old": "t allowed to give … to soldiers quart",
+   "new": "t allowed to give .... to soldiers quart",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "66",
+   "entry": "A01772",
+   "line": "66-44",
+   "card": "q-dotcount",
+   "old": " 1</a> אין עומדין … א׳ וכ׳ one must s",
+   "new": " 1</a> אין עומדין .... א׳ וכ׳ one must s",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "67",
+   "entry": "A01805",
+   "line": "67-59",
+   "card": "q-dotcount",
+   "old": "ה שכיחא לון (read … <a class=\"x\" href=\"#V00003\">",
+   "new": "ה שכיחא לון (read .... <a class=\"x\" href=\"#V00003\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "67",
+   "entry": "A01786",
+   "line": "67-5",
+   "card": "q-dotcount",
+   "old": " 33</a> תמן קריין … אֱלָהַיָּיא there",
+   "new": " 33</a> תמן קריין .... אֱלָהַיָּיא there",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "68",
+   "entry": "A01833",
+   "line": "68-61",
+   "card": "q-dotcount",
+   "old": " what happened to …’.</span></span></span>",
+   "new": " what happened to .....’.</span></span></span>",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "69",
+   "entry": "A01864",
+   "line": "69-63",
+   "card": "q-dotcount",
+   "old": "</a>, end אי׳ מֵי … שמעמ׳ וכ׳ but for",
+   "new": "</a>, end אי׳ מֵי ..... שמעמ׳ וכ׳ but for",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "70",
+   "entry": "A01891",
+   "line": "70-68",
+   "card": "q-dotcount",
+   "old": "</sup></a> כל אמתא … באלכסונָהּ a figu",
+   "new": "</sup></a> כל אמתא .... באלכסונָהּ a figu",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "70",
+   "entry": "A01886",
+   "line": "70-46",
+   "card": "q-dotcount",
+   "old": "m. 29<sup>a</sup> … תה). Yoma 24<sup>",
+   "new": "m. 29<sup>a</sup> .... תה). Yoma 24<sup>",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "70",
+   "entry": "A01885",
+   "line": "70-36",
+   "card": "q-dotcount",
+   "old": "</sup></a> בשמתא נרש … ואליתיה excommuni",
+   "new": "</sup></a> בשמתא נרש .... ואליתיה excommuni",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "71",
+   "entry": "A01901",
+   "line": "71-27",
+   "card": "q-dotcount",
+   "old": "</sup></a> הא באתרא … בא׳ Ar. (ed. <a class=\"x\" href=\"#A01338\">",
+   "new": "</sup></a> הא באתרא ..... בא׳ Ar. (ed. <a class=\"x\" href=\"#A01338\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "72",
+   "entry": "A01924",
+   "line": "72-38",
+   "card": "q-dotcount",
+   "old": "ace’? Ans. באלנקי … Ar., Ms. M. (ed. ",
+   "new": "ace’? Ans. באלנקי .... Ar., Ms. M. (ed. ",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "73",
+   "entry": "A01951",
+   "line": "73-73",
+   "card": "q-dotcount",
+   "old": " אלקפתא נקטן ריחא …) the Ark. took <i>",
+   "new": " אלקפתא נקטן ריחא ....) the Ark. took <i>",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "74",
+   "entry": "A01972",
+   "line": "74-88",
+   "card": "q-dotcount",
+   "old": " ין בא׳ Ar. (read … ון; ed. אברוקלון ",
+   "new": " ין בא׳ Ar. (read ..... ון; ed. אברוקלון ",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "76",
+   "entry": "A02012",
+   "line": "76-83",
+   "card": "q-dotcount",
+   "old": " IX, 7</a> לָתָךְ … = h. בעדך. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Aramaic_Targum_to_Job.1.10\">",
+   "new": " IX, 7</a> לָתָךְ .... = h. בעדך. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Aramaic_Targum_to_Job.1.10\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "76",
+   "entry": "A02003",
+   "line": "76-38",
+   "card": "q-dotcount",
+   "old": "</a>, a. fr. אוקים … א׳ עליה ודרש S. …",
+   "new": "</a>, a. fr. אוקים .... א׳ עליה ודרש S. …",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "76",
+   "entry": "A02003",
+   "line": "76-35",
+   "card": "q-dotcount",
+   "old": "</a>, end כשם שהדורש … והא׳ וכ׳ as the l",
+   "new": "</a>, end כשם שהדורש .... והא׳ וכ׳ as the l",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "78",
+   "entry": "A02060",
+   "line": "78-101",
+   "card": "q-dotcount",
+   "old": " ר׳ … א׳ ר׳ Rabbi … related in the na",
+   "new": " ר׳ … א׳ ר׳ Rabbi .... related in the na",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "78",
+   "entry": "A02059",
+   "line": "78-94",
+   "card": "q-dotcount",
+   "old": "was present ברישא … ובא׳ at the discu",
+   "new": "was present ברישא .... ובא׳ at the discu",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "79",
+   "entry": "A02061",
+   "line": "79-47",
+   "card": "q-dotcount",
+   "old": "to the opinion of …—<a class=\"x\" href=\"#A01641\">",
+   "new": "to the opinion of .....—<a class=\"x\" href=\"#A01641\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "79",
+   "entry": "A02061",
+   "line": "79-40",
+   "card": "q-dotcount",
+   "old": "<a class=\"x\" href=\"#A01333\">אֵימוּר</a> say … <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Shabbat.6a.16\">",
+   "new": "<a class=\"x\" href=\"#A01333\">אֵימוּר</a> say .... <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Shabbat.6a.16\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "79",
+   "entry": "A02061",
+   "line": "79-37",
+   "card": "q-dotcount",
+   "old": "o a case … but if … <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Berakhot.43b.16\">",
+   "new": "o a case … but if .... <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Berakhot.43b.16\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "79",
+   "entry": "A02061",
+   "line": "79-36",
+   "card": "q-dotcount",
+   "old": "es only to a case … but if .... <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Berakhot.43b.16\">",
+   "new": "es only to a case .... but if .... <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Berakhot.43b.16\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "79",
+   "entry": "A02061",
+   "line": "79-35",
+   "card": "q-dotcount",
+   "old": "לא אמרן אלא … אבל … this has been sai",
+   "new": "לא אמרן אלא … אבל .... this has been sai",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "79",
+   "entry": "A02061",
+   "line": "79-29",
+   "card": "q-dotcount",
+   "old": " is told about R. …, and another rela",
+   "new": " is told about R. ...., and another rela",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "79",
+   "entry": "A02061",
+   "line": "79-24",
+   "card": "q-dotcount",
+   "old": "a. fr. אמרונה בשם … (in Bab. heb. אֲמ",
+   "new": "a. fr. אמרונה בשם .... (in Bab. heb. אֲמ",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "79",
+   "entry": "A02060",
+   "line": "79-18",
+   "card": "q-dotcount",
+   "old": "pression to think …, therefore anothe",
+   "new": "pression to think ...., therefore anothe",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "79",
+   "entry": "A02060",
+   "line": "79-12",
+   "card": "q-dotcount",
+   "old": " read <i>here</i> … and we read <i>th",
+   "new": " read <i>here</i> .... and we read <i>th",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "80",
+   "entry": "A02089",
+   "line": "80-60",
+   "card": "q-dotcount",
+   "old": " אִנְבֹּולִים, ין … <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Zevachim.88b\">",
+   "new": " אִנְבֹּולִים, ין .... <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Zevachim.88b\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "81",
+   "entry": "A02115",
+   "line": "81-44",
+   "card": "q-dotcount",
+   "old": " of the school of … (in reciting that",
+   "new": " of the school of .... (in reciting that",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "81",
+   "entry": "A02115",
+   "line": "81-43",
+   "card": "q-dotcount",
+   "old": ". (ed. אלא אמר ר׳ … אמר … אאַנְדִּיפָ",
+   "new": ". (ed. אלא אמר ר׳ .... אמר … אאַנְדִּיפָ",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "81",
+   "entry": "A02108",
+   "line": "81-22",
+   "card": "q-dotcount",
+   "old": "</a> אע\"פ שהן נגבין … וא׳ though annonæ",
+   "new": "</a> אע\"פ שהן נגבין .... וא׳ though annonæ",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "83",
+   "entry": "A02190",
+   "line": "83-96",
+   "card": "q-dotcount",
+   "old": "9<sup>b</sup> top … <a class=\"x\" href=\"#Q01909\">",
+   "new": "9<sup>b</sup> top .... <a class=\"x\" href=\"#Q01909\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "83",
+   "entry": "A02181",
+   "line": "83-79",
+   "card": "q-dotcount",
+   "old": ".; [Ms. M. … מבבא … לאנטוכיא, v. Rabb",
+   "new": ".; [Ms. M. … מבבא .... לאנטוכיא, v. Rabb",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "83",
+   "entry": "A02174",
+   "line": "83-45",
+   "card": "q-dotcount",
+   "old": "נטיגרפא, corr. פי …) give me an answe",
+   "new": "נטיגרפא, corr. פי ....) give me an answe",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "85",
+   "entry": "A02247",
+   "line": "85-68",
+   "card": "q-dotcount",
+   "old": "<sup>b</sup> ומחפין … בא׳ Ar. (ed. באי׳",
+   "new": "<sup>b</sup> ומחפין .... בא׳ Ar. (ed. באי׳",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "85",
+   "entry": "A02244",
+   "line": "85-50",
+   "card": "q-dotcount",
+   "old": "ts. I, 3</a> כלים … שאֲנָכָן באנך וכ׳",
+   "new": "ts. I, 3</a> כלים .... שאֲנָכָן באנך וכ׳",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "86",
+   "entry": "A02266",
+   "line": "86-95",
+   "card": "q-dotcount",
+   "old": "</sup></a> לבבא באנפיה … he locked the doo",
+   "new": "</sup></a> לבבא באנפיה ..... he locked the doo",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "87",
+   "entry": "A02282",
+   "line": "87-31",
+   "card": "q-dotcount",
+   "old": ". R. s. 98</a> טן … (corr. acc.). <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Shir_HaShirim_Rabbah.4.8\">",
+   "new": ". R. s. 98</a> טן .... (corr. acc.). <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Shir_HaShirim_Rabbah.4.8\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "88",
+   "entry": "A02298",
+   "line": "88-24",
+   "card": "q-dotcount",
+   "old": " m. pl. (ἔγκλημα, … ατα) <i>written c",
+   "new": " m. pl. (ἔγκλημα, .. ατα) <i>written c",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "89",
+   "entry": "A02350",
+   "line": "89-92",
+   "card": "q-dotcount",
+   "old": ". ליזבז … סטאנאות … ספיות ed. Zuck. (",
+   "new": ". ליזבז … סטאנאות .. ספיות ed. Zuck. (",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "89",
+   "entry": "A02325",
+   "line": "89-14",
+   "card": "q-dotcount",
+   "old": "ord’s knight, for … my ancestor (Benj",
+   "new": "ord’s knight, for .... my ancestor (Benj",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "89",
+   "entry": "A02325",
+   "line": "89-14",
+   "card": "q-dotcount",
+   "old": "(Yalk. a. l. 1054 … איסגנטרינו של) I ",
+   "new": "(Yalk. a. l. 1054 .... איסגנטרינו של) I ",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "89",
+   "entry": "A02324",
+   "line": "89-8",
+   "card": "q-dotcount",
+   "old": "lowing אפיקטויזין …]. [<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Ketubot.10a.8\">",
+   "new": "lowing אפיקטויזין ....]. [<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Ketubot.10a.8\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "90",
+   "entry": "A02381",
+   "line": "90-94",
+   "card": "q-dotcount",
+   "old": "קא (read תִי … or … <a class=\"x\" href=\"#V00133\">",
+   "new": "קא (read תִי … or .... <a class=\"x\" href=\"#V00133\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "90",
+   "entry": "A02381",
+   "line": "90-94",
+   "card": "q-dotcount",
+   "old": "תא דוקא (read תִי … or .... <a class=\"x\" href=\"#V00133\">",
+   "new": "תא דוקא (read תִי ..... or .... <a class=\"x\" href=\"#V00133\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "90",
+   "entry": "A02378",
+   "line": "90-71",
+   "card": "q-dotcount",
+   "old": "g stations ובכל א … יות וכ׳ (read <a class=\"x\" href=\"#A02381\">",
+   "new": "g stations ובכל א .... יות וכ׳ (read <a class=\"x\" href=\"#A02381\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "90",
+   "entry": "A02353",
+   "line": "90-6",
+   "card": "q-dotcount",
+   "old": "xf. (ed. אצטגניני … קיימין) David’s s",
+   "new": "xf. (ed. אצטגניני ...... קיימין) David’s s",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "91",
+   "entry": "A02408",
+   "line": "91-82",
+   "card": "q-dotcount",
+   "old": "יסטרטיא וכ׳ (read … <a class=\"x\" href=\"#I00002\">",
+   "new": "יסטרטיא וכ׳ (read .... <a class=\"x\" href=\"#I00002\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "92",
+   "entry": "A02423",
+   "line": "92-88",
+   "card": "q-dotcount",
+   "old": "ין מפני מושב לצים …, v. Rab. D. S. a.",
+   "new": "ין מפני מושב לצים ...., v. Rab. D. S. a.",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "92",
+   "entry": "A02415",
+   "line": "92-32",
+   "card": "q-dotcount",
+   "old": "טרטיגין וכ׳ (read … <a class=\"x\" href=\"#C00446\">",
+   "new": "טרטיגין וכ׳ (read .... <a class=\"x\" href=\"#C00446\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "92",
+   "entry": "A02414",
+   "line": "92-25",
+   "card": "q-dotcount",
+   "old": "(constr.).—גַיָּא … <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_I_Kings.4.5\">",
+   "new": "(constr.).—גַיָּא ..... <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_I_Kings.4.5\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "93",
+   "entry": "A02445",
+   "line": "93-91",
+   "card": "q-dotcount",
+   "old": " XII, 1</a> קורות … של א׳ prisoners’ ",
+   "new": " XII, 1</a> קורות ..... של א׳ prisoners’ ",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "93",
+   "entry": "A02428",
+   "line": "93-19",
+   "card": "q-dotcount",
+   "old": " R. s. 9</a> תרעא … לא׳ a door which ",
+   "new": " R. s. 9</a> תרעא .... לא׳ a door which ",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "95",
+   "entry": "A02496",
+   "line": "95-82",
+   "card": "q-dotcount",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Bava_Batra.7a.8\">Ib.</a> קא בני … דא׳ the other bui",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Bava_Batra.7a.8\">Ib.</a> קא בני ...... דא׳ the other bui",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "97",
+   "entry": "A02549",
+   "line": "97-93",
+   "card": "q-dotcount",
+   "old": "עין אסקריטי (read … <a class=\"x\" href=\"#I00388\">",
+   "new": "עין אסקריטי (read .... <a class=\"x\" href=\"#I00388\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "97",
+   "entry": "A02539",
+   "line": "97-53",
+   "card": "q-dotcount",
+   "old": "כ' the thresholds … were stained with",
+   "new": "כ' the thresholds .... were stained with",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "97",
+   "entry": "A02531",
+   "line": "97-26",
+   "card": "q-dotcount",
+   "old": "תי Ar. (ed. מחיין … אפו׳; Ms. M. אאפו",
+   "new": "תי Ar. (ed. מחיין .... אפו׳; Ms. M. אאפו",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "98",
+   "entry": "A02570",
+   "line": "98-92",
+   "card": "q-dotcount",
+   "old": "הנוגה על שם אסתהר … called her Venus ",
+   "new": "הנוגה על שם אסתהר .... called her Venus ",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "99",
+   "entry": "A02596",
+   "line": "99-62",
+   "card": "q-dotcount",
+   "old": "</sup></a> bot. ארך אף … ארך אפים וכ׳, it ",
+   "new": "</sup></a> bot. ארך אף ..... ארך אפים וכ׳, it ",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "100",
+   "entry": "A02616",
+   "line": "100-52",
+   "card": "q-dotcount",
+   "old": "ִיוּתָא (נְיָיתָא …?). Tosef. Erub. X",
+   "new": "ִיוּתָא (נְיָיתָא ....?). Tosef. Erub. X",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "102",
+   "entry": "A02676",
+   "line": "102-102",
+   "card": "q-dotcount",
+   "old": "<sup>a</sup></a> פא … <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Jerusalem_Talmud_Ketubot.9.4.1\">",
+   "new": "<sup>a</sup></a> פא .... <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Jerusalem_Talmud_Ketubot.9.4.1\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "102",
+   "entry": "A02672",
+   "line": "102-70",
+   "card": "q-dotcount",
+   "old": "</sup></a> פתר לה … א׳ וכ׳ expounds t",
+   "new": "</sup></a> פתר לה ...... א׳ וכ׳ expounds t",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "105",
+   "entry": "A02734",
+   "line": "105-64",
+   "card": "q-dotcount",
+   "old": ". חזייא לי קרן א׳ … ed. (Ms. ההיא דוכ",
+   "new": ". חזייא לי קרן א׳ .... ed. (Ms. ההיא דוכ",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "106",
+   "entry": "A02767",
+   "line": "106-87",
+   "card": "q-dotcount",
+   "old": "י׳ אפסתקיתיה (יתי …, <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Yalkut_Shimoni_on_Torah.124.7\">",
+   "new": "י׳ אפסתקיתיה (יתי ....., <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Yalkut_Shimoni_on_Torah.124.7\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "108",
+   "entry": "A02797",
+   "line": "108-17",
+   "card": "q-dotcount",
+   "old": "1</a> R. Yonathan … had goods with hi",
+   "new": "1</a> R. Yonathan ..... had goods with hi",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "110",
+   "entry": "A02871",
+   "line": "110-81",
+   "card": "q-dotcount",
+   "old": "ou must not build … גרדום אצטדייא וכ׳",
+   "new": "ou must not build .... גרדום אצטדייא וכ׳",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "111",
+   "entry": "A02888",
+   "line": "111-72",
+   "card": "q-dotcount",
+   "old": " אין א׳ דברים שיש … כגון יינות שמנים ",
+   "new": " אין א׳ דברים שיש .... כגון יינות שמנים ",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "111",
+   "entry": "A02872",
+   "line": "111-1",
+   "card": "q-dotcount",
+   "old": "ין מפני מושב לצים …, v. Rabb. D. S. a",
+   "new": "ין מפני מושב לצים .., v. Rabb. D. S. a",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "117",
+   "entry": "A03037",
+   "line": "117-15",
+   "card": "q-dotcount",
+   "old": ". עורבי א\"נ אדאני …; v. Rabb. D. S. a",
+   "new": ". עורבי א\"נ אדאני ....; v. Rabb. D. S. a",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "122",
+   "entry": "A03145",
+   "line": "122-10",
+   "card": "q-dotcount",
+   "old": "a</sup> top טקטנן … (corr. acc.).</span>",
+   "new": "a</sup> top טקטנן .... (corr. acc.).</span>",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "126",
+   "entry": "A03248",
+   "line": "126-42",
+   "card": "q-dotcount",
+   "old": "</sup></a> קא מגמגם … בא׳ read the <i>a",
+   "new": "</sup></a> קא מגמגם .... בא׳ read the <i>a",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "132",
+   "entry": "A03397",
+   "line": "132-44",
+   "card": "q-dotcount",
+   "old": " case came before … <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Bereishit_Rabbah.68.10\">",
+   "new": " case came before ..... <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Bereishit_Rabbah.68.10\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "132",
+   "entry": "A03395",
+   "line": "132-21",
+   "card": "q-dotcount",
+   "old": "ו that upon which … <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Zevachim.72b.4\">",
+   "new": "ו that upon which ..... <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Zevachim.72b.4\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "138",
+   "entry": "B00096",
+   "line": "138-54",
+   "card": "q-dotcount",
+   "old": "</a> אין בין … אלא … ב׳ there is no di",
+   "new": "</a> אין בין … אלא .... ב׳ there is no di",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "138",
+   "entry": "B00092",
+   "line": "138-24",
+   "card": "q-dotcount",
+   "old": "</sup></a> top אין בין … לימות הב׳ וכ׳ bet",
+   "new": "</sup></a> top אין בין .... לימות הב׳ וכ׳ bet",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "146",
+   "entry": "B00271",
+   "line": "146-86",
+   "card": "q-dotcount",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Yoma.2a\">Ib.</a> חכים … בולסיין סגין (cor",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Yoma.2a\">Ib.</a> חכים .... בולסיין סגין (cor",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "149",
+   "entry": "B00342",
+   "line": "149-64",
+   "card": "q-dotcount",
+   "old": "א לו הבורגן (read … ני) the <i>burgan",
+   "new": "א לו הבורגן (read .... ני) the <i>burgan",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "163",
+   "entry": "B00637",
+   "line": "163-7",
+   "card": "q-dotcount",
+   "old": " … as well as</i> … <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Mishnah_Bava_Kamma.4.3\">",
+   "new": " … as well as</i> .... <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Mishnah_Bava_Kamma.4.3\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "182",
+   "entry": "B01053",
+   "line": "182-15",
+   "card": "q-dotcount",
+   "old": "ם שאסורה לַבַּעַל … לַבּוֹעֵל as well",
+   "new": "ם שאסורה לַבַּעַל .... לַבּוֹעֵל as well",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "188",
+   "entry": "B01154",
+   "line": "188-103",
+   "card": "q-dotcount",
+   "old": "ְּרֵיה דר׳ son of … <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Berakhot.3a.11\">",
+   "new": "ְּרֵיה דר׳ son of .... <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Berakhot.3a.11\">",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "197",
+   "entry": "B01335",
+   "line": "197-87",
+   "card": "q-dotcount",
+   "old": ":] בירר להם בלשון … רומי מלשון יוני i",
+   "new": ":] בירר להם בלשון ..... רומי מלשון יוני i",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "202",
+   "entry": "C00015",
+   "line": "202-48",
+   "card": "q-dotcount",
+   "old": "נתג׳; Yalk. Kings … זה ונתג׳; Lev. 61",
+   "new": "נתג׳; Yalk. Kings ...... זה ונתג׳; Lev. 61",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "202",
+   "entry": "C00015",
+   "line": "202-32",
+   "card": "q-dotcount",
+   "old": "אני אמרתי להשפילן … לגָאוֹתָן I (the ",
+   "new": "אני אמרתי להשפילן .... לגָאוֹתָן I (the ",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "207",
+   "entry": "C00104",
+   "line": "207-40",
+   "card": "q-dotcount",
+   "old": "בל) let him twist … and mix (the wick",
+   "new": "בל) let him twist .... and mix (the wick",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "207",
+   "entry": "C00104",
+   "line": "207-38",
+   "card": "q-dotcount",
+   "old": "oney. Ib. וניגדול … וניגבול בהדין קיט",
+   "new": "oney. Ib. וניגדול .... וניגבול בהדין קיט",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "236",
+   "entry": "C00665",
+   "line": "236-52",
+   "card": "q-dotcount",
+   "old": "a</sup></a> יציבא … וג׳ בשמי שמיא the",
+   "new": "a</sup></a> יציבא .. וג׳ בשמי שמיא the",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "236",
+   "entry": "C00654",
+   "line": "236-16",
+   "card": "q-dotcount",
+   "old": "b</sup> שתי תמרות … וזו היא פתחה של ג",
+   "new": "b</sup> שתי תמרות .... וזו היא פתחה של ג",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "241",
+   "entry": "C00788",
+   "line": "241-38",
+   "card": "q-dotcount",
+   "old": ", and if I do not …, cast me into the",
+   "new": ", and if I do not ...., cast me into the",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "291",
+   "entry": "D00406",
+   "line": "291-64",
+   "card": "q-dotcount",
+   "old": ", 1</a> אלו דברים … דוחין וכ׳ the fol",
+   "new": ", 1</a> אלו דברים .. דוחין וכ׳ the fol",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "293",
+   "entry": "D00434",
+   "line": "293-29",
+   "card": "q-dotcount",
+   "old": "ns afflicted with … forced their way ",
+   "new": "ns afflicted with .... forced their way ",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
+  },
+  {
+   "page": "297",
+   "entry": "D00533",
+   "line": "297-38",
+   "card": "q-dotcount",
+   "old": " whence does Rami … draw his deductio",
+   "new": " whence does Rami .... draw his deductio",
+   "why": "The book's number of dots (the user, 25 Dec 2026: match it exactly; counted on the scan, both readers the same)."
   }
  ]
 }
