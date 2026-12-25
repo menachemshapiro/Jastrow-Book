@@ -542,12 +542,87 @@ for p in pages:
         newpages.append({"id": "684", "section": "body", "html": TITLE2, "entries": [], "cont": None,
                          "estimated": False, "kind": "vtitle", "first": "", "last": ""})
 pages = newpages
+DOT = re.compile("(?<=[\u05D0-\u05EA\u0591-\u05C7])\u0307")
+
+
+ALL_POINTS = "\u05b0-\u05bd\u05bf\u05c1\u05c2\u05c7"
+HOLAM_VAV = re.compile("\u05b9([%s]*)\u05d5(?![%s])" % (ALL_POINTS, ALL_POINTS))
+
+
+def holam_vav(t):
+    """The holam stands on the vav, not on the letter before it ("תּוֹרָה"): 536 words, none with a vowel of its own on
+    the vav (the user, 25 Dec 2026)."""
+    return HOLAM_VAV.sub(lambda m: m.group(1) + "\u05d5\u05b9", t)
+
+# ---- corrections made on the page as it is now, after everything above (build/late_fixes.json, from the round of
+# 26 Dec 2026). "old" must stand once on the page; "head" sets an entry's headword line as in headwords_scan.json
+# "exact". This stage is the finished page without its Hebrew spans, so a round can be prepared and tried from data/
+# alone, without the sources (Jastrow-Notes, HANDOFF_LINE_ENDS.md §11).
+LATE_HEAD = re.compile(r'(<div class="e" id="(\w+)"><p class="ep"[^>]*>)((?:<span class="hw" lang="he" dir="rtl"[^>]*>[^<]*</span>'
+                       r'|\s*<span class="hn">[IVX]+</span>|<span class="lk">(?:or|corr\.|Ar\.)</span>|<i>(?:P|A|H|N|I)\w+\.</i>|[\s,=()]+)+?)'
+                       r'(?=\s*<span class="(?!hw|hn))')
+APART = "\ue001"        # set by a correction between a word and its bracket that must not become one phrase; heb_runs takes it out
+LATE, LATE_SEARCH = {}, {}
+for fx in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "late_fixes.json"), encoding="utf-8"))["records"]:
+    LATE.setdefault(fx["page"], []).append(fx)
+    if fx.get("search"): LATE_SEARCH[fx["entry"]] = fx["head"]
+for p in pages:
+    todo = LATE.pop(p["id"], [])
+    if not todo: continue
+    # the links and the dots over letters as transform() writes them, so that "old" is the same text as in data/
+    h = DOT.sub("\u05C4", p["html"].replace('href="#e=', 'href="#')); BRK[0] = BREAKS.get(p["id"])
+    for fx in todo:
+        h0 = h
+        if "head" in fx:
+            k = h.find('<div class="e" id="%s"' % fx["entry"]); m = LATE_HEAD.match(h, k) if k >= 0 else None
+            assert m, (p["id"], fx["entry"], "headword line not found")
+            g = m.group(3); lead = g[:len(g) - len(g.lstrip())]; tail = g[len(g.rstrip()):]
+            h = h[:m.start(3)] + lead + head_exact(fx["head"]) + tail + h[m.end(3):]
+        else:
+            assert h.count(fx["old"]) == 1, (p["id"], fx["entry"], fx["old"], h.count(fx["old"]))
+            h = h.replace(fx["old"], fx["new"])
+        _step(h0, h)
+    p["html"] = h
+    if BRK[0] is not None: BREAKS[p["id"]] = BRK[0] - _pt(h)[:BRK[0]].count(APART)
+assert not LATE, ("late_fixes.json: no such page", list(LATE))
+for p in pages: p["html"] = holam_vav(p["html"])
+
+# The book has no space before a comma, semicolon, colon, stop or closing bracket; the page has one after nearly every
+# headword and after a numbered reference ("אַף II , nose"), 11,379 in all. ASKED, NOT YET APPROVED (card c-comma): set to
+# True when the user says yes. Where a word is missing before the mark (". .", "(b. h. ,") the gap stays as it is.
+CLOSE_MARKS = False
+
+
+def close_marks(h, brk):
+    """h without those spaces, and the column break moved with the text"""
+    ch, i = [], 0
+    while i < len(h):
+        if h[i] == "<": i = h.index(">", i) + 1; continue
+        ch.append(i); i += 1
+    t = "".join(h[k] for k in ch); cut = []
+    for m in re.finditer(r"(\S)( )(?=([,;:.)\]])(?! ?\.))", t):
+        if m.group(1) in ".,(" and m.group(3) in ".,": continue
+        cut.append(m.start(2))
+    if not cut: return h, brk
+    if brk:             # the break is counted in characters of the page's text, an entity as one
+        n = 0; plain = {}
+        for m in re.finditer(r"&[#\w]+;|[\s\S]", t): plain[m.start()] = n; n += 1
+        brk -= sum(plain[k] < brk for k in cut)
+    out = list(h)
+    for k in cut: out[ch[k]] = ""
+    return "".join(out), brk
+
+
+if CLOSE_MARKS:
+    for p in pages:
+        p["html"], b_ = close_marks(p["html"], BREAKS.get(p["id"]))
+        if b_ is not None: BREAKS[p["id"]] = b_
+
 entries = json.load(open(os.path.join(SRC, "entries.json")))
 
 HEB_RUN = re.compile(
     "[\u05D0-\u05EA][\u0591-\u05F4'\"\u2019-]*"
-    "(?:(?:[ \u00a0]|\u2026|, )+[\u05D0-\u05EA][\u0591-\u05F4'\"\u2019-]*)*")
-DOT = re.compile("(?<=[\u05D0-\u05EA\u0591-\u05C7])\u0307")
+    "(?:(?:[ \u00a0]|\u2026|[.]{2,}|, )+[\u05D0-\u05EA][\u0591-\u05F4'\"\u2019-]*)*")
 
 
 def fix_text(seg):
@@ -658,7 +733,44 @@ def heb_runs(h):
         parts = re.split(r'(,\s?)', m.group(1))
         return '<span class="hl" dir="ltr">%s</span>' % "".join(
             ('<span class="h">%s</span>' % x) if k % 2 == 0 else x for k, x in enumerate(parts))
-    return HEB_LIST.sub(lst, h)
+    return heb_commas(HEB_LIST.sub(lst, h)).replace(APART, "")
+
+
+H_OPEN = '<span class="h">'
+
+
+def heb_commas(h):
+    """A comma starts again on the right, also when an item has two words or a bracket ("קלא א׳, תלא א׳"): counted on
+    pp. 1-300, 2,529 commas between Hebrew words without an exception (the user, 25 Dec 2026). A phrase with a comma
+    is set as a left-to-right list, each item a right-to-left piece of its own; a comma inside brackets or a link
+    does not count, and a phrase a correction has set as one (a span inside a span) stays as it is."""
+    out, i = [], 0
+    while True:
+        k = h.find(H_OPEN, i)
+        if k < 0: out.append(h[i:]); return "".join(out)
+        depth, j = 1, k + len(H_OPEN)
+        for m in re.compile(r"<(/?)span\b[^>]*>").finditer(h, j):
+            depth += -1 if m.group(1) else 1
+            if not depth: break
+        body, end = h[j:m.start()], m.end()
+        out.append(h[i:k]); i = end
+        if "," not in body or "<span" in body: out.append(h[k:end]); continue
+        items, cur, par, link = [], "", 0, 0
+        for t in re.split(r"(<[^>]+>|[(\[)\]]|,\s?)", body):
+            if t.startswith("<a"): link += 1
+            elif t == "</a>": link -= 1
+            elif t in ("(", "["): par += 1
+            elif t in (")", "]"): par -= 1
+            if t[:1] == "," and not par and not link: items += [cur, t]; cur = ""
+            else: cur += t
+        items.append(cur)
+        he = [x for x in items[::2] if re.search("[\u05d0-\u05ea]", x)]
+        if len(items) < 3 or len(he) < len(items[::2]): out.append(h[k:end]); continue
+        def one(x):         # an item's bracket at its end stands on its right
+            b = re.fullmatch(r"([^()\[\]]*[^()\[\]\s])(\s+[(\[])([^()\[\]]*)([)\]])", x)
+            return H_OPEN + x + "</span>" if not b else H_OPEN + b[1] + "</span>" + b[2] + H_OPEN + b[3] + "</span>" + b[4]
+        out.append('<span class="hl" dir="ltr">%s</span>' % "".join(one(x) if n % 2 == 0 else x for n, x in enumerate(items)))
+
 
 
 for c in range(0, len(pages), CHUNK):
@@ -682,7 +794,7 @@ cur = json.load(open(sys.argv[3]))["entries"]
 TAG = re.compile(r"<[^>]+>")
 hw = []
 for p_i, p in enumerate(pages):
-    src = p["html"]
+    src = p["html"].replace(APART, "")
     for eid in p["entries"]:
         e = entries[eid]
         k = src.find('<div class="e" id="%s">' % eid)
@@ -692,7 +804,10 @@ for p_i, p in enumerate(pages):
         if len(g) > 80:
             g = g[:80].rsplit(" ", 1)[0] + "\u2026"
         sef = cur.get(eid, {}).get("headword", "")
-        hw.append([eid, p_i, "|".join(h.strip() for h in e["hw"]), g, sef])
+        forms = [h.strip() for h in e["hw"]]
+        if eid in LATE_SEARCH:      # a letter of the headword was corrected: found and listed by the right one
+            forms = [x.strip(" *") for x in re.split(r"[,=]|(?<![א-ת])[A-Za-z]+\.?", LATE_SEARCH[eid]) if re.search("[א-ת]", x)]
+        hw.append([eid, p_i, "|".join(forms), g, sef])
 
 json.dump({"chunk": CHUNK, "pages": meta}, open(os.path.join(OUT, "data", "pages.json"), "w"),
           ensure_ascii=False, separators=(",", ":"))
