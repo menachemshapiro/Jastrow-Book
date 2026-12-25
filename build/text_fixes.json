@@ -9980,8 +9980,8 @@
   "page": 58,
   "entry": "",
   "kind": "break",
-  "break_after": "52 איפוסֵיהֶן אין",
-  "why": "Column break only, no change to the text. In the 1903 printing (checked against the scan) the first column ends “… 52 איפוסֵיהֶן אין” and the second begins “מתקנין … their feed is not …”; the site broke the columns 2 words earlier (after “to Ps. LXXVIII, 52”)."
+  "break_after": "52 אין מתקנין",
+  "why": "Column break only, no change to the text. In the 1903 printing (checked against the scan) the first column ends “… 52 אין מתקנין” and the second begins “איפוסֵיהֶן … their feed is not …”."
  },
  {
   "page": 60,
@@ -13361,5 +13361,301 @@
   "old": "<span class=\"d\">, מְשֹׁוטָא<span class=\"lk\"> ch. </span>1) same.",
   "new": "<span class=\"d\"><span class=\"lk\"> ch. </span>1) same.",
   "why": "The second form is repeated in the digital text (\"מְשֹׁוטָא , מְשֹׁוטָא\"); the book prints \"מָשׁוֹט, מְשׁוֹטָא ch. 1) same.\" (the user, review_nov7a, 7 Nov; checked on the scan)."
+ },
+ {
+  "page": 111,
+  "entry": "A02886",
+  "kind": "number",
+  "old": "Aramaic_Targum_to_Proverbs.16.23\">Targ. Prov. XVI, 23</a>",
+  "new": "Aramaic_Targum_to_Proverbs.14.23\">Targ. Prov. XIV, 23</a>",
+  "why": "Typo in the digital text; the book prints XIV, and the verse quoted (h. text עצב) is Prov. 14:23 (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 39,
+  "entry": "A01021",
+  "kind": "word",
+  "old": "<i class=\"bn\">*Nif.</i> <span class=\"bf\">הֶאֱחִיז",
+  "new": "<i class=\"bn\">*Hif.</i> <span class=\"bf\">הֶאֱחִיז",
+  "why": "Typo in the digital text; the book prints \"*Hif.\" (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 100,
+  "entry": "A02619",
+  "kind": "letter",
+  "old": "ובותב א׳",
+  "new": "וכותב א׳",
+  "why": "Typo in the digital text (ב for כ) (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 81,
+  "entry": "A02115",
+  "kind": "letter",
+  "old": "אמר ר׳ יצהק דבי ר׳ אמי אנדיפה וכ׳",
+  "new": "אמר ר׳ יצחק דבי ר׳ אמי אנדיפה וכ׳",
+  "why": "Typo in the digital text (ה for ח) (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 96,
+  "entry": "A02516",
+  "kind": "letter",
+  "old": "וצים מיר כתים",
+  "new": "וצים מיד כתים",
+  "why": "Typo in the digital text (ר for ד); the verse is Num. 24:24 (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 249,
+  "entry": "C00941",
+  "kind": "letter",
+  "old": "v. <a class=\"x\" href=\"#A01360\">אָיֶן</a>)",
+  "new": "v. <a class=\"x\" href=\"#A00716\">אָוֶן</a>)",
+  "why": "Typo in the digital text (י for ו), and its link went to אָיַן; the entry meant is אָוֶן (p. 27), which explains this word (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 128,
+  "entry": "A03314",
+  "kind": "missing",
+  "old": "<i>to be firmly rooted</i>, , v.",
+  "new": "<i>to be firmly rooted</i>, √אש, v.",
+  "why": "\"√אש\" is missing in the digital text (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 294,
+  "entry": "D00450",
+  "kind": "number",
+  "old": "Lev. R. s. l; a. fr.",
+  "new": "Lev. R. s. 1; a. fr.",
+  "why": "The letter l typed for the figure 1 in the digital text (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 97,
+  "entry": "A02544",
+  "kind": "dup",
+  "old": "v. Poll.; v. Poll. X, 52",
+  "new": "v. Poll. X, 52",
+  "why": "\"v. Poll.\" is repeated in the digital text; the book prints it once (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 8,
+  "entry": "A00183",
+  "kind": "dup",
+  "old": "<span class=\"d\">= הַבֵּעַ, v. נבע",
+  "new": "<span class=\"d\">, v. נבע",
+  "why": "The second form is repeated in the digital text; the book prints it once (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 51,
+  "entry": "A01345",
+  "kind": "dup",
+  "old": " =<b> הִמְנוֹן</b>",
+  "new": "",
+  "why": "The second form is repeated in the digital text; the book prints it once (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 62,
+  "entry": "A01672",
+  "kind": "dup",
+  "old": "<span class=\"d\">, עָכוּז<span class=\"pos\"> m.</span>",
+  "new": "<span class=\"d\"><span class=\"pos\"> m.</span>",
+  "why": "The second form is repeated in the digital text; the book prints it once (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 52,
+  "entry": "A01381",
+  "kind": "dup",
+  "old": "<span class=\"n\">1)</span><span class=\"d\"> = 1) = אֵין אֲנִי",
+  "new": "<span class=\"n\">1)</span><span class=\"d\"> = אֵין אֲנִי",
+  "why": "\"1) =\" is repeated in the digital text (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 78,
+  "entry": "A02055",
+  "kind": "word",
+  "old": "Bab. ib. 151<sup>b</sup> מעצמין",
+  "new": "Bab. 151<sup>b</sup> מעצמין",
+  "why": "\"ib.\" is not in the book (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 79,
+  "entry": "A02060",
+  "kind": "order",
+  "old": "אֲמוּרִים דברים במה",
+  "new": "במה דברים אֲמוּרִים",
+  "why": "The two halves of the phrase are swapped in the digital text, where the book breaks it across two lines (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 18,
+  "entry": "A00444",
+  "kind": "order",
+  "old": "הסהר אגן",
+  "new": "אגן הסהר",
+  "why": "The two halves of the phrase are swapped in the digital text, where the book breaks it across two lines (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 34,
+  "entry": "A00888",
+  "kind": "order",
+  "old": "התורה מן",
+  "new": "מן התורה",
+  "why": "The two halves of the phrase are swapped in the digital text, where the book breaks it across two lines (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 198,
+  "entry": "B01353",
+  "kind": "order",
+  "old": "ט׳ איתבשרת ב׳",
+  "new": "ב׳ ט׳ איתבשרת",
+  "why": "The two halves of the phrase are swapped in the digital text, where the book breaks it across two lines (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 8,
+  "entry": "A00195",
+  "kind": "order",
+  "old": "רוֹכֵל אַבְקַת",
+  "new": "אַבְקַת רוֹכֵל",
+  "why": "The two halves of the phrase are swapped in the digital text, where the book breaks it across two lines (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 74,
+  "entry": "A01960",
+  "kind": "order",
+  "old": "יש וכ׳ אפשר",
+  "new": "אפשר יש וכ׳",
+  "why": "The two halves of the phrase are swapped in the digital text, where the book breaks it across two lines (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 76,
+  "entry": "A02010",
+  "kind": "order",
+  "old": "הכי אמטול",
+  "new": "אמטול הכי",
+  "why": "The two halves of the phrase are swapped in the digital text, where the book breaks it across two lines (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 215,
+  "entry": "C00252",
+  "kind": "order",
+  "old": "(את ה)סאה בו ביום גָּדְשׁוּ",
+  "new": "בו ביום גָּדְשׁוּ (את ה)סאה",
+  "why": "The two halves of the phrase are swapped in the digital text, where the book breaks it across two lines (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 243,
+  "entry": "C00836",
+  "kind": "order",
+  "old": "ובג׳ כסף … יוצאים",
+  "new": "<span class=\"h\">יוצאים . . ובג׳ כסף</span>",
+  "why": "The two halves of the phrase are swapped in the digital text, where the book breaks it across two lines (the dots as the user typed them) (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 9,
+  "entry": "A00202",
+  "kind": "order",
+  "old": "לא׳ אינה",
+  "new": "אינה לא׳",
+  "why": "The two halves of the phrase are swapped in the digital text, where the book breaks it across two lines (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 16,
+  "entry": "A00386",
+  "kind": "order",
+  "old": "וכ׳ בן שהמר",
+  "new": "בן שהמר וכ׳",
+  "why": "The two halves of the phrase are swapped in the digital text, where the book breaks it across two lines (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 16,
+  "entry": "A00397",
+  "kind": "order",
+  "old": "אין את לזו וא׳",
+  "new": "וא׳ אין את לזו",
+  "why": "The two halves of the phrase are swapped in the digital text, where the book breaks it across two lines (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 10,
+  "entry": "A00235",
+  "kind": "order",
+  "old": "אורחא א׳",
+  "new": "א׳ אורחא",
+  "why": "The two halves of the phrase are swapped in the digital text, where the book breaks it across two lines (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 34,
+  "entry": "A00877",
+  "kind": "order",
+  "old": "איכא סהדי באוריא הא",
+  "new": "הא איכא סהדי באוריא",
+  "why": "The two halves of the phrase are swapped in the digital text, where the book breaks it across two lines (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 35,
+  "entry": "A00914",
+  "kind": "order",
+  "old": "וכ׳ איידי דאוושו",
+  "new": "איידי דאוושו וכ׳",
+  "why": "The two halves of the phrase are swapped in the digital text, where the book breaks it across two lines (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 35,
+  "entry": "A00914",
+  "kind": "order",
+  "old": "הלין דא׳ וכ׳ משום",
+  "new": "הלין משום דא׳ וכ׳",
+  "why": "The two halves of the phrase are swapped in the digital text, where the book breaks it across two lines (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 58,
+  "entry": "A01541",
+  "kind": "order",
+  "old": "איפוסֵיהֶן אין מתקנין",
+  "new": "אין מתקנין איפוסֵיהֶן",
+  "why": "The two halves of the phrase are swapped in the digital text, where the book breaks it across two lines (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 99,
+  "entry": "A02598",
+  "kind": "order",
+  "old": "א' בשחור",
+  "new": "בשחור א'",
+  "why": "The two halves of the phrase are swapped in the digital text, where the book breaks it across two lines (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 100,
+  "entry": "A02619",
+  "kind": "order",
+  "old": "אפוכי בני",
+  "new": "בני אפוכי",
+  "why": "The two halves of the phrase are swapped in the digital text, where the book breaks it across two lines (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 14,
+  "entry": "A00338",
+  "kind": "order",
+  "old": "גינא וכ' דא'",
+  "new": "דא' גינא וכ'",
+  "why": "The two halves of the phrase are swapped in the digital text, where the book breaks it across two lines (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 32,
+  "entry": "A00842",
+  "kind": "order",
+  "old": "לארבעה וכ׳ א׳",
+  "new": "א׳ לארבעה וכ׳",
+  "why": "The two halves of the phrase are swapped in the digital text, where the book breaks it across two lines (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 34,
+  "entry": "A00877",
+  "kind": "order",
+  "old": "אוריה מאי",
+  "new": "מאי אוריה",
+  "why": "The two halves of the phrase are swapped in the digital text, where the book breaks it across two lines (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 34,
+  "entry": "A00888",
+  "kind": "order",
+  "old": "ליה א׳ … מרתח׳",
+  "new": "<span class=\"h\">א׳ ..... מרתח׳ ליה</span>",
+  "why": "The two halves of the phrase are swapped in the digital text, where the book breaks it across two lines (five dots, as printed) (the user, Line ends check, 25 Dec 2026; checked on the scan)."
  }
 ]
