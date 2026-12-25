@@ -147,7 +147,7 @@ On the 2,047 lines of pp. 1-300 marked Right or Fixed by 25 Dec 2026, by how far
 | not every word; an end moves | 98 | 67 |
 | (only one reader, and it agrees with the present ends) | 63 | 57 |
 
-So the first two rows can be taken by machine and the rest need a look. It writes proposals only; it is not yet wired into `linereview.py` or `kraken_prep.py`. A proposal also says `swapped` where the site has two Hebrew words at the break the other way round from the book, and `clash` where two neighbouring lines do not meet.
+So the first two rows can be taken by machine and the rest need a look. It writes proposals only. `kraken_prep.py --ends FILE` (any command; off by default) takes the lines' texts from its `proposals.json`, or from `line_texts.json` in Jastrow-Notes: lines both readers read in full become the tier `ends`, lines compared with the scan `eye`, and the user's marks and the held-out pages still come first. `linereview.py` itself is unchanged. A proposal also says `swapped` where the site has two Hebrew words at the break the other way round from the book, and `clash` where two neighbouring lines do not meet.
 
 `line_ends.py split` (same options) joins the Hebrew that ends a line to the Hebrew that begins the next and lists the phrases whose words the site has in another order: 23 on pp. 1-300, all confirmed on the scan, from the 4,575 lines of the Line Check page (plus one false one, 82:57).
 

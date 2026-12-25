@@ -14,6 +14,14 @@ Each line of the review gets one of these:
   check     the rest: for the user, on check.html, the site's text as printed proposed, Gemini shown as a reader
   dots      the text has "…": the book's number of dots is not known, so the user writes it (also on check.html);
             an "…" the user leaves in a line marked Right or Fixed is three dots (user_text)
+  ends      (only with --ends) both r6 readers place the line alike and read every word of it (line_ends.py): the
+            text cut there, in place of linereview.py's; about 99 in 100 right
+  eye       (only with --ends) Claude compared the line with its scan (line_texts.json): that text
+
+--ends FILE takes the lines' texts from line_ends.py's proposals.json or from line_texts.json (Jastrow-Notes,
+line-ends/). Off by default. The user's marks and the held-out pages come first; a line the file calls bad is left
+out; where the readers agree on the ends but did not read every word, the text is cut there, the "estimated" flag is
+dropped, and the line is sorted as before. --hold applies as always.
 
 The training text is the site's as the book prints it: no space before a comma ("X, v.", the site has "X , v.");
 "=" without spaces, a divided word with its hyphen and raised folio letters (done by linereview.py). Final stops
@@ -192,8 +200,28 @@ DOUBTED = {"%s:%d" % (x[1], x[2]) for x in json.load(open(_DF, encoding="utf-8")
 HOLD_LINES = set()
 
 
-def classify(recs, marks, gem, vis=None, kr=None):
-    vis, kr = vis or {}, kr or {}
+def load_ends(f):
+    """--ends: line_ends.py's proposals.json or line_texts.json (either may be gzipped) -> (page, kid) -> (how, text):
+    how: "eye" (compared with the scan), "ends" (both r6 readers read every word of it), "cut" (they agree on the
+    ends, not on every word), "user" (answered by the user on the review page), "out" (no line, or not for training).
+    Lines still open, and proposals that clash with a neighbour or have swapped Hebrew, are not taken"""
+    if not f: return {}
+    import gzip
+    f = os.path.expanduser(f)
+    out = {}
+    for x in json.load(gzip.open(f, "rt", encoding="utf-8") if f.endswith(".gz") else open(f, encoding="utf-8")):
+        pg, t = str(x.get("page") or x["id"].split("-")[0]), x.get("text", x.get("new")) or ""
+        if "by" in x:                                                # line_texts.json
+            how = {"Claude, on the scan": "eye", "both readers": "ends", "user, review page": "user", "bad line": "out",
+                   "user: bad": "out", "user: skip": "out"}.get(x["by"])   # "user, old page": the marks have it
+        elif x.get("votes") != 2 or x.get("clash") or x.get("swapped") or x["verdict"] not in ("same", "move"): how = None
+        else: how = "ends" if all(x["reads"]) else "cut"
+        if how and (t or how == "out"): out[(pg, x["kid"])] = (how, t)
+    return out
+
+
+def classify(recs, marks, gem, vis=None, kr=None, ends=None):
+    vis, kr, ends = vis or {}, kr or {}, ends or {}
     for r in recs:
         if r["page"] in kr: r["readers"]["kraken_b1"] = kr[r["page"]].get(r["kid"], "")
         if r["page"] in vis: r["readers"]["vision"] = vis[r["page"]].get(r["kid"], "")
@@ -210,14 +238,26 @@ def classify(recs, marks, gem, vis=None, kr=None):
             else:
                 r["tier"] = "out"
             continue
+        how, new = ends.get((r["page"], r["kid"]), (None, ""))
+        moved = False
+        if how == "out":
+            r["tier"], r["why"] = "out", "no line (--ends)"; continue
+        if how:
+            new = printed(new)
+            moved = nz(new) != nz(r["text"])
+            r["text"], r["flags"] = new, [x for x in r["flags"] if x != "estimated"]
         if "…" in r["text"]:
             r["tier"] = "dots"; continue
+        if how == "eye":
+            r["tier"] = "eye"; continue
         if "%s:%d" % (r["page"], r["rank"]) in DOUBTED:      # 10 Nov: admitted lines the trained Tesseract reads
             r["tier"], r["why"] = "check", "tess_pdf_doubt"; continue   # otherwise, with the PDF layer or stock Tesseract
+        if how == "ends":
+            r["tier"] = "ends"; continue
         flags = set(r["flags"]) & DISPUTE_FLAGS
         if r.get("near_flag"): flags.add("next_to_flagged")
         most = max([n for *_, n in r["sitew"]] or [0])
-        if not flags and most < 2 and not r["extra"]:
+        if not flags and most < 2 and not r["extra"] and not moved:     # (its counts are of the old cut)
             r["tier"] = "agree"; continue
         if r["readers"].get("kraken_b1") and same_reading(r["text"], r["readers"]["kraken_b1"]):
             r["tier"] = "kraken"; continue
@@ -258,6 +298,11 @@ def setup(a):
     for (pg, kid), t in load_fixes().items():      # applied as a mark of their own, after the user's
         site = next((r["site"] for r in rv["lines"] if r["page"] == pg and r["kid"] == kid), None)
         if site is not None: marks[(pg, kid)] = {"page": pg, "kid": kid, "status": "fixed", "site": site, "text": t}
+    ends = load_ends(a.ends)
+    for r in rv["lines"]:                          # the user's later answers, over his older marks
+        how, t = ends.get((r["page"], r["kid"]), (None, ""))
+        if how == "user": marks[(r["page"], r["kid"])] = {"page": r["page"], "kid": r["kid"], "status": "fixed", "site": r["site"], "text": t}
+        if how in ("eye", "ends", "cut", "user"): r["flags"] = [x for x in r["flags"] if x != "estimated"]
     mark_neighbours(rv["lines"])
     import vision_lines as VL          # Google Cloud Vision's readings, for the pages read so far (vision_lines.py)
     vis = {}
@@ -268,10 +313,10 @@ def setup(a):
     for p in {r["page"] for r in rv["lines"]}:
         f = os.path.join(paths.WORK, "audit", "pages", "p%04d" % int(p), KRAKEN_READER)
         if os.path.exists(f): kr[p] = {k["id"]: k["kraken"] for k in LR.kraken_lines(f)}
-    return rv, edge_dups(classify(rv["lines"], marks, load_cache(), vis, kr))
+    return rv, edge_dups(classify(rv["lines"], marks, load_cache(), vis, kr, ends))
 
 
-ADMITTED = ("checked", "agree", "kraken", "gemini", "vision")
+ADMITTED = ("checked", "agree", "kraken", "gemini", "vision", "ends", "eye")
 
 
 def edge_dups(recs):
@@ -301,11 +346,11 @@ def cmd_plan(a):
     c = Counter(r["tier"] for r in recs)
     pages = sorted({int(r["page"]) for r in recs})
     print("%d lines on %d pages (%s-%s)" % (len(recs), len(pages), pages[0], pages[-1]))
-    for t in ("checked", "agree", "kraken", "gemini", "vision", "disputed", "check", "dots", "out", "held"):
+    for t in (*ADMITTED, "disputed", "check", "dots", "out", "held"):
         if c[t]:
             n = [r for r in recs if r["tier"] == t]
             print("  %-9s %5d  (with Hebrew %d)" % (t, len(n), sum(1 for r in n if has_heb(r["text"]))))
-    adm = sum(c[t] for t in ("checked", "agree", "kraken", "gemini", "vision"))
+    adm = sum(c[t] for t in ADMITTED)
     print("admitted for training now: %d; for the user to check: %d" % (adm, c["check"] + c["dots"] + c["disputed"]))
     if a.gemini_estimate:
         two = sum(1 for r in recs if r["tier"] == "disputed" and r.get("two"))
@@ -438,13 +483,15 @@ def main():
     ap.add_argument("--on", choices=["two", "all"], default="two",
                     help="gemini: only lines where just two readers differ and nothing is flagged (default), or all disputed")
     ap.add_argument("--threads", type=int, default=6)
-    ap.add_argument("--tiers", default="checked,agree,kraken,gemini,vision", help="export: which tiers go in")
+    ap.add_argument("--tiers", default=",".join(ADMITTED), help="export: which tiers go in")
     ap.add_argument("--xml", default="kraken_mccatmus.xml")
     ap.add_argument("--logical", dest="visual", action="store_false",
                     help="export: labels in reading order (for ketos --reorder) instead of display order")
     ap.add_argument("--points", action="store_true",
                     help="export: keep vowel points in the labels (default: letters and punctuation only)")
     ap.add_argument("--hold", help="export: a JSON list of \"page:rank\" lines kept out of training (a test set)")
+    ap.add_argument("--ends", metavar="FILE", help="take the lines' texts from line_ends.py's proposals.json or from "
+                    "line_texts.json, where both r6 readers or a look at the scan settled them (default: not used)")
     ap.add_argument("--out", default=os.path.join(paths.WORK, "kraken", "train"))
     a = ap.parse_args()
     if a.hold: HOLD_LINES.update(json.load(open(a.hold)))
