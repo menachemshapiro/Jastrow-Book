@@ -153,6 +153,19 @@ So the first two rows can be taken by machine and the rest need a look. It write
 
 `pack_lines.py` (run in kraken's environment) puts every line's readings from `work/` into one small file that `line_ends.py` reads, to upload to a chat; with `--crops` it packs the images of the lines left open.
 
+## The next pages, in one command
+
+```
+bash build/audit/next_pages.sh 301 600        # cut into lines, read by both r6 readers, laid beside the site, sent
+bash build/audit/send_to_notes.sh 1 300       # only the sending: page images, readings, training scripts
+```
+
+`next_pages.sh` keeps what is done: run it again after a stop or a failed page. It sends to branch `scans` of Jastrow-Notes, which is kept apart from `main` (`pack_pages.py` makes the images: one bit a pixel, fifty pages to a zip). Neither script changes the site or a mark.
+
+## Vowel points without a scan (`point_checks.py`)
+
+Lists pointing that cannot be right in itself (two vowels on one letter, a dagesh in ח, a holam on the letter before its vav). Whether a possible pointing is the book's needs the scan: the readers so far were trained without points.
+
 ## Measuring it
 
 `tests/measure.py` says whether a change to the audit makes it better (AUDIT_PLAN.md, "How we know it is getting better"). It plants errors of the kinds Sefaria's text has in a copy of `data/` (`tests/plant.py`: typos rn/m, c/e, n/u, u/n, h/b; one or two words missing; a phrase doubled; two Hebrew words swapped; a headword letter changed for a look-alike; a folio digit), audits the unchanged site and the copy, and counts:

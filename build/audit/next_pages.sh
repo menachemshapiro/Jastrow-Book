@@ -1,0 +1,83 @@
+#!/bin/bash
+# The next pages, from the scan to every line's readings, then sent to Jastrow-Notes (send_to_notes.sh).
+#   1. kraken cuts each page into lines            kraken_mccatmus.xml
+#   2. kraken r6 reads them                        kraken_r6.xml       (odd pages by the even model and the reverse)
+#   3. Tesseract r6 reads them                     tess_line_r6.json
+#   4. the site's text is laid beside each line    work/audit/lines/bFIRST-LAST/
+#   5. everything is sent
+# usage: bash build/audit/next_pages.sh FIRST LAST
+# What is done is kept: if it stops, run the same command again and it goes on from there.
+# If it can't tell which files the r6 models are, give them: K_EVEN=/path K_ODD=/path bash build/audit/next_pages.sh ...
+set -euo pipefail
+cd "$(dirname "$0")/../.."
+[ $# = 2 ] || { echo "usage: bash build/audit/next_pages.sh FIRST LAST"; exit 1; }
+first=$1; last=$2; jobs=${JOBS:-3}
+J=${JASTROW_HOME:-$HOME/jastrow}
+W=$(python3 -c "import sys; sys.path.insert(0,'build'); import paths; print(paths.WORK)")
+P=$W/audit/pages
+SEG=${SEG_MODEL:-$HOME/.local/share/htrmopo/78d7d26e-50b3-55f8-b839-c7a882ea2053/McCATMuS_nfd_nofix_V1.mlmodel}
+say() { echo "=== $(date '+%H:%M')  $*"; }
+
+# which files are the r6 models: as kraken_eval.py noted them when it read or scored with them
+find_model() { python3 - "$W" "$1" <<'PY'
+import glob, json, os, sys
+w, half = sys.argv[1:]
+got = set()
+for f in glob.glob(os.path.join(w, "kraken", "eval", "*", "model.json")):
+    n, m = os.path.basename(os.path.dirname(f)).lower(), json.load(open(f))["model"]
+    if ("r6" in n or "r6" in m.split("kraken")[-1]) and (half in n or half in m) and os.path.exists(m): got.add(os.path.realpath(m))
+if len(got) != 1:
+    sys.stderr.write("r6 %s model: %s\n" % (half, "not found" if not got else "more than one:\n  " + "\n  ".join(sorted(got))))
+    sys.exit(1)
+print(got.pop())
+PY
+}
+K_EVEN=${K_EVEN:-$(find_model even)} || { echo "Give the model: K_EVEN=/path bash $0 $first $last"; exit 1; }
+K_ODD=${K_ODD:-$(find_model odd)} || { echo "Give the model: K_ODD=/path bash $0 $first $last"; exit 1; }
+for f in "$K_EVEN" "$K_ODD" "$SEG" "$W/ocrtrain/models/jline_even_eng_r6.traineddata" "$W/ocrtrain/models/jline_odd_eng_r6.traineddata"; do
+  [ -e "$f" ] || { echo "Not found: $f"; exit 1; }; done
+say "kraken r6 even: $K_EVEN"; say "kraken r6 odd:  $K_ODD"
+
+pages=(); skipped=()
+for p in $(seq "$first" "$last"); do d=$(printf '%s/p%04d' "$P" "$p")
+  if [ -e "$d/page.png" ] && [ -e "$d/scan.json" ]; then pages+=("$p"); else skipped+=("$p"); fi; done
+[ ${#pages[@]} -gt 0 ] || { echo "No page images for pp. $first-$last in $P (audit.py makes them)."; exit 1; }
+[ ${#skipped[@]} = 0 ] || say "no image from the audit, left out: ${skipped[*]}"
+
+source "$J/kraken-venv/bin/activate"
+say "1. cutting ${#pages[@]} pages into lines"
+seg() { d=$(printf '%s/p%04d' "$1" "$3"); [ -e "$d/kraken_mccatmus.xml" ] && exit 0
+  kraken --threads 3 -x -i "$d/page.png" "$d/seg.part" segment -bl ocr -m "$2" > "$d/seg.log" 2>&1 \
+    && mv "$d/seg.part" "$d/kraken_mccatmus.xml" && rm -f "$d/seg.log" && echo "p. $3 cut" || echo "p. $3 FAILED, see $d/seg.log"; }
+export -f seg
+printf '%s\n' "${pages[@]}" | nice xargs -P "$jobs" -I{} bash -c 'seg "$@"' _ "$P" "$SEG" {}
+
+say "2. kraken r6 reads them"
+rd() { d=$(printf '%s/p%04d' "$1" "$4"); [ -e "$d/kraken_mccatmus.xml" ] || exit 0; [ -e "$d/kraken_r6.xml" ] && exit 0
+  if [ $(($4 % 2)) = 1 ]; then m=$2; h=even; else m=$3; h=odd; fi
+  python3 build/audit/kraken_eval.py read --model "$m" --name "r6_next_$h" --pages "$4" --into kraken_r6.part.xml --threads 3 \
+    && mv "$d/kraken_r6.part.xml" "$d/kraken_r6.xml" || echo "p. $4 FAILED"; }
+export -f rd
+printf '%s\n' "${pages[@]}" | nice xargs -P "$jobs" -I{} bash -c 'rd "$@"' _ "$P" "$K_EVEN" "$K_ODD" {}
+
+say "3. Tesseract r6 reads them"
+nice python3 build/audit/tess_lines.py read --pages "$first-$last" --tag _r6 --threads 8
+
+ready=(); bad=()
+for p in "${pages[@]}"; do d=$(printf '%s/p%04d' "$P" "$p")
+  if [ -e "$d/kraken_r6.xml" ] && [ -e "$d/tess_line_r6.json" ]; then ready+=("$p"); else bad+=("$p"); fi; done
+[ ${#bad[@]} = 0 ] || say "not read (run the same command again): ${bad[*]}"
+[ ${#ready[@]} -gt 0 ] || { echo "No page was read."; exit 1; }
+
+say "4. the site's text beside each line"
+S=$J/site-main                                                       # the live site's text, a folder of its own
+git fetch -q origin main
+if [ -e "$S/.git" ]; then git -C "$S" checkout -q --detach origin/main; else git worktree add -q --detach "$S" origin/main; fi
+deactivate 2>/dev/null || true
+source "$J/venv/bin/activate"
+nice python3 build/audit/linereview.py --pages "$(IFS=,; echo "${ready[*]}")" --site "$S" --name "b$first-$last"
+deactivate 2>/dev/null || true
+
+say "5. sending"
+bash build/audit/send_to_notes.sh "$first" "$last"
+say "done: ${#ready[@]} pages"
