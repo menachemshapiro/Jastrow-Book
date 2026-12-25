@@ -13657,5 +13657,197 @@
   "old": "ליה א׳ … מרתח׳",
   "new": "<span class=\"h\">א׳ ..... מרתח׳ ליה</span>",
   "why": "The two halves of the phrase are swapped in the digital text, where the book breaks it across two lines (five dots, as printed) (the user, Line ends check, 25 Dec 2026; checked on the scan)."
+ },
+ {
+  "page": 79,
+  "entry": "A02060",
+  "kind": "mark",
+  "old": "בד׳'א",
+  "new": "בד\"א",
+  "why": "Typo in the digital text: a geresh and an apostrophe for the gershayim the book prints (the user, 25 Dec 2026; each place checked on the scan)."
+ },
+ {
+  "page": 79,
+  "entry": "A02072",
+  "kind": "mark",
+  "old": "כ׳'מ",
+  "new": "כ\"מ",
+  "why": "Typo in the digital text: a geresh and an apostrophe for the gershayim the book prints (the user, 25 Dec 2026; each place checked on the scan)."
+ },
+ {
+  "page": 83,
+  "entry": "A02181",
+  "kind": "mark",
+  "old": "אע׳'פ",
+  "new": "אע\"פ",
+  "why": "Typo in the digital text: a geresh and an apostrophe for the gershayim the book prints (the user, 25 Dec 2026; each place checked on the scan)."
+ },
+ {
+  "page": 207,
+  "entry": "C00103",
+  "kind": "mark",
+  "old": "ואח׳'כ",
+  "new": "ואח\"כ",
+  "why": "Typo in the digital text: a geresh and an apostrophe for the gershayim the book prints (the user, 25 Dec 2026; each place checked on the scan)."
+ },
+ {
+  "page": 306,
+  "entry": "D00755",
+  "kind": "mark",
+  "old": "דכ׳'ץ",
+  "new": "דכ\"ץ",
+  "why": "Typo in the digital text: a geresh and an apostrophe for the gershayim the book prints (the user, 25 Dec 2026; each place checked on the scan)."
+ },
+ {
+  "page": 306,
+  "entry": "D00755",
+  "kind": "mark",
+  "old": "נצטד׳'ק",
+  "new": "נצטד\"ק",
+  "why": "Typo in the digital text: a geresh and an apostrophe for the gershayim the book prints (the user, 25 Dec 2026; each place checked on the scan)."
+ },
+ {
+  "page": 323,
+  "entry": "D01096",
+  "kind": "mark",
+  "old": "(abbrev. ד׳'א)",
+  "new": "(abbrev. ד\"א)",
+  "why": "Typo in the digital text: a geresh and an apostrophe for the gershayim the book prints (the user, 25 Dec 2026; each place checked on the scan)."
+ },
+ {
+  "page": 323,
+  "entry": "D01096",
+  "kind": "mark",
+  "old": "עם ד׳'א combined",
+  "new": "עם ד\"א combined",
+  "why": "Typo in the digital text: a geresh and an apostrophe for the gershayim the book prints (the user, 25 Dec 2026; each place checked on the scan)."
+ },
+ {
+  "page": 323,
+  "entry": "D01096",
+  "kind": "mark",
+  "old": "… ד׳'א וכ׳",
+  "new": "… ד\"א וכ׳",
+  "why": "Typo in the digital text: a geresh and an apostrophe for the gershayim the book prints (the user, 25 Dec 2026; each place checked on the scan)."
+ },
+ {
+  "page": 323,
+  "entry": "D01096",
+  "kind": "mark",
+  "old": "וד׳'א",
+  "new": "וד\"א",
+  "why": "Typo in the digital text: a geresh and an apostrophe for the gershayim the book prints (the user, 25 Dec 2026; each place checked on the scan)."
+ },
+ {
+  "page": 323,
+  "entry": "D01096",
+  "kind": "mark",
+  "old": "fr.—(ד׳'א)",
+  "new": "fr.—(ד\"א)",
+  "why": "Typo in the digital text: a geresh and an apostrophe for the gershayim the book prints (the user, 25 Dec 2026; each place checked on the scan)."
+ },
+ {
+  "page": 347,
+  "entry": "E00426",
+  "kind": "mark",
+  "old": "אע׳'ג",
+  "new": "אע\"ג",
+  "why": "Typo in the digital text: a geresh and an apostrophe for the gershayim the book prints (the user, 25 Dec 2026; each place checked on the scan)."
+ },
+ {
+  "page": 395,
+  "entry": "G00384",
+  "kind": "mark",
+  "old": "שא׳'א",
+  "new": "שא\"א",
+  "why": "Typo in the digital text: a geresh and an apostrophe for the gershayim the book prints (the user, 25 Dec 2026; each place checked on the scan)."
+ },
+ {
+  "page": 844,
+  "entry": "M02692",
+  "kind": "mark",
+  "old": "ע׳'י",
+  "new": "ע\"י",
+  "why": "Typo in the digital text: a geresh and an apostrophe for the gershayim the book prints (the user, 25 Dec 2026; each place checked on the scan)."
+ },
+ {
+  "page": 844,
+  "entry": "M02719",
+  "kind": "mark",
+  "old": "לאו׳'ה",
+  "new": "לאו\"ה",
+  "why": "Typo in the digital text: a geresh and an apostrophe for the gershayim the book prints (the user, 25 Dec 2026; each place checked on the scan)."
+ },
+ {
+  "page": 917,
+  "entry": "N00948",
+  "kind": "mark",
+  "old": "י׳'נ",
+  "new": "י\"נ",
+  "why": "Typo in the digital text: a geresh and an apostrophe for the gershayim the book prints (the user, 25 Dec 2026; each place checked on the scan)."
+ },
+ {
+  "page": 921,
+  "entry": "N01007",
+  "kind": "mark",
+  "old": "ר׳'א",
+  "new": "ר\"א",
+  "why": "Typo in the digital text: a geresh and an apostrophe for the gershayim the book prints (the user, 25 Dec 2026; each place checked on the scan)."
+ },
+ {
+  "page": 955,
+  "entry": "O00154",
+  "kind": "mark",
+  "old": "כ׳'ג",
+  "new": "כ\"ג",
+  "why": "Typo in the digital text: a geresh and an apostrophe for the gershayim the book prints (the user, 25 Dec 2026; each place checked on the scan)."
+ },
+ {
+  "page": 978,
+  "entry": "O00627",
+  "kind": "mark",
+  "old": "וא׳'ל",
+  "new": "וא\"ל",
+  "why": "Typo in the digital text: a geresh and an apostrophe for the gershayim the book prints (the user, 25 Dec 2026; each place checked on the scan)."
+ },
+ {
+  "page": 986,
+  "entry": "O00810",
+  "kind": "mark",
+  "old": "הקב׳'ה",
+  "new": "הקב\"ה",
+  "why": "Typo in the digital text: a geresh and an apostrophe for the gershayim the book prints (the user, 25 Dec 2026; each place checked on the scan)."
+ },
+ {
+  "page": 1012,
+  "entry": "O01323",
+  "kind": "mark",
+  "old": "שע׳'ג",
+  "new": "שע\"ג",
+  "why": "Typo in the digital text: a geresh and an apostrophe for the gershayim the book prints (the user, 25 Dec 2026; each place checked on the scan)."
+ },
+ {
+  "page": 1032,
+  "entry": "O01711",
+  "kind": "mark",
+  "old": "לע׳'ל",
+  "new": "לע\"ל",
+  "why": "Typo in the digital text: a geresh and an apostrophe for the gershayim the book prints (the user, 25 Dec 2026; each place checked on the scan)."
+ },
+ {
+  "page": 1099,
+  "entry": "P01053",
+  "kind": "mark",
+  "old": "הב׳'ע",
+  "new": "הב\"ע",
+  "why": "Typo in the digital text: a geresh and an apostrophe for the gershayim the book prints (the user, 25 Dec 2026; each place checked on the scan)."
+ },
+ {
+  "page": 1269,
+  "entry": "R00224",
+  "kind": "mark",
+  "old": "ע׳'י",
+  "new": "ע\"י",
+  "why": "Typo in the digital text: a geresh and an apostrophe for the gershayim the book prints (the user, 25 Dec 2026; each place checked on the scan)."
  }
 ]
