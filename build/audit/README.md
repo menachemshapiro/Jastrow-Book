@@ -142,12 +142,14 @@ On the 2,047 lines of pp. 1-300 marked Right or Fixed by 25 Dec 2026, by how far
 | Both readers place the line alike, and... | Marked lines | Right |
 |---|---|---|
 | read every word of it; the ends stay | 925 | 924 |
-| read every word of it; an end moves | 303 | 296 |
-| not every word; the ends stay | 636 | 616 |
-| not every word; an end moves | 100 | 68 |
-| (only one reader, and it agrees with the present ends) | 65 | 59 |
+| read every word of it; an end moves | 302 | 296 |
+| not every word; the ends stay | 641 | 620 |
+| not every word; an end moves | 98 | 67 |
+| (only one reader, and it agrees with the present ends) | 63 | 57 |
 
 So the first two rows can be taken by machine and the rest need a look. It writes proposals only; it is not yet wired into `linereview.py` or `kraken_prep.py`. A proposal also says `swapped` where the site has two Hebrew words at the break the other way round from the book, and `clash` where two neighbouring lines do not meet.
+
+`line_ends.py split` (same options) joins the Hebrew that ends a line to the Hebrew that begins the next and lists the phrases whose words the site has in another order: 23 on pp. 1-300, all confirmed on the scan, from the 4,575 lines of the Line Check page (plus one false one, 82:57).
 
 `pack_lines.py` (run in kraken's environment) puts every line's readings from `work/` into one small file that `line_ends.py` reads, to upload to a chat; with `--crops` it packs the images of the lines left open.
 

@@ -16,6 +16,7 @@ score    how often the placed ends match the lines a person has marked Right or 
 propose  the unmarked lines, each with a verdict: same (both readers, or one, end the line where it ends now), move
          (both agree on other ends), unsure; "swapped": the site has the two Hebrew words at the break in the
          wrong order; "clash": the line and its neighbour do not meet
+split    Hebrew phrases the book breaks across two lines, joined and compared with the site's word order
 Nothing is written but --out: marks, training files and the site's text are left alone."""
 import argparse, collections, gzip, json, os, re, sys
 from difflib import SequenceMatcher
@@ -89,6 +90,12 @@ class Placer:
                 for j in range(max(i, i + n - 5), min(len(T), i + n + 4)):
                     f = self._score(i, j, r, hy)
                     if best is None or f["score"] > best["score"]: best = f
+        if best and not best["tail"] and best["j"] + 1 < len(T):
+            # a lone sense or homonym number left at an entry's end ("v. X 3).") stands on this line, whether or not the
+            # readers saw it: the next entry begins a line of its own
+            x = best["j"] + 1
+            if re.fullmatch(r"\d{1,2}|[ivx]{1,4}", T[x]["k"]) and not self.starts_entry(x) and (x + 1 == len(T) or self.starts_entry(x + 1)):
+                best["j"] = x
         if best: best["score"] = round(best["score"] / (2 * sum(map(len, r))), 3)
         return best
 
@@ -173,7 +180,8 @@ class Placer:
             if o in P.bounds and out and not out[-1].isspace(): out.append(" ")
             c = P.plain[o]
             out.append(LR.RAISED.get(c, c) if "sup" in P.attrs[o][4] else c)
-        s = re.sub(r"\s*=\s*", "=", re.sub(r"\s+", " ", "".join(out))).strip() + end
+        s = re.sub(r"\s*=\s*", "=", re.sub(r"\s+", " ", "".join(out))).strip()
+        if end: s = s.rstrip("-\u2010") + end                              # a word the site itself writes with a hyphen
         s = re.sub(r"\s+([,;:.)\]])", r"\1", s)
         return re.sub(r"\bi\.e\.", "i. e.", re.sub(r"\be\.g\.", "e. g.", s))
 
@@ -270,11 +278,59 @@ def propose(W, out):
     return recs
 
 
+def hebrew_run(reading, end):
+    """the Hebrew words a reading ends (or begins) with, in reading order"""
+    ws = [w for w in re.sub(r"[()\[\]\u2026]", " ", GLUED.sub(" ", reading)).split() if letters(w)]
+    out = []
+    for w in (reversed(ws) if end else ws):
+        if not is_heb(letters(w)) or re.search("[A-Za-z0-9]", w): break
+        out.append(letters(w))
+    return out[::-1] if end else out
+
+
+def split(W, out=None):
+    """phrases the book breaks across two lines, read as one: the Hebrew that ends a line joined to the Hebrew that
+    begins the next, and where the site has the same words in another order. A list of forms (words parted by commas,
+    or a headword) is left out: the book prints those left to right, so the readers give them turned round"""
+    recs, c = [], collections.Counter()
+    for id_, r in W.lines.items():
+        n = W.lines.get("%s-%d" % (r["page"], r["rank"] + 1))
+        if not n: continue
+        c["pairs of lines"] += 1
+        hs = []
+        for x in READERS:
+            h = hebrew_run(r["readers"].get(x) or "", True)[-4:], hebrew_run(n["readers"].get(x) or "", False)[:4]
+            if h[0] and h[1] and h not in hs: hs.append(h)
+        if not hs: continue
+        c["Hebrew on both sides of the break"] += 1
+        T = W.pages.get(r["page"]) or W.pages.setdefault(r["page"], Placer(W.book.page(r["page"])))
+        K = [w["k"] for w in T.w]
+        if any(K[i:i + 2] == [a[-1], b[0]] for a, b in hs for i in range(len(K) - 1)):
+            c["the site has them in this order"] += 1; continue
+        hit = None
+        for a, b in hs:                                             # the longest stretch round the break that fits
+            for x in range(len(a), 0, -1):
+                for y in range(len(b), 0, -1):
+                    k = sorted(a[-x:] + b[:y])
+                    i = next((i for i in range(len(K) - x - y + 1) if sorted(K[i:i + x + y]) == k), None)
+                    if i is not None and (hit is None or x + y > hit[0]): hit = (x + y, i, a[-x:], b[:y])
+        if not hit: c["not found on the site as read"] += 1; continue
+        w = T.w[hit[1]:hit[1] + hit[0]]
+        site = T.p.plain[w[0]["a"]:w[-1]["b"]]
+        if w[0]["eid"] != w[-1]["eid"] or "," in site or any("hw" in T.p.attrs[x["a"]][4] for x in w):
+            c["a list of forms, or two entries"] += 1; continue
+        c["in another order on the site"] += 1
+        recs.append({"id": id_, "next": n["page"] + "-" + str(n["rank"]), "book": hit[2:], "eid": w[0]["eid"], "site": site})
+    for k, v in c.items(): print("%-36s %d" % (k, v))
+    for x in recs: print(x["id"], "| book:", " ".join(x["book"][0]), "/", " ".join(x["book"][1]), "| site:", x["site"])
+    if out: json.dump(recs, open(out, "w"), ensure_ascii=False, indent=0)
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("what", choices=("score", "propose"))
+    ap.add_argument("what", choices=("score", "propose", "split"))
     ap.add_argument("--lines", required=True); ap.add_argument("--marks"); ap.add_argument("--site", default=ST.REPO)
     ap.add_argument("--out", default="proposals.json")
     a = ap.parse_args()
     W = Work(a)
-    score(W) if a.what == "score" else propose(W, a.out)
+    score(W) if a.what == "score" else split(W, a.out) if a.what == "split" else propose(W, a.out)
