@@ -24,8 +24,9 @@ import glob, json, os, sys
 w, half = sys.argv[1:]
 got = set()
 for f in glob.glob(os.path.join(w, "kraken", "eval", "*", "model.json")):
-    n, m = os.path.basename(os.path.dirname(f)).lower(), json.load(open(f))["model"]
-    if ("r6" in n or "r6" in m.split("kraken")[-1]) and (half in n or half in m) and os.path.exists(m): got.add(os.path.realpath(m))
+    m = json.load(open(f))["model"]
+    # by the model's own folder (model_even, model_odd): the names under eval/ can say which PAGES were read instead
+    if "/r6/" in m and os.path.basename(os.path.dirname(m)) == "model_" + half and os.path.exists(m): got.add(os.path.realpath(m))
 if len(got) != 1:
     sys.stderr.write("r6 %s model: %s\n" % (half, "not found" if not got else "more than one:\n  " + "\n  ".join(sorted(got))))
     sys.exit(1)
