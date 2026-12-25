@@ -128,6 +128,17 @@ python3 build/audit/linereview.py --pages 13,151 --site ~/jastrow/jb-site --name
 xdg-open work/audit/lines/NAME/index.html
 ```
 
+## Line ends from the trained readers (`line_ends.py`)
+
+`linereview.py` cuts the site's text into lines by what stock Tesseract and the PDF's text layer saw, which is often wrong at a line's first and last word. `line_ends.py` places each line by the r6 readings instead: the run of the page's words that best fits what kraken_r6 read, and separately tess_r6; an end is moved only when both choose the same run. The text always comes from the site, never from a reader.
+
+```
+python3 build/audit/line_ends.py score   --lines lines.json --marks marks.jsonl --site ~/jastrow/jb-site
+python3 build/audit/line_ends.py propose --lines lines.json --marks marks.jsonl --site ~/jastrow/jb-site --out proposals.json
+```
+
+On the 2,047 lines of pp. 1-300 marked Right or Fixed by 25 Dec 2026: of 403 lines whose ends were wrong, both readers agree on 384 and 357 of those are right; of 1,644 whose ends were right, they agree on 1,580 and 1,546 of those are right. It writes proposals only; it is not yet wired into `linereview.py` or `kraken_prep.py`.
+
 ## Measuring it
 
 `tests/measure.py` says whether a change to the audit makes it better (AUDIT_PLAN.md, "How we know it is getting better"). It plants errors of the kinds Sefaria's text has in a copy of `data/` (`tests/plant.py`: typos rn/m, c/e, n/u, u/n, h/b; one or two words missing; a phrase doubled; two Hebrew words swapped; a headword letter changed for a look-alike; a folio digit), audits the unchanged site and the copy, and counts:
