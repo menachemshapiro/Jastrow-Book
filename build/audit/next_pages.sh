@@ -4,7 +4,7 @@
 #      and lines cut off on the left are made whole  widen_lines.py (the first cut is kept: kraken_mccatmus.cut.xml)
 #   2. kraken r6 reads them                        kraken_r6.xml       (odd pages by the even model and the reverse)
 #   3. Tesseract r6 reads them                     tess_line_r6.json
-#   4. the site's text is laid beside each line    work/audit/lines/bFIRST-LAST/
+#   4. the site's text is laid beside each line    work/audit/lines/bFIRST-LAST/  (a hundred pages in each)
 #   5. everything is sent
 # usage: bash build/audit/next_pages.sh FIRST LAST
 # What is done is kept: if it stops, run the same command again and it goes on from there.
@@ -75,13 +75,22 @@ for p in "${pages[@]}"; do d=$(printf '%s/p%04d' "$P" "$p")
 [ ${#bad[@]} = 0 ] || say "not read (run the same command again): ${bad[*]}"
 [ ${#ready[@]} -gt 0 ] || { echo "No page was read."; exit 1; }
 
-say "4. the site's text beside each line"
+say "4. the site's text beside each line"; parts=()
 S=$J/site-main                                                       # the live site's text, a folder of its own
 git fetch -q origin main
 if [ -e "$S/.git" ]; then git -C "$S" checkout -q --detach origin/main; else git worktree add -q --detach "$S" origin/main; fi
 deactivate 2>/dev/null || true
 source "$J/venv/bin/activate"
-nice python3 build/audit/linereview.py --pages "$(IFS=,; echo "${ready[*]}")" --site "$S" --name "b$first-$last"
+# a page whose columns the audit could not find has no OCR to lay the text beside: left out, or it would stop all the others
+noocr=(); pids=(); bad4=0
+for p in "${ready[@]}"; do
+  if grep -q '"ocr": {' "$(printf '%s/p%04d/scan.json' "$P" "$p")"; then parts[$(((p - first) / 100))]+="${parts[$(((p - first) / 100))]:+,}$p"; else noocr+=("$p"); fi; done
+[ ${#noocr[@]} = 0 ] || say "no columns found by the audit, not sent (see COLUMNS in scan.py): ${noocr[*]}"
+for i in "${!parts[@]}"; do a=$((first + i * 100)); b=$((a + 99)); [ "$b" -le "$last" ] || b=$last
+  nice python3 build/audit/linereview.py --pages "${parts[$i]}" --site "$S" --name "b$a-$b" & pids+=($!)
+  [ ${#pids[@]} -lt "$jobs" ] || { for q in "${pids[@]}"; do wait "$q" || bad4=1; done; pids=(); }; done
+for q in ${pids[@]+"${pids[@]}"}; do wait "$q" || bad4=1; done
+[ "$bad4" = 0 ] || { say "step 4 stopped on an error, above; nothing sent. What was read is kept"; exit 1; }
 deactivate 2>/dev/null || true
 
 say "5. sending"

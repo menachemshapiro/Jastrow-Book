@@ -511,6 +511,23 @@ def process(pid, scans, workdir, dpi, force=False):
     return finish(pid, img, lay, os.path.basename(pdf), pn, wd, out, dpi)
 
 
+# columns given by hand, in the pixels of the page's page.png, for a page on which layout() finds no gutter:
+# p. 460, whose rule leans, so that no upright strip is free of ink (measured 26 Dec 2026)
+COLUMNS = {460: {"header": [66, 64, 2747, 124], "L": [60, 200, 1392, 3855], "R": [1424, 200, 2760, 3855]}}
+
+
+def by_hand(pid, img, lay):
+    """layout()'s answer, or the columns of COLUMNS where it failed"""
+    c = COLUMNS.get(int(pid))
+    if "error" not in lay or not c: return lay
+    ink = np.asarray(img) < lay["thr"]
+    x0, y0, x1, y1 = c["L"]
+    return {"thr": lay["thr"], "body": lay["body"], "lineh": float(line_pitch(ink, x0, x1, y0, y1)), "gutter": [x1, c["R"][0]],
+            "rule": False, "rules": [], "header": c["header"], "footer": None, "bands": [],
+            "segments": [{"y": [c["header"][3], y1], "cols": [{"side": "L", "box": c["L"]}, {"side": "R", "box": c["R"]}]}],
+            "size": list(img.size), "warnings": ["columns given by hand"], "version": LAYOUT_VERSION}
+
+
 def process_gif(pid, scans, wd, out, dpi):
     """the page from its GIF (see GIFS) instead of the PDF"""
     gif = gif_for(pid)
@@ -518,7 +535,7 @@ def process_gif(pid, scans, wd, out, dpi):
     render_gif(gif, raw, dpi)
     img, angle = deskew(Image.open(raw).convert("L"))
     img.save(os.path.join(wd, "page.png"))
-    lay = layout(img)
+    lay = by_hand(pid, img, layout(img))
     lay["angle"] = angle
     return finish(pid, img, lay, os.path.basename(gif), 0, wd, out, dpi, gif=True)
 
