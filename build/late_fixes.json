@@ -16504,8 +16504,8 @@
    "entry": "H00560",
    "line": "446-49",
    "card": "n600",
-   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Mishnah_Terumot.4.3\">Ter. IV, 3</a> ח׳ והוסיף ",
-   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Mishnah_Terumot.4.3\">Ter. VI, 3</a> ח׳ והוסיף ",
+   "old": "href=\"https://www.sefaria.org/Mishnah_Gittin.4.5\">Gitt. IV, 5</a> חָזְרוּ לומר",
+   "new": "href=\"https://www.sefaria.org/Mishnah_Gittin.6.5\">Gitt. VI, 5</a> חָזְרוּ לומר",
    "why": "The book, against the digital text: read on the scan, pp. 301-600 (26 Dec 2026), line 446:49."
   },
   {
