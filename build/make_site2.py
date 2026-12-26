@@ -588,9 +588,8 @@ assert not LATE, ("late_fixes.json: no such page", list(LATE))
 for p in pages: p["html"] = holam_vav(p["html"])
 
 # The book has no space before a comma, semicolon, colon, stop or closing bracket; the page has one after nearly every
-# headword and after a numbered reference ("אַף II , nose"), 11,379 in all. ASKED, NOT YET APPROVED (card c-comma): set to
-# True when the user says yes. Where a word is missing before the mark (". .", "(b. h. ,") the gap stays as it is.
-CLOSE_MARKS = False
+# headword and after a numbered reference ("אַף II , nose"), 11,379 in all. Approved by the user on 26 Dec 2026 (card c-comma). Where a word is missing before the mark (". .", "(b. h. ,") the gap stays as it is.
+CLOSE_MARKS = True
 
 
 def close_marks(h, brk):
