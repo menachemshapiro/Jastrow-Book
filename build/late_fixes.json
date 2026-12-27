@@ -30817,6 +30817,24 @@
    "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 78:42."
   },
   {
+   "page": "82",
+   "entry": "A02135",
+   "line": "82",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A02105\">אַנְגְרַבְטֵיס</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A02105\">אַנְגְרַבְטֵיס</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 82."
+  },
+  {
+   "page": "82",
+   "entry": "A02136",
+   "line": "82",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A02123\">אנדרולומוסיא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A02123\">אנדרולומוסיא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 82."
+  },
+  {
    "page": "83",
    "entry": "A02178",
    "line": "83-55",
@@ -32426,6 +32444,15 @@
    "old": "<a class=\"x\" href=\"#H00747\">חַיְיתָא</a></span></span></span></p>",
    "new": "<a class=\"x\" href=\"#H00747\">חַיְיתָא</a>.</span></span></span></p>",
    "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 460:79."
+  },
+  {
+   "page": "460",
+   "entry": "H00899",
+   "line": "460",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H00495\">חוּת</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H00495\">חוּת</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 460."
   },
   {
    "page": "461",
