@@ -14087,15 +14087,6 @@
    "why": "The book, against the digital text: read on the scan, pp. 301-600 (26 Dec 2026), line 461:81."
   },
   {
-   "page": "591",
-   "entry": "J00568",
-   "line": "591-99",
-   "card": "n600",
-   "old": "<a class=\"x\" href=\"#J00557\">יְקַד</a>) <i>fireplace",
-   "new": "<a class=\"x\" href=\"#J00557\">יְקַר</a>) <i>fireplace",
-   "why": "The book, against the digital text: read on the scan, pp. 301-600 (26 Dec 2026), line 591:99."
-  },
-  {
    "page": "318",
    "entry": "D01003",
    "line": "318-104",
@@ -26881,15 +26872,6 @@
    "why": "The book, against the digital text: the dots of a Hebrew quotation stand inside it, on the side the scan shows, so that they stay there when the line wraps (at the word of the user, 27 Dec 2026), line 599:104."
   },
   {
-   "page": "529",
-   "entry": "I00306",
-   "line": "529-93",
-   "card": "l6-529-93",
-   "old": "<span class=\"d\">, v. sub טבר׳.</span></span></span>",
-   "new": "<span class=\"d\">, v. sub טבד׳.</span></span></span>",
-   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 529:93; checked on the scan."
-  },
-  {
    "page": "341",
    "entry": "E00288",
    "line": "341-64",
@@ -30311,6 +30293,2794 @@
    "old": "—Pl. טִילְיִי. Koh.",
    "new": "—Pl. טִילְוֵי. Koh.",
    "why": "The book prints a vav with one short mark under it, a misprint for the tzere: so סִירְוָא, Pl. סִירְוֵי (p. 987). The user, 27 Dec 2026; in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "479",
+   "entry": "H01212",
+   "line": "479-9",
+   "card": "blind",
+   "old": "required leavening, Ib. 9",
+   "new": "required leavening. Ib. 9",
+   "why": "The book, against the digital text: seen on the scan, enlarged (blind reading of pp. 1-600, 27 Dec 2026), line 479:9."
+  },
+  {
+   "page": "99",
+   "entry": "A02596",
+   "line": "99-59",
+   "card": "blind",
+   "old": "(interpret, <i>ăfafuni</i>",
+   "new": "(interpret. <i>ăfafuni</i>",
+   "why": "The book, against the digital text: seen on the scan, enlarged (blind reading of pp. 1-600, 27 Dec 2026), line 99:59."
+  },
+  {
+   "page": "102",
+   "entry": "A02667",
+   "line": "102-33",
+   "card": "blind",
+   "old": "<span class=\"d\"> , v. <a class=\"x\" href=\"#A02770\">",
+   "new": "<span class=\"d\">; v. <a class=\"x\" href=\"#A02770\">",
+   "why": "The book, against the digital text: seen on the scan, enlarged (blind reading of pp. 1-600, 27 Dec 2026), line 102:33."
+  },
+  {
+   "page": "370",
+   "entry": "E00929",
+   "line": "370-25",
+   "card": "blind",
+   "old": "paying kind attention to</i> <a",
+   "new": "paying kind attention to</i>. <a",
+   "why": "The book, against the digital text: seen on the scan, enlarged (blind reading of pp. 1-600, 27 Dec 2026), line 370:25."
+  },
+  {
+   "page": "214",
+   "entry": "C00237",
+   "line": "214-16",
+   "card": "blind",
+   "old": "גדנפא</a>).).</span>",
+   "new": "גדנפא</a>).</span>",
+   "why": "The book, against the digital text: seen on the scan, enlarged (blind reading of pp. 1-600, 27 Dec 2026), line 214:16."
+  },
+  {
+   "page": "356",
+   "entry": "E00649",
+   "line": "356-78",
+   "card": "blind",
+   "old": "הִין</a> II Mekh. Yithro",
+   "new": "הִין</a> II. Mekh. Yithro",
+   "why": "The book, against the digital text: seen on the scan, enlarged (blind reading of pp. 1-600, 27 Dec 2026), line 356:78."
+  },
+  {
+   "page": "43",
+   "entry": "A01108",
+   "line": "43-71",
+   "card": "blind",
+   "old": "טַרְפָּא</a>, h. <a",
+   "new": "טַרְפָּא</a>; h. <a",
+   "why": "The book, against the digital text: seen on the scan, enlarged (blind reading of pp. 1-600, 27 Dec 2026), line 43:71."
+  },
+  {
+   "page": "131",
+   "entry": "A03382",
+   "line": "131-45",
+   "card": "blind",
+   "old": "Targ. Ruth. II, 19",
+   "new": "Targ. Ruth II, 19",
+   "why": "The book, against the digital text: seen on the scan, enlarged (blind reading of pp. 1-600, 27 Dec 2026), line 131:45."
+  },
+  {
+   "page": "298",
+   "entry": "D00558",
+   "line": "298-53",
+   "card": "blind",
+   "old": "II Kings III, 11</a> hence",
+   "new": "II Kings III, 11</a>) hence",
+   "why": "The book, against the digital text: seen on the scan, enlarged (blind reading of pp. 1-600, 27 Dec 2026), line 298:53."
+  },
+  {
+   "page": "531",
+   "entry": "I00364",
+   "line": "531-95",
+   "card": "blind",
+   "old": "<i>tilia</i>, name",
+   "new": "<i>tilia</i>; name",
+   "why": "The book, against the digital text: seen on the scan, enlarged (blind reading of pp. 1-600, 27 Dec 2026), line 531:95."
+  },
+  {
+   "page": "443",
+   "entry": "H00526",
+   "line": "443-11",
+   "card": "blind",
+   "old": "to see your God <a",
+   "new": "to see your God. <a",
+   "why": "The book, against the digital text: seen on the scan, enlarged (blind reading of pp. 1-600, 27 Dec 2026), line 443:11."
+  },
+  {
+   "page": "60",
+   "entry": "A01615",
+   "line": "60-77",
+   "card": "blind",
+   "old": "citizen of Jerusalem <a",
+   "new": "citizen of Jerusalem. <a",
+   "why": "The book, against the digital text: seen on the scan, enlarged (blind reading of pp. 1-600, 27 Dec 2026), line 60:77."
+  },
+  {
+   "page": "241",
+   "entry": "C00804",
+   "line": "241-86",
+   "card": "blind",
+   "old": "a lump of ink-stone",
+   "new": "a lump of inkstone",
+   "why": "The book, against the digital text: seen on the scan, enlarged (blind reading of pp. 1-600, 27 Dec 2026), line 241:86."
+  },
+  {
+   "page": "9",
+   "entry": "A00226",
+   "line": "9-90",
+   "card": "blind",
+   "old": "<span class=\"d\"> (Pers., v. Fl. to Levy Talm.",
+   "new": "<span class=\"d\"> (?) (Pers., v. Fl. to Levy Talm.",
+   "why": "The book, against the digital text: seen on the scan, enlarged (blind reading of pp. 1-600, 27 Dec 2026), line 9:90."
+  },
+  {
+   "page": "300",
+   "entry": "D00611",
+   "line": "300-11",
+   "card": "blind",
+   "old": "דִּילְפָה</span> <span class=\"ss\"><span class=\"s\"><span class=\"d\"> v. ",
+   "new": "דִּילְפָה</span> <span class=\"ss\"><span class=\"s\"><span class=\"d\">, v. ",
+   "why": "The book, against the digital text: seen on the scan, enlarged (blind reading of pp. 1-600, 27 Dec 2026), line 300:11."
+  },
+  {
+   "page": "3",
+   "entry": "A00053",
+   "line": "3-67",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#M01675\">מַמְצִיא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#M01675\">מַמְצִיא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 3:67."
+  },
+  {
+   "page": "7",
+   "entry": "A00177",
+   "line": "7-103",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 7:103."
+  },
+  {
+   "page": "9",
+   "entry": "A00212",
+   "line": "9-51",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A00215\">אִבְרוֹסִי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A00215\">אִבְרוֹסִי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 9:51."
+  },
+  {
+   "page": "12",
+   "entry": "A00281",
+   "line": "12-31",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A00298\">אָגִירָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A00298\">אָגִירָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 12:31."
+  },
+  {
+   "page": "12",
+   "entry": "A00306",
+   "line": "12-84",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C00267\">גּוּאַלְקָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C00267\">גּוּאַלְקָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 12:84."
+  },
+  {
+   "page": "19",
+   "entry": "A00469",
+   "line": "19-3",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A03004\">אַרְדִיכָל</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A03004\">אַרְדִיכָל</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 19:3."
+  },
+  {
+   "page": "23",
+   "entry": "A00582",
+   "line": "23-25",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A00569\">אוּדְנָא II</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A00569\">אוּדְנָא II</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 23:25."
+  },
+  {
+   "page": "23",
+   "entry": "A00588",
+   "line": "23-47",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A00215\">אִבְרוֹסִי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A00215\">אִבְרוֹסִי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 23:47."
+  },
+  {
+   "page": "23",
+   "entry": "A00603",
+   "line": "23-96",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A01198\">אִיזְלָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A01198\">אִיזְלָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 23:96."
+  },
+  {
+   "page": "26",
+   "entry": "A00682",
+   "line": "26-50",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A00660\">אוֹלָד</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A00660\">אוֹלָד</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 26:50."
+  },
+  {
+   "page": "30",
+   "entry": "A00788",
+   "line": "30-96",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D00929\">דָּנִיסְטֵיס</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D00929\">דָּנִיסְטֵיס</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 30:96."
+  },
+  {
+   "page": "30",
+   "entry": "A00790",
+   "line": "30-98",
+   "card": "stop",
+   "old": "<span class=\"d\">, v. אִיסְכּ׳</span></span></span></p>",
+   "new": "<span class=\"d\">, v. אִיסְכּ׳.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 30:98."
+  },
+  {
+   "page": "31",
+   "entry": "A00802",
+   "line": "31-46",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A02194\">אַנְטִיפִּיטָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A02194\">אַנְטִיפִּיטָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 31:46."
+  },
+  {
+   "page": "32",
+   "entry": "A00822",
+   "line": "32-8",
+   "card": "stop",
+   "old": "<span class=\"d\">, v. אָצְיָא</span></span></span></p>",
+   "new": "<span class=\"d\">, v. אָצְיָא.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 32:8."
+  },
+  {
+   "page": "32",
+   "entry": "A00846",
+   "line": "32-99",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 32:99."
+  },
+  {
+   "page": "36",
+   "entry": "A00937",
+   "line": "36-24",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A03346\">אִשְׁקָקָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A03346\">אִשְׁקָקָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 36:24."
+  },
+  {
+   "page": "39",
+   "entry": "A01004",
+   "line": "39-32",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A00484\">אַהֲבָה II</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A00484\">אַהֲבָה II</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 39:32."
+  },
+  {
+   "page": "39",
+   "entry": "A01005",
+   "line": "39-33",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A01007\">אַחְוָונָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A01007\">אַחְוָונָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 39:33."
+  },
+  {
+   "page": "39",
+   "entry": "A01006",
+   "line": "39-34",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A01011\">אַחְוֵיתָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A01011\">אַחְוֵיתָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 39:34."
+  },
+  {
+   "page": "42",
+   "entry": "A01076",
+   "line": "42-64",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A01675\">אַכְוַנְגָּר</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A01675\">אַכְוַנְגָּר</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 42:64."
+  },
+  {
+   "page": "42",
+   "entry": "A01077",
+   "line": "42",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A01072\">אַטְדָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A01072\">אַטְדָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 42."
+  },
+  {
+   "page": "46",
+   "entry": "A01201",
+   "line": "46-85",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#G00539\">זְמַר I</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#G00539\">זְמַר I</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 46:85."
+  },
+  {
+   "page": "48",
+   "entry": "A01261",
+   "line": "48-46",
+   "card": "stop",
+   "old": "<span class=\"d\"> v. אִכְ׳</span></span></span></p>",
+   "new": "<span class=\"d\"> v. אִכְ׳.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 48:46."
+  },
+  {
+   "page": "48",
+   "entry": "A01275",
+   "line": "48-87",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A01291\">אִילְיוֹפֹּולִיס</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A01291\">אִילְיוֹפֹּולִיס</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 48:87."
+  },
+  {
+   "page": "50",
+   "entry": "A01330",
+   "line": "50-71",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A01966\">אִמָּאוּס</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A01966\">אִמָּאוּס</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 50:71."
+  },
+  {
+   "page": "55",
+   "entry": "A01438",
+   "line": "55-35",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 55:35."
+  },
+  {
+   "page": "55",
+   "entry": "A01449",
+   "line": "55-58",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A01432\">אִיסְטַטָּנִית</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A01432\">אִיסְטַטָּנִית</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 55:58."
+  },
+  {
+   "page": "55",
+   "entry": "A01452",
+   "line": "55-67",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A01521\">אִיסְתִּירָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A01521\">אִיסְתִּירָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 55:67."
+  },
+  {
+   "page": "56",
+   "entry": "A01491",
+   "line": "56-62",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A01489\">אִסְפַּ׳</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A01489\">אִסְפַּ׳</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 56:62."
+  },
+  {
+   "page": "56",
+   "entry": "A01493",
+   "line": "56-84",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A01411\">אִסְ׳</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A01411\">אִסְ׳</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 56:84."
+  },
+  {
+   "page": "57",
+   "entry": "A01522",
+   "line": "57-99",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A01412\">אִיסְטַגְלִילִית</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A01412\">אִיסְטַגְלִילִית</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 57:99."
+  },
+  {
+   "page": "60",
+   "entry": "A01613",
+   "line": "60-73",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A01604\">אֵירוּס I</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A01604\">אֵירוּס I</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 60:73."
+  },
+  {
+   "page": "60",
+   "entry": "A01617",
+   "line": "60-81",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A03259\">אֶשְׁבֹּורָן</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A03259\">אֶשְׁבֹּורָן</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 60:81."
+  },
+  {
+   "page": "62",
+   "entry": "A01684",
+   "line": "62-98",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A01681\">אַכְזָרִי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A01681\">אַכְזָרִי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 62:98."
+  },
+  {
+   "page": "63",
+   "entry": "A01696",
+   "line": "63-48",
+   "card": "stop",
+   "old": "<sup>c</sup></span></span></span></p>",
+   "new": "<sup>c</sup>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 63:48."
+  },
+  {
+   "page": "65",
+   "entry": "A01757",
+   "line": "65-105",
+   "card": "stop",
+   "old": "<i>Britannic Isles</i></span></span></span></p>",
+   "new": "<i>Britannic Isles</i>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 65:105."
+  },
+  {
+   "page": "67",
+   "entry": "A01789",
+   "line": "67-12",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A01798\">אֱלוֹהַּ</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A01798\">אֱלוֹהַּ</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 67:12."
+  },
+  {
+   "page": "68",
+   "entry": "A01841",
+   "line": "68-100",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 68:100."
+  },
+  {
+   "page": "69",
+   "entry": "A01852",
+   "line": "69-27",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A01288\">אִילְיָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A01288\">אִילְיָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 69:27."
+  },
+  {
+   "page": "72",
+   "entry": "A01922",
+   "line": "72-28",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A01818\">אֲלוּנְטִית I</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A01818\">אֲלוּנְטִית I</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 72:28."
+  },
+  {
+   "page": "73",
+   "entry": "A01940",
+   "line": "73-29",
+   "card": "stop",
+   "old": "<span>אלפ\"א</span></span></span></span></p>",
+   "new": "<span>אלפ\"א.</span></span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 73:29."
+  },
+  {
+   "page": "77",
+   "entry": "A02029",
+   "line": "77",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A02072\">אֱמֶת</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A02072\">אֱמֶת</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 77."
+  },
+  {
+   "page": "78",
+   "entry": "A02052",
+   "line": "78-42",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 78:42."
+  },
+  {
+   "page": "83",
+   "entry": "A02178",
+   "line": "83-55",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A02176\">אַנְטְיוֹכוֹס</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A02176\">אַנְטְיוֹכוֹס</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 83:55."
+  },
+  {
+   "page": "92",
+   "entry": "A02424",
+   "line": "92-60",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A02419\">אִסְטְרָטִילָטָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A02419\">אִסְטְרָטִילָטָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 92:60."
+  },
+  {
+   "page": "92",
+   "entry": "A02425",
+   "line": "92-96",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#I00899\">טְרַקְלִילָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#I00899\">טְרַקְלִילָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 92:96."
+  },
+  {
+   "page": "100",
+   "entry": "A02603",
+   "line": "100-17",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 100:17."
+  },
+  {
+   "page": "104",
+   "entry": "A02719",
+   "line": "104-105",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A02789\">אַפְקַרְסִין</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A02789\">אַפְקַרְסִין</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 104:105."
+  },
+  {
+   "page": "106",
+   "entry": "A02761",
+   "line": "106-38",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A02764\">אַפְסְקִימָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A02764\">אַפְסְקִימָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 106:38."
+  },
+  {
+   "page": "106",
+   "entry": "A02762",
+   "line": "106-39",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A02766\">אַפְסָרָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A02766\">אַפְסָרָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 106:39."
+  },
+  {
+   "page": "114",
+   "entry": "A02966",
+   "line": "114-42",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A00850\">אוּרְבָּנָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A00850\">אוּרְבָּנָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 114:42."
+  },
+  {
+   "page": "115",
+   "entry": "A02979",
+   "line": "115-6",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#I00830\">טְרָכוֹנָּא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#I00830\">טְרָכוֹנָּא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 115:6."
+  },
+  {
+   "page": "116",
+   "entry": "A03020",
+   "line": "116-43",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 116:43."
+  },
+  {
+   "page": "117",
+   "entry": "A03040",
+   "line": "117-22",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A00431\">אדנדקי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A00431\">אדנדקי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 117:22."
+  },
+  {
+   "page": "120",
+   "entry": "A03121",
+   "line": "120-94",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A03109\">אֲרִיסָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A03109\">אֲרִיסָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 120:94."
+  },
+  {
+   "page": "126",
+   "entry": "A03254",
+   "line": "126-67",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 126:67."
+  },
+  {
+   "page": "133",
+   "entry": "A03429",
+   "line": "133-56",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A01655\">אֵיתָן</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A01655\">אֵיתָן</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 133:56."
+  },
+  {
+   "page": "133",
+   "entry": "A03430",
+   "line": "133-57",
+   "card": "stop",
+   "old": "</a> bot. א׳ סירא, v. <a class=\"x\" href=\"#A03399\">אֲתָאנַסְיָא</a></span></span></span></p>",
+   "new": "</a> bot. א׳ סירא, v. <a class=\"x\" href=\"#A03399\">אֲתָאנַסְיָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 133:57."
+  },
+  {
+   "page": "133",
+   "entry": "A03436",
+   "line": "133-66",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A03399\">אֲתָאנַסְיָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A03399\">אֲתָאנַסְיָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 133:66."
+  },
+  {
+   "page": "134",
+   "entry": "A03453",
+   "line": "134-30",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#V00993\">תְּרֵיס</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#V00993\">תְּרֵיס</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 134:30."
+  },
+  {
+   "page": "134",
+   "entry": "A03456",
+   "line": "134-34",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A01660\">אִיתְּתָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A01660\">אִיתְּתָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 134:34."
+  },
+  {
+   "page": "137",
+   "entry": "B00075",
+   "line": "137-58",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A00719\">אֲוָנָא II</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A00719\">אֲוָנָא II</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 137:58."
+  },
+  {
+   "page": "137",
+   "entry": "B00081",
+   "line": "137-79",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C00746\">גִּין</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C00746\">גִּין</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 137:79."
+  },
+  {
+   "page": "139",
+   "entry": "B00124",
+   "line": "139-60",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 139:60."
+  },
+  {
+   "page": "142",
+   "entry": "B00168",
+   "line": "142-8",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#B00175\">בָּהִיר</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#B00175\">בָּהִיר</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 142:8."
+  },
+  {
+   "page": "144",
+   "entry": "B00214",
+   "line": "144-42",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#B00164\">בֹּהוּ</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#B00164\">בֹּהוּ</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 144:42."
+  },
+  {
+   "page": "144",
+   "entry": "B00230",
+   "line": "144-87",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#B00228\">בּוֹטְטָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#B00228\">בּוֹטְטָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 144:87."
+  },
+  {
+   "page": "145",
+   "entry": "B00243",
+   "line": "145-40",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#B00247\">בּוּכְנָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#B00247\">בּוּכְנָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 145:40."
+  },
+  {
+   "page": "146",
+   "entry": "B00265",
+   "line": "146-62",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 146:62."
+  },
+  {
+   "page": "146",
+   "entry": "B00279",
+   "line": "146-102",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#B00921\">בַּלֶּשֶׁת</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#B00921\">בַּלֶּשֶׁת</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 146:102."
+  },
+  {
+   "page": "149",
+   "entry": "B00353",
+   "line": "149-100",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A01675\">אַכְוַנְגַּר</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A01675\">אַכְוַנְגַּר</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 149:100."
+  },
+  {
+   "page": "150",
+   "entry": "B00383",
+   "line": "150-97",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 150:97."
+  },
+  {
+   "page": "153",
+   "entry": "B00450",
+   "line": "153-88",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#B00442\">בִּזְיוּנָא II</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#B00442\">בִּזְיוּנָא II</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 153:88."
+  },
+  {
+   "page": "156",
+   "entry": "B00512",
+   "line": "156-98",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#B00523\">בְּטן</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#B00523\">בְּטן</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 156:98."
+  },
+  {
+   "page": "160",
+   "entry": "B00581",
+   "line": "160-70",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 160:70."
+  },
+  {
+   "page": "161",
+   "entry": "B00604",
+   "line": "161-37",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#B00746\">בֵּישָׁן</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#B00746\">בֵּישָׁן</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 161:37."
+  },
+  {
+   "page": "161",
+   "entry": "B00606",
+   "line": "161-39",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#B00754\">בֵּיתָא I</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#B00754\">בֵּיתָא I</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 161:39."
+  },
+  {
+   "page": "161",
+   "entry": "B00607",
+   "line": "161-40",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#B00758\">בַּיְתוֹס</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#B00758\">בַּיְתוֹס</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 161:40."
+  },
+  {
+   "page": "161",
+   "entry": "B00625",
+   "line": "161-95",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#B00988\">בָּסִילְקִי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#B00988\">בָּסִילְקִי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 161:95."
+  },
+  {
+   "page": "163",
+   "entry": "B00657",
+   "line": "163-103",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#B00637\">בַּיִן</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#B00637\">בַּיִן</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 163:103."
+  },
+  {
+   "page": "166",
+   "entry": "B00712",
+   "line": "166-30",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#B00707\">בֵּירוּלִין</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#B00707\">בֵּירוּלִין</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 166:30."
+  },
+  {
+   "page": "169",
+   "entry": "B00785",
+   "line": "169-103",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#B00791\">בְּכִיתָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#B00791\">בְּכִיתָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 169:103."
+  },
+  {
+   "page": "171",
+   "entry": "B00828",
+   "line": "171-69",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 171:69."
+  },
+  {
+   "page": "172",
+   "entry": "B00848",
+   "line": "172-19",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 172:19."
+  },
+  {
+   "page": "172",
+   "entry": "B00849",
+   "line": "172-20",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#L00338\">לְחוֹד</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#L00338\">לְחוֹד</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 172:20."
+  },
+  {
+   "page": "177",
+   "entry": "B00972",
+   "line": "177-93",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#E00704\">הַסְטָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#E00704\">הַסְטָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 177:93."
+  },
+  {
+   "page": "179",
+   "entry": "B01006",
+   "line": "179-78",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#B00991\">בְּסִימָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#B00991\">בְּסִימָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 179:78."
+  },
+  {
+   "page": "183",
+   "entry": "",
+   "line": "183-7",
+   "card": "stop",
+   "old": "</sup></a></span></span></p>",
+   "new": "</sup></a>.</span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 183:7."
+  },
+  {
+   "page": "184",
+   "entry": "B01086",
+   "line": "184-29",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#B01078\">בִּצָּה</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#B01078\">בִּצָּה</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 184:29."
+  },
+  {
+   "page": "190",
+   "entry": "B01184",
+   "line": "190-52",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#B01186\">בַּרְדְּלִיס</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#B01186\">בַּרְדְּלִיס</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 190:52."
+  },
+  {
+   "page": "191",
+   "entry": "B01228",
+   "line": "191-97",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#Q01750\">פַּרְזְלָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#Q01750\">פַּרְזְלָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 191:97."
+  },
+  {
+   "page": "194",
+   "entry": "B01284",
+   "line": "194-105",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 194:105."
+  },
+  {
+   "page": "197",
+   "entry": "B01335",
+   "line": "197-97",
+   "card": "stop",
+   "old": "</sup></a></span></span></p>",
+   "new": "</sup></a>.</span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 197:97."
+  },
+  {
+   "page": "198",
+   "entry": "B01357",
+   "line": "198-104",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#B01374\">בִּשְׂרוּתָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#B01374\">בִּשְׂרוּתָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 198:104."
+  },
+  {
+   "page": "201",
+   "entry": "B01398",
+   "line": "201-53",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#K01394\">כְּתַת</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#K01394\">כְּתַת</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 201:53."
+  },
+  {
+   "page": "201",
+   "entry": "C00004",
+   "line": "201-62",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C00015\">גאי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C00015\">גאי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 201:62."
+  },
+  {
+   "page": "203",
+   "entry": "C00038",
+   "line": "203-85",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C00084\">גַּבַּיי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C00084\">גַּבַּיי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 203:85."
+  },
+  {
+   "page": "205",
+   "entry": "C00072",
+   "line": "205",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C00033\">גֶּבֶא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C00033\">גֶּבֶא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 205."
+  },
+  {
+   "page": "207",
+   "entry": "C00104",
+   "line": "207-50",
+   "card": "stop",
+   "old": "<sup>a</sup></span></span></span></p>",
+   "new": "<sup>a</sup>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 207:50."
+  },
+  {
+   "page": "209",
+   "entry": "C00143",
+   "line": "209-41",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C00145\">גַּבְשׁוּשִׁיתָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C00145\">גַּבְשׁוּשִׁיתָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 209:41."
+  },
+  {
+   "page": "210",
+   "entry": "C00172",
+   "line": "210-88",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C00632\">גִּידּוּד</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C00632\">גִּידּוּד</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 210:88."
+  },
+  {
+   "page": "211",
+   "entry": "C00181",
+   "line": "211-23",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C00635\">גִּידּוּל</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C00635\">גִּידּוּל</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 211:23."
+  },
+  {
+   "page": "211",
+   "entry": "C00189",
+   "line": "211-44",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C00491\">גורזקי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C00491\">גורזקי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 211:44."
+  },
+  {
+   "page": "212",
+   "entry": "C00202",
+   "line": "212-17",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C00193\">גַּדְיָא I</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C00193\">גַּדְיָא I</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 212:17."
+  },
+  {
+   "page": "215",
+   "entry": "C00257",
+   "line": "215-87",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C00654\">גֵּיהִינָּם</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C00654\">גֵּיהִינָּם</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 215:87."
+  },
+  {
+   "page": "220",
+   "entry": "C00340",
+   "line": "220-32",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C00328\">גַּוָּוזָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C00328\">גַּוָּוזָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 220:32."
+  },
+  {
+   "page": "221",
+   "entry": "C00372",
+   "line": "221-42",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C00720\">גִּילָאֵי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C00720\">גִּילָאֵי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 221:42."
+  },
+  {
+   "page": "221",
+   "entry": "C00373",
+   "line": "221-45",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 221:45."
+  },
+  {
+   "page": "223",
+   "entry": "C00417",
+   "line": "223-24",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C01044\">גַּמְלָא III</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C01044\">גַּמְלָא III</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 223:24."
+  },
+  {
+   "page": "226",
+   "entry": "C00480",
+   "line": "226-85",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C00484\">גּוּרְגָּנָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C00484\">גּוּרְגָּנָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 226:85."
+  },
+  {
+   "page": "228",
+   "entry": "C00526",
+   "line": "228-99",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C00540\">גָּזְזִין</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C00540\">גָּזְזִין</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 228:99."
+  },
+  {
+   "page": "228",
+   "entry": "C00527",
+   "line": "228-100",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C00524\">גְּזוּזְטְרָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C00524\">גְּזוּזְטְרָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 228:100."
+  },
+  {
+   "page": "228",
+   "entry": "C00528",
+   "line": "228-101",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C00548\">גְּזֵילָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C00548\">גְּזֵילָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 228:101."
+  },
+  {
+   "page": "233",
+   "entry": "C00602",
+   "line": "233-101",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 233:101."
+  },
+  {
+   "page": "235",
+   "entry": "C00636",
+   "line": "235-51",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 235:51."
+  },
+  {
+   "page": "242",
+   "entry": "C00816",
+   "line": "242-54",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 242:54."
+  },
+  {
+   "page": "244",
+   "entry": "C00868",
+   "line": "244-36",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C00874\">גִלְגְּלִין</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C00874\">גִלְגְּלִין</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 244:36."
+  },
+  {
+   "page": "246",
+   "entry": "C00886",
+   "line": "246-13",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C00920\">גָּלוּתָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C00920\">גָּלוּתָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 246:13."
+  },
+  {
+   "page": "250",
+   "entry": "C00983",
+   "line": "250-102",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C00889\">גְּלוּגְדְּקָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C00889\">גְּלוּגְדְּקָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 250:102."
+  },
+  {
+   "page": "254",
+   "entry": "C01058",
+   "line": "254-88",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C01366\">גִּרְמַנְיָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C01366\">גִּרְמַנְיָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 254:88."
+  },
+  {
+   "page": "256",
+   "entry": "C01075",
+   "line": "256-48",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C00749\">גִּינָּאָה</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C00749\">גִּינָּאָה</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 256:48."
+  },
+  {
+   "page": "257",
+   "entry": "C01084",
+   "line": "257-17",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C01134\">גְּנִיבָה</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C01134\">גְּנִיבָה</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 257:17."
+  },
+  {
+   "page": "259",
+   "entry": "C01141",
+   "line": "259-90",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C01076\">גְּנַאי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C01076\">גְּנַאי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 259:90."
+  },
+  {
+   "page": "260",
+   "entry": "C01153",
+   "line": "260-26",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C00771\">גִּינְּתָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C00771\">גִּינְּתָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 260:26."
+  },
+  {
+   "page": "261",
+   "entry": "C01190",
+   "line": "261-85",
+   "card": "stop",
+   "old": "</sup></a></span></span></p>",
+   "new": "</sup></a>.</span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 261:85."
+  },
+  {
+   "page": "264",
+   "entry": "C01253",
+   "line": "264-81",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 264:81."
+  },
+  {
+   "page": "270",
+   "entry": "C01358",
+   "line": "270-47",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C01355\">גְּרָמָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C01355\">גְּרָמָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 270:47."
+  },
+  {
+   "page": "275",
+   "entry": "D00021",
+   "line": "275-88",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D00929\">דָּנִיסְטֵיס</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D00929\">דָּנִיסְטֵיס</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 275:88."
+  },
+  {
+   "page": "276",
+   "entry": "D00026",
+   "line": "276-4",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D00528\">דיופלא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D00528\">דיופלא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 276:4."
+  },
+  {
+   "page": "279",
+   "entry": "D00101",
+   "line": "279-63",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D00482\">דִּיגּוּל</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D00482\">דִּיגּוּל</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 279:63."
+  },
+  {
+   "page": "279",
+   "entry": "D00102",
+   "line": "279-64",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D00109\">דֶּגֶל</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D00109\">דֶּגֶל</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 279:64."
+  },
+  {
+   "page": "283",
+   "entry": "D00204",
+   "line": "283-82",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D00232\">דוי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D00232\">דוי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 283:82."
+  },
+  {
+   "page": "284",
+   "entry": "D00218",
+   "line": "284-7",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D00342\">דּוּר</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D00342\">דּוּר</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 284:7."
+  },
+  {
+   "page": "284",
+   "entry": "D00223",
+   "line": "284-21",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#T00403\">רוּנְגָּר</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#T00403\">רוּנְגָּר</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 284:21."
+  },
+  {
+   "page": "285",
+   "entry": "D00258",
+   "line": "285-85",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D00790\">דִּכְסֵס</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D00790\">דִּכְסֵס</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 285:85."
+  },
+  {
+   "page": "287",
+   "entry": "D00314",
+   "line": "287-53",
+   "card": "stop",
+   "old": "<sup>d</sup></span></span></span></p>",
+   "new": "<sup>d</sup>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 287:53."
+  },
+  {
+   "page": "290",
+   "entry": "D00377",
+   "line": "290-33",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D01109\">דַּרְמַסְקִינָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D01109\">דַּרְמַסְקִינָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 290:33."
+  },
+  {
+   "page": "294",
+   "entry": "D00451",
+   "line": "294-25",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D00556\">דְּיִיטָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D00556\">דְּיִיטָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 294:25."
+  },
+  {
+   "page": "294",
+   "entry": "D00460",
+   "line": "294-76",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D00170\">דּוּב</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D00170\">דּוּב</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 294:76."
+  },
+  {
+   "page": "294",
+   "entry": "D00465",
+   "line": "294-76",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D00046\">דִּבָּה</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D00046\">דִּבָּה</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 294:76."
+  },
+  {
+   "page": "295",
+   "entry": "D00472",
+   "line": "295-24",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D00055\">דִּבְחָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D00055\">דִּבְחָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 295:24."
+  },
+  {
+   "page": "296",
+   "entry": "D00510",
+   "line": "296-73",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D00556\">דְּיֵיטִי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D00556\">דְּיֵיטִי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 296:73."
+  },
+  {
+   "page": "297",
+   "entry": "D00527",
+   "line": "297-21",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D00525\">דְּיוֹפְטִין</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D00525\">דְּיוֹפְטִין</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 297:21."
+  },
+  {
+   "page": "298",
+   "entry": "D00569",
+   "line": "298-98",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D00714\">דְּיָקִינְתִּין</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D00714\">דְּיָקִינְתִּין</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 298:98."
+  },
+  {
+   "page": "299",
+   "entry": "D00570",
+   "line": "299-0",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D00710\">דִּיקִי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D00710\">דִּיקִי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 299:0."
+  },
+  {
+   "page": "299",
+   "entry": "D00584",
+   "line": "299-29",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D00763\">דִּכְוָון</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D00763\">דִּכְוָון</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 299:29."
+  },
+  {
+   "page": "300",
+   "entry": "D00631",
+   "line": "300",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D00873\">דִּמְ׳</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D00873\">דִּמְ׳</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 300."
+  },
+  {
+   "page": "300",
+   "entry": "D00632",
+   "line": "300-93",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D00918\">דֵּן</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D00918\">דֵּן</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 300:93."
+  },
+  {
+   "page": "305",
+   "entry": "D00711",
+   "line": "305-21",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D01003\">דִּקְיוֹן</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D01003\">דִּקְיוֹן</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 305:21."
+  },
+  {
+   "page": "305",
+   "entry": "D00717",
+   "line": "305-42",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D00702\">דִּיקוּלָאָה</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D00702\">דִּיקוּלָאָה</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 305:42."
+  },
+  {
+   "page": "307",
+   "entry": "D00776",
+   "line": "307-47",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D00765\">דָּכוֹן</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D00765\">דָּכוֹן</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 307:47."
+  },
+  {
+   "page": "307",
+   "entry": "D00787",
+   "line": "307-90",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D00255\">דוכסוסיא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D00255\">דוכסוסיא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 307:90."
+  },
+  {
+   "page": "310",
+   "entry": "D00834",
+   "line": "310",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D00852\">דֶּלֶף</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D00852\">דֶּלֶף</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 310."
+  },
+  {
+   "page": "310",
+   "entry": "D00839",
+   "line": "310-58",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D00442\">דִּי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D00442\">דִּי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 310:58."
+  },
+  {
+   "page": "317",
+   "entry": "D00976",
+   "line": "317-73",
+   "card": "stop",
+   "old": "<span class=\"d\">, v. דִּיפְתּ׳</span></span></span></p>",
+   "new": "<span class=\"d\">, v. דִּיפְתּ׳.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 317:73."
+  },
+  {
+   "page": "326",
+   "entry": "D01140",
+   "line": "326-50",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D01153\">דְּשַׁשׁ</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D01153\">דְּשַׁשׁ</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 326:50."
+  },
+  {
+   "page": "326",
+   "entry": "D01141",
+   "line": "326-43",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D01154\">דִּישּׁ׳</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D01154\">דִּישּׁ׳</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 326:43."
+  },
+  {
+   "page": "326",
+   "entry": "D01142",
+   "line": "326-44",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#T01076\">רָשׁוֹנָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#T01076\">רָשׁוֹנָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 326:44."
+  },
+  {
+   "page": "326",
+   "entry": "D01157",
+   "line": "326-99",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#D00668\">דִּיסְתָּנָא II</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#D00668\">דִּיסְתָּנָא II</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 326:99."
+  },
+  {
+   "page": "328",
+   "entry": "E00011",
+   "line": "328-48",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A01168\">אִידְּנָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A01168\">אִידְּנָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 328:48."
+  },
+  {
+   "page": "330",
+   "entry": "E00061",
+   "line": "330-104",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#E00066\">הגי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#E00066\">הגי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 330:104."
+  },
+  {
+   "page": "331",
+   "entry": "E00074",
+   "line": "331-67",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 331:67."
+  },
+  {
+   "page": "331",
+   "entry": "E00076",
+   "line": "331-94",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#E00195\">הוּגָּן</a></span></span></p>",
+   "new": "<a class=\"x\" href=\"#E00195\">הוּגָּן</a>.</span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 331:94."
+  },
+  {
+   "page": "333",
+   "entry": "E00112",
+   "line": "333-12",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#E00095\">הַד־</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#E00095\">הַד־</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 333:12."
+  },
+  {
+   "page": "337",
+   "entry": "E00220",
+   "line": "337-99",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#E00446\">הְוָנָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#E00446\">הְוָנָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 337:99."
+  },
+  {
+   "page": "340",
+   "entry": "E00272",
+   "line": "340-92",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#E00211\">הוּדְרָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#E00211\">הוּדְרָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 340:92."
+  },
+  {
+   "page": "348",
+   "entry": "E00450",
+   "line": "348-22",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A02162\">אַנְטוּבִין</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A02162\">אַנְטוּבִין</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 348:22."
+  },
+  {
+   "page": "348",
+   "entry": "E00466",
+   "line": "348-86",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#N01091\">נֵּץ</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#N01091\">נֵּץ</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 348:86."
+  },
+  {
+   "page": "349",
+   "entry": "E00489",
+   "line": "349",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#E00833\">הַרְדַּפְנֵי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#E00833\">הַרְדַּפְנֵי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 349."
+  },
+  {
+   "page": "360",
+   "entry": "E00731",
+   "line": "360-105",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H00425\">חוּפְיָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H00425\">חוּפְיָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 360:105."
+  },
+  {
+   "page": "364",
+   "entry": "E00798",
+   "line": "364-68",
+   "card": "stop",
+   "old": "<span class=\"d\">, v. הֶיקֵּ׳</span></span></span></p>",
+   "new": "<span class=\"d\">, v. הֶיקֵּ׳.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 364:68."
+  },
+  {
+   "page": "370",
+   "entry": "E00935",
+   "line": "370-103",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#E00937\">השְׁקָיָה</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#E00937\">השְׁקָיָה</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 370:103."
+  },
+  {
+   "page": "373",
+   "entry": "F00051",
+   "line": "373-93",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#F00106\">וְתִינְיָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#F00106\">וְתִינְיָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 373:93."
+  },
+  {
+   "page": "375",
+   "entry": "F00074",
+   "line": "375-19",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#F00076\">וְעוֹדִי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#F00076\">וְעוֹדִי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 375:19."
+  },
+  {
+   "page": "377",
+   "entry": "G00003",
+   "line": "377-35",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#G00591\">זַעֲטוּט</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#G00591\">זַעֲטוּט</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 377:35."
+  },
+  {
+   "page": "377",
+   "entry": "G00004",
+   "line": "377-36",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#G00001\">זְאֵב</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#G00001\">זְאֵב</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 377:36."
+  },
+  {
+   "page": "377",
+   "entry": "G00006",
+   "line": "377-40",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#G00078\">זֶה</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#G00078\">זֶה</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 377:40."
+  },
+  {
+   "page": "377",
+   "entry": "G00015",
+   "line": "377-88",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#G00008\">זָב</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#G00008\">זָב</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 377:88."
+  },
+  {
+   "page": "378",
+   "entry": "G00030",
+   "line": "378-71",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#G00044\">זָבַל</a></span></span></p>",
+   "new": "<a class=\"x\" href=\"#G00044\">זָבַל</a>.</span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 378:71."
+  },
+  {
+   "page": "380",
+   "entry": "G00077",
+   "line": "380-97",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#G00145\">זוּז I</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#G00145\">זוּז I</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 380:97."
+  },
+  {
+   "page": "381",
+   "entry": "G00090",
+   "line": "381-59",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#G00290\">זֵיהוֹרָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#G00290\">זֵיהוֹרָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 381:59."
+  },
+  {
+   "page": "381",
+   "entry": "G00101",
+   "line": "381-102",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#G00246\">זָחַל</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#G00246\">זָחַל</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 381:102."
+  },
+  {
+   "page": "382",
+   "entry": "G00112",
+   "line": "382-103",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#G00094\">זְהוֹרִיתָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#G00094\">זְהוֹרִיתָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 382:103."
+  },
+  {
+   "page": "382",
+   "entry": "G00113",
+   "line": "382-104",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#G00078\">זֶה</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#G00078\">זֶה</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 382:104."
+  },
+  {
+   "page": "385",
+   "entry": "G00140",
+   "line": "385-2",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#G00305\">זִיוּוּג</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#G00305\">זִיוּוּג</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 385:2."
+  },
+  {
+   "page": "388",
+   "entry": "G00195",
+   "line": "388-2",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#G00212\">זוֹנָרָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#G00212\">זוֹנָרָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 388:2."
+  },
+  {
+   "page": "388",
+   "entry": "G00205",
+   "line": "388-50",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#G00199\">זוֹנִי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#G00199\">זוֹנִי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 388:50."
+  },
+  {
+   "page": "390",
+   "entry": "G00240",
+   "line": "390-3",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#G00320\">זִיוְתָן</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#G00320\">זִיוְתָן</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 390:3."
+  },
+  {
+   "page": "401",
+   "entry": "G00476",
+   "line": "401-10",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#G00491\">זְלֵי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#G00491\">זְלֵי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 401:10."
+  },
+  {
+   "page": "412",
+   "entry": "G00681",
+   "line": "412-38",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 412:38."
+  },
+  {
+   "page": "413",
+   "entry": "G00709",
+   "line": "413-105",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#G00701\">זְרִיָּה</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#G00701\">זְרִיָּה</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 413:105."
+  },
+  {
+   "page": "415",
+   "entry": "G00741",
+   "line": "415-51",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#G00430\">זַיִת</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#G00430\">זַיִת</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 415:51."
+  },
+  {
+   "page": "418",
+   "entry": "H00055",
+   "line": "418-80",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H00053\">חֲבִיבָא III</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H00053\">חֲבִיבָא III</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 418:80."
+  },
+  {
+   "page": "420",
+   "entry": "H00097",
+   "line": "420-87",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H00245\">חוֹבְלָ׳</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H00245\">חוֹבְלָ׳</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 420:87."
+  },
+  {
+   "page": "426",
+   "entry": "H00199",
+   "line": "426-65",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 426:65."
+  },
+  {
+   "page": "431",
+   "entry": "H00293",
+   "line": "431-10",
+   "card": "stop",
+   "old": "<sup>a</sup></span></span></span></p>",
+   "new": "<sup>a</sup>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 431:10."
+  },
+  {
+   "page": "434",
+   "entry": "H00344",
+   "line": "434-11",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H01025\">חַלְטָנִית</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H01025\">חַלְטָנִית</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 434:11."
+  },
+  {
+   "page": "434",
+   "entry": "H00359",
+   "line": "434-76",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H01103\">חֲלַף II</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H01103\">חֲלַף II</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 434:76."
+  },
+  {
+   "page": "435",
+   "entry": "H00386",
+   "line": "435-82",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H00383\">חוּמְעָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H00383\">חוּמְעָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 435:82."
+  },
+  {
+   "page": "441",
+   "entry": "H00490",
+   "line": "441",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H01850\">חשֶׁךְ</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H01850\">חשֶׁךְ</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 441."
+  },
+  {
+   "page": "441",
+   "entry": "H00491",
+   "line": "441-60",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H01822\">חֲשׁוֹכָא II</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H01822\">חֲשׁוֹכָא II</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 441:60."
+  },
+  {
+   "page": "448",
+   "entry": "H00599",
+   "line": "448-18",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H00708\">חִיטּוּי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H00708\">חִיטּוּי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 448:18."
+  },
+  {
+   "page": "448",
+   "entry": "H00605",
+   "line": "448-28",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H00588\">חַטָּאתָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H00588\">חַטָּאתָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 448:28."
+  },
+  {
+   "page": "449",
+   "entry": "H00615",
+   "line": "449-36",
+   "card": "stop",
+   "old": "</sup></a></span></span></p>",
+   "new": "</sup></a>.</span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 449:36."
+  },
+  {
+   "page": "450",
+   "entry": "H00646",
+   "line": "450-60",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H00598\">חֲטוֹטֶרֶת</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H00598\">חֲטוֹטֶרֶת</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 450:60."
+  },
+  {
+   "page": "451",
+   "entry": "H00671",
+   "line": "451",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H00716\">חיי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H00716\">חיי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 451."
+  },
+  {
+   "page": "454",
+   "entry": "H00725",
+   "line": "454-86",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H00721\">חִיָּיא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H00721\">חִיָּיא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 454:86."
+  },
+  {
+   "page": "459",
+   "entry": "H00840",
+   "line": "459-8",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H00843\">חֵיפָה I</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H00843\">חֵיפָה I</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 459:8."
+  },
+  {
+   "page": "460",
+   "entry": "H00867",
+   "line": "460-0",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H01251\">חֵנָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H01251\">חֵנָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 460:0."
+  },
+  {
+   "page": "460",
+   "entry": "H00869",
+   "line": "460-6",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H01667\">חֲרִי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H01667\">חֲרִי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 460:6."
+  },
+  {
+   "page": "460",
+   "entry": "H00870",
+   "line": "460-56",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H01593\">חִרְגָּא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H01593\">חִרְגָּא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 460:56."
+  },
+  {
+   "page": "460",
+   "entry": "H00872",
+   "line": "460-14",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H00877\">חֵירוּתָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H00877\">חֵירוּתָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 460:14."
+  },
+  {
+   "page": "460",
+   "entry": "H00880",
+   "line": "460-44",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#E00113\">הֲדָיָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#E00113\">הֲדָיָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 460:44."
+  },
+  {
+   "page": "460",
+   "entry": "H00882",
+   "line": "460-56",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H01681\">חֶרְיָנָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H01681\">חֶרְיָנָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 460:56."
+  },
+  {
+   "page": "460",
+   "entry": "H00883",
+   "line": "460-56",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H01718\">חֶרְמָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H01718\">חֶרְמָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 460:56."
+  },
+  {
+   "page": "460",
+   "entry": "H00884",
+   "line": "460-50",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A01603\">אִירוֹנִית</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A01603\">אִירוֹנִית</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 460:50."
+  },
+  {
+   "page": "460",
+   "entry": "H00886",
+   "line": "460-56",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H01762\">חִרְקָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H01762\">חִרְקָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 460:56."
+  },
+  {
+   "page": "460",
+   "entry": "H00888",
+   "line": "460-56",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H01785\">חַרְשָׁא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H01785\">חַרְשָׁא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 460:56."
+  },
+  {
+   "page": "460",
+   "entry": "H00890",
+   "line": "460",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H00488\">חוּשׁ</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H00488\">חוּשׁ</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 460."
+  },
+  {
+   "page": "460",
+   "entry": "H00892",
+   "line": "460-68",
+   "card": "stop",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Sanhedrin.10b.6\">Snh. 10<sup>b</sup></a></span></span></span></p>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Sanhedrin.10b.6\">Snh. 10<sup>b</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 460:68."
+  },
+  {
+   "page": "460",
+   "entry": "H00897",
+   "line": "460-78",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 460:78."
+  },
+  {
+   "page": "460",
+   "entry": "H00898",
+   "line": "460-79",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H00747\">חַיְיתָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H00747\">חַיְיתָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 460:79."
+  },
+  {
+   "page": "461",
+   "entry": "H00912",
+   "line": "461-40",
+   "card": "stop",
+   "old": "<span class=\"d\">, v. חִיכּוּ׳</span></span></span></p>",
+   "new": "<span class=\"d\">, v. חִיכּוּ׳.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 461:40."
+  },
+  {
+   "page": "461",
+   "entry": "H00914",
+   "line": "461-44",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H00931\">חָכִיר</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H00931\">חָכִיר</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 461:44."
+  },
+  {
+   "page": "461",
+   "entry": "H00917",
+   "line": "461-61",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H00940\">חֲכַם</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H00940\">חֲכַם</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 461:61."
+  },
+  {
+   "page": "461",
+   "entry": "H00921",
+   "line": "461-92",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H00918\">חַכִּים II</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H00918\">חַכִּים II</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 461:92."
+  },
+  {
+   "page": "461",
+   "entry": "H00922",
+   "line": "461-93",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H00925\">חֲכִינָה</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H00925\">חֲכִינָה</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 461:93."
+  },
+  {
+   "page": "461",
+   "entry": "H00924",
+   "line": "461-96",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H00121\">חֲבִי׳</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H00121\">חֲבִי׳</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 461:96."
+  },
+  {
+   "page": "462",
+   "entry": "H00929",
+   "line": "462-12",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 462:12."
+  },
+  {
+   "page": "469",
+   "entry": "H01073",
+   "line": "469-83",
+   "card": "stop",
+   "old": "<sup>b</sup></span></span></p>",
+   "new": "<sup>b</sup>.</span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 469:83."
+  },
+  {
+   "page": "486",
+   "entry": "H01332",
+   "line": "486-3",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 486:3."
+  },
+  {
+   "page": "496",
+   "entry": "H01556",
+   "line": "496-97",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H01564\">חֲקַק</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H01564\">חֲקַק</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 496:97."
+  },
+  {
+   "page": "497",
+   "entry": "H01562",
+   "line": "497-35",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H01560\">חַקְלָא II</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H01560\">חַקְלָא II</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 497:35."
+  },
+  {
+   "page": "497",
+   "entry": "H01576",
+   "line": "497-102",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H01670\">חָרֵי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H01670\">חָרֵי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 497:102."
+  },
+  {
+   "page": "501",
+   "entry": "H01671",
+   "line": "501-101",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H01643\">חֲרוּתָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H01643\">חֲרוּתָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 501:101."
+  },
+  {
+   "page": "502",
+   "entry": "H01673",
+   "line": "502-90",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H01598\">חֲרַד</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#H01598\">חֲרַד</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 502:90."
+  },
+  {
+   "page": "502",
+   "entry": "H01677",
+   "line": "502-10",
+   "card": "stop",
+   "old": "<span class=\"d\">, v. חֶרְיָנ׳</span></span></span></p>",
+   "new": "<span class=\"d\">, v. חֶרְיָנ׳.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 502:10."
+  },
+  {
+   "page": "503",
+   "entry": "H01708",
+   "line": "503-43",
+   "card": "stop",
+   "old": "</sup></a></span></span></p>",
+   "new": "</sup></a>.</span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 503:43."
+  },
+  {
+   "page": "504",
+   "entry": "H01720",
+   "line": "504-70",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#E00879\">הַרְמִינֵי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#E00879\">הַרְמִינֵי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 504:70."
+  },
+  {
+   "page": "504",
+   "entry": "H01721",
+   "line": "504-71",
+   "card": "stop",
+   "old": "<span class=\"d\">, v. חוֹרָ׳</span></span></span></p>",
+   "new": "<span class=\"d\">, v. חוֹרָ׳.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 504:71."
+  },
+  {
+   "page": "504",
+   "entry": "H01723",
+   "line": "504-75",
+   "card": "stop",
+   "old": "<span class=\"d\">, v. חוֹר׳</span></span></span></p>",
+   "new": "<span class=\"d\">, v. חוֹר׳.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 504:75."
+  },
+  {
+   "page": "514",
+   "entry": "H01906",
+   "line": "514-83",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 514:83."
+  },
+  {
+   "page": "527",
+   "entry": "I00233",
+   "line": "527-6",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#I00447\">טירייסקי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#I00447\">טירייסקי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 527:6."
+  },
+  {
+   "page": "529",
+   "entry": "I00291",
+   "line": "529-17",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A02118\">אנדכתרי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A02118\">אנדכתרי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 529:17."
+  },
+  {
+   "page": "531",
+   "entry": "I00341",
+   "line": "531-29",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#I00163\">טוּל</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#I00163\">טוּל</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 531:29."
+  },
+  {
+   "page": "534",
+   "entry": "I00428",
+   "line": "534-21",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#I00433\">טִירוֹן I</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#I00433\">טִירוֹן I</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 534:21."
+  },
+  {
+   "page": "534",
+   "entry": "I00447",
+   "line": "534-99",
+   "card": "stop",
+   "old": "<i>Median festival</i></span></span></span></p>",
+   "new": "<i>Median festival</i>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 534:99."
+  },
+  {
+   "page": "537",
+   "entry": "I00510",
+   "line": "537-94",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#A01499\">איסְקוּנְדְּרֵי</a></span></span></p>",
+   "new": "<a class=\"x\" href=\"#A01499\">איסְקוּנְדְּרֵי</a>.</span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 537:94."
+  },
+  {
+   "page": "540",
+   "entry": "I00567",
+   "line": "540-105",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 540:105."
+  },
+  {
+   "page": "541",
+   "entry": "I00590",
+   "line": "541-100",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#O01214\">סַנְטֵירָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#O01214\">סַנְטֵירָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 541:100."
+  },
+  {
+   "page": "542",
+   "entry": "I00603",
+   "line": "542-107",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#I00610\">טְעַם</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#I00610\">טְעַם</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 542:107."
+  },
+  {
+   "page": "544",
+   "entry": "I00617",
+   "line": "544-100",
+   "card": "stop",
+   "old": "<i>cathedra</i></span></span></p>",
+   "new": "<i>cathedra</i>.</span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 544:100."
+  },
+  {
+   "page": "545",
+   "entry": "I00627",
+   "line": "545-45",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#I00413\">טִיפּוּח</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#I00413\">טִיפּוּח</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 545:45."
+  },
+  {
+   "page": "546",
+   "entry": "I00640",
+   "line": "546-103",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#I00651\">טַפִּיטָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#I00651\">טַפִּיטָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 546:103."
+  },
+  {
+   "page": "546",
+   "entry": "I00641",
+   "line": "546-104",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#I00675\">טָפַף II</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#I00675\">טָפַף II</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 546:104."
+  },
+  {
+   "page": "548",
+   "entry": "I00681",
+   "line": "548-103",
+   "card": "stop",
+   "old": "</sup></a> </span></span></p>",
+   "new": "</sup></a>. </span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 548:103."
+  },
+  {
+   "page": "549",
+   "entry": "I00707",
+   "line": "549-98",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#L00397\">לטרגיה</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#L00397\">לטרגיה</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 549:98."
+  },
+  {
+   "page": "553",
+   "entry": "I00805",
+   "line": "553-89",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#O01600\">סָרִיג</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#O01600\">סָרִיג</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 553:89."
+  },
+  {
+   "page": "554",
+   "entry": "I00808",
+   "line": "554-7",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#I00806\">טְרִיסִין</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#I00806\">טְרִיסִין</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 554:7."
+  },
+  {
+   "page": "558",
+   "entry": "I00894",
+   "line": "558",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#I00838\">טַרְכֵּשׁ</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#I00838\">טַרְכֵּשׁ</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 558."
+  },
+  {
+   "page": "559",
+   "entry": "J00006",
+   "line": "559-19",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#J00013\">יָאֵי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#J00013\">יָאֵי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 559:19."
+  },
+  {
+   "page": "559",
+   "entry": "J00020",
+   "line": "559-92",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#J00439\">יָנִיבָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#J00439\">יָנִיבָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 559:92."
+  },
+  {
+   "page": "566",
+   "entry": "",
+   "line": "566-3",
+   "card": "stop",
+   "old": "<i>load</i></span></span></span></p>",
+   "new": "<i>load</i>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 566:3."
+  },
+  {
+   "page": "566",
+   "entry": "J00133",
+   "line": "566-84",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#J00212\">יוֹנָתָן</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#J00212\">יוֹנָתָן</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 566:84."
+  },
+  {
+   "page": "566",
+   "entry": "J00136",
+   "line": "566-103",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#E00288\">הוֹשַׁעְיָא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#E00288\">הוֹשַׁעְיָא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 566:103."
+  },
+  {
+   "page": "567",
+   "entry": "J00139",
+   "line": "567-3",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#J00283\">יְחִי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#J00283\">יְחִי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 567:3."
+  },
+  {
+   "page": "572",
+   "entry": "J00260",
+   "line": "572-50",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#J00263\">יְזַף</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#J00263\">יְזַף</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 572:50."
+  },
+  {
+   "page": "574",
+   "entry": "J00279",
+   "line": "574-15",
+   "card": "stop",
+   "old": "<sup>a</sup></span></span></span></p>",
+   "new": "<sup>a</sup>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 574:15."
+  },
+  {
+   "page": "576",
+   "entry": "J00324",
+   "line": "576-42",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#J00013\">יָאֵי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#J00013\">יָאֵי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 576:42."
+  },
+  {
+   "page": "576",
+   "entry": "J00326",
+   "line": "576-44",
+   "card": "stop",
+   "old": "<sup>b</sup></span></span></span></p>",
+   "new": "<sup>b</sup>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 576:44."
+  },
+  {
+   "page": "576",
+   "entry": "J00339",
+   "line": "576-78",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#J00441\">יַנִּיס</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#J00441\">יַנִּיס</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 576:78."
+  },
+  {
+   "page": "576",
+   "entry": "J00341",
+   "line": "576-80",
+   "card": "stop",
+   "old": "<span class=\"d\">, v. יִסּ׳</span></span></span></p>",
+   "new": "<span class=\"d\">, v. יִסּ׳.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 576:80."
+  },
+  {
+   "page": "576",
+   "entry": "J00345",
+   "line": "576-86",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#J00546\">יִצְפָּא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#J00546\">יִצְפָּא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 576:86."
+  },
+  {
+   "page": "577",
+   "entry": "J00350",
+   "line": "577-1",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#J00681\">יִשּׁוּב</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#J00681\">יִשּׁוּב</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 577:1."
+  },
+  {
+   "page": "578",
+   "entry": "J00379",
+   "line": "578-95",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#J00367\">יְלַד</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#J00367\">יְלַד</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 578:95."
+  },
+  {
+   "page": "578",
+   "entry": "J00380",
+   "line": "578-107",
+   "card": "stop",
+   "old": "</sup></a></span></span></span></p>",
+   "new": "</sup></a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 578:107."
+  },
+  {
+   "page": "580",
+   "entry": "J00408",
+   "line": "580-5",
+   "card": "stop",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">יַמֵּי</span> <span class=\"ss\"><span class=\"s\"><span class=\"d\">, v. <a class=\"x\" href=\"#J00404\">יַמָּא</a></span></span></span></p>",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">יַמֵּי</span> <span class=\"ss\"><span class=\"s\"><span class=\"d\">, v. <a class=\"x\" href=\"#J00404\">יַמָּא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 580:5."
+  },
+  {
+   "page": "580",
+   "entry": "J00410",
+   "line": "580-4",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#J00194\">יוֹם</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#J00194\">יוֹם</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 580:4."
+  },
+  {
+   "page": "580",
+   "entry": "J00417",
+   "line": "580-5",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#J00404\">יַמָּא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#J00404\">יַמָּא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 580:5."
+  },
+  {
+   "page": "580",
+   "entry": "J00424",
+   "line": "580-81",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#J00405\">יַמְבְּרִיס</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#J00405\">יַמְבְּרִיס</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 580:81."
+  },
+  {
+   "page": "580",
+   "entry": "J00425",
+   "line": "580-82",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#J00437\">יְנִי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#J00437\">יְנִי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 580:82."
+  },
+  {
+   "page": "581",
+   "entry": "J00444",
+   "line": "581-62",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#N00743\">נִיץ</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#N00743\">נִיץ</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 581:62."
+  },
+  {
+   "page": "581",
+   "entry": "J00446",
+   "line": "581-106",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#J00433\">יַנּוֹקָא</a></span></span></p>",
+   "new": "<a class=\"x\" href=\"#J00433\">יַנּוֹקָא</a>.</span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 581:106."
+  },
+  {
+   "page": "582",
+   "entry": "J00454",
+   "line": "582-40",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#J00217\">יוֹסֵי</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#J00217\">יוֹסֵי</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 582:40."
+  },
+  {
+   "page": "582",
+   "entry": "J00462",
+   "line": "582-90",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#O00483\">סְטִיבָּס</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#O00483\">סְטִיבָּס</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 582:90."
+  },
+  {
+   "page": "588",
+   "entry": "J00517",
+   "line": "588-21",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#J00543\">יָצָף</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#J00543\">יָצָף</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 588:21."
+  },
+  {
+   "page": "588",
+   "entry": "J00525",
+   "line": "588-57",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#J00537\">יְצִיר</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#J00537\">יְצִיר</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 588:57."
+  },
+  {
+   "page": "590",
+   "entry": "",
+   "line": "590-4",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#C01192\">גְּעַר</a></span></span></p>",
+   "new": "<a class=\"x\" href=\"#C01192\">גְּעַר</a>.</span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 590:4."
+  },
+  {
+   "page": "594",
+   "entry": "J00607",
+   "line": "594-107",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#J00634\">יְרִיָיה</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#J00634\">יְרִיָיה</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 594:107."
+  },
+  {
+   "page": "596",
+   "entry": "J00630",
+   "line": "596-72",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#J00591\">יָרֵא</a></span></span></span></p>",
+   "new": "<a class=\"x\" href=\"#J00591\">יָרֵא</a>.</span></span></span></p>",
+   "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 596:72."
+  },
+  {
+   "page": "560",
+   "entry": "J00037",
+   "line": "560-75",
+   "card": "blind",
+   "head": "יְבַד=אֲבַד",
+   "why": "The book, against the digital text: seen on the scan, enlarged (blind reading of pp. 1-600, 27 Dec 2026), line 560:75."
+  },
+  {
+   "page": "560",
+   "entry": "J00037",
+   "line": "560-75",
+   "card": "blind",
+   "old": "אֲבַד</span> <span class=\"ss\"><span class=\"s\"><span class=\"d\"> Y. Shebi. IX, 38",
+   "new": "אֲבַד</span> <span class=\"ss\"><span class=\"s\"><span class=\"d\">. Y. Shebi. IX, 38",
+   "why": "The book, against the digital text: seen on the scan, enlarged (blind reading of pp. 1-600, 27 Dec 2026), line 560:75."
+  },
+  {
+   "page": "12",
+   "entry": "A00284",
+   "line": "12-41",
+   "card": "blind",
+   "head": "אגושטוס, .... תוס",
+   "why": "The book, against the digital text: seen on the scan, enlarged (blind reading of pp. 1-600, 27 Dec 2026), line 12:41."
+  },
+  {
+   "page": "12",
+   "entry": "A00284",
+   "line": "12-41",
+   "card": "blind",
+   "old": "תוס</span> <span class=\"ss\"><span class=\"s\"><span class=\"d\"> v. <a class=\"x\" href=\"#A00271\">",
+   "new": "תוס</span> <span class=\"ss\"><span class=\"s\"><span class=\"d\">, v. <a class=\"x\" href=\"#A00271\">",
+   "why": "The book, against the digital text: seen on the scan, enlarged (blind reading of pp. 1-600, 27 Dec 2026), line 12:41."
+  },
+  {
+   "page": "257",
+   "entry": "C01105",
+   "line": "257-92",
+   "card": "blind",
+   "old": "36<sup>c</sup></a>. v. <a class=\"x\" href=\"#C01073\">",
+   "new": "36<sup>c</sup></a>, v. <a class=\"x\" href=\"#C01073\">",
+   "why": "The book, against the digital text: seen on the scan, enlarged (blind reading of pp. 1-600, 27 Dec 2026), line 257:92."
   }
  ]
 }
