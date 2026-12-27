@@ -17875,15 +17875,6 @@
    "why": "The book, against the digital text: read on the scan, pp. 301-600 (26 Dec 2026), line 528:6."
   },
   {
-   "page": "529",
-   "entry": "I00308",
-   "line": "529-93",
-   "card": "n600",
-   "old": "<span class=\"s\"><span class=\"d\">, v. sub טבר׳.</span></span></span></p></div><div class=\"e\" id=\"I00309\">",
-   "new": "<span class=\"s\"><span class=\"d\">, v. sub טבד׳.</span></span></span></p></div><div class=\"e\" id=\"I00309\">",
-   "why": "The book, against the digital text: read on the scan, pp. 301-600 (26 Dec 2026), line 529:93."
-  },
-  {
    "page": "530",
    "entry": "I00311",
    "line": "530-10",
@@ -33252,6 +33243,112 @@
    "old": "36<sup>c</sup></a>. v. <a class=\"x\" href=\"#C01073\">",
    "new": "36<sup>c</sup></a>, v. <a class=\"x\" href=\"#C01073\">",
    "why": "The book, against the digital text: seen on the scan, enlarged (blind reading of pp. 1-600, 27 Dec 2026), line 257:92."
+  },
+  {
+   "page": "452",
+   "entry": "H00690",
+   "line": "452-96",
+   "card": "n-452-96",
+   "old": "במקים",
+   "new": "במקום",
+   "why": "The book, against the digital text (the user, review page, 27 Dec 2026, 18:20), line 452:96; checked on the scan."
+  },
+  {
+   "page": "420",
+   "entry": "H00100",
+   "line": "420-92",
+   "card": "n-420-92",
+   "old": "שנֶחְכְּסָה",
+   "new": "שנֶחְבְּסָה",
+   "why": "The book, against the digital text (the user, review page, 27 Dec 2026, 18:20), line 420:92; checked on the scan."
+  },
+  {
+   "page": "162",
+   "entry": "B00635",
+   "line": "162-95",
+   "card": "n-162-95",
+   "old": "מֵבִין בהשמל",
+   "new": "מֵבִין בחשמל",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 27 Dec 2026, 18:22), line 162:95; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "551",
+   "entry": "I00744",
+   "line": "551-97",
+   "card": "n-551-97",
+   "old": "דמִיטְּרַה",
+   "new": "דמִיטְּרַח",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 27 Dec 2026, 18:22), line 551:97; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "516",
+   "entry": "I00052",
+   "line": "516-87",
+   "card": "n-516-87",
+   "old": "טְבִיחָתָחּ",
+   "new": "טְבִיחָתָהּ",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 27 Dec 2026, 18:22), line 516:87; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "52",
+   "entry": "A01366",
+   "line": "52-47",
+   "card": "n-52-47",
+   "old": "אִינְחוּ",
+   "new": "אִינְהוּ",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 27 Dec 2026, 18:22), line 52:47; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "591",
+   "entry": "J00556",
+   "line": "591-22",
+   "card": "n-591-22",
+   "old": "Hof.</i> <span class=\"bf\">חוּקַד",
+   "new": "Hof.</i> <span class=\"bf\">הוּקַד",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 27 Dec 2026, 18:22), line 591:22; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "99",
+   "entry": "A02578",
+   "line": "99-7",
+   "card": "n-99-7",
+   "head": "אִסְתָּן h., אִסְתָּנָא, אִיסְ׳",
+   "why": "The book, against the digital text (the user, review page, 27 Dec 2026, 18:20), line 99:7; checked on the scan."
+  },
+  {
+   "page": "133",
+   "entry": "A03409",
+   "line": "133-4",
+   "card": "n-133-4",
+   "head": "אֱתוּנָא (אָתוּנָא, אִתּוּנָא, Ms. אַתּוּנָא)",
+   "why": "The book, against the digital text (the user, review page, 27 Dec 2026, 18:20), line 133:4; checked on the scan."
+  },
+  {
+   "page": "531",
+   "entry": "I00342",
+   "line": "531-30",
+   "card": "n-531-30",
+   "old": "\">Ib. 62<sup>a</sup></a> bot.",
+   "new": "\">Keth. 62<sup>a</sup></a> bot.",
+   "why": "The book, against the digital text (the user, review page, 27 Dec 2026, 18:20), line 531:30; checked on the scan."
+  },
+  {
+   "page": "531",
+   "entry": "I00342",
+   "line": "531-30",
+   "card": "n-531-30",
+   "old": "\">Keth. 62<sup>a</sup></a> מאי ט׳",
+   "new": "\">Ib. 62<sup>a</sup></a> מאי ט׳",
+   "why": "The book, against the digital text (the user, review page, 27 Dec 2026, 18:20), line 531:30; checked on the scan."
+  },
+  {
+   "page": "359",
+   "entry": "E00701",
+   "line": "359-39",
+   "card": "n-359-39",
+   "old": "<a class=\"x\" href=\"#E00702\">הַסְחוּס</a></span>",
+   "new": "<a class=\"x\" href=\"#H01363\">חַסְחוּס</a>.</span>",
+   "why": "The book, against the digital text (the user, review page, 27 Dec 2026, 18:20), line 359:39; checked on the scan."
   }
  ]
 }
