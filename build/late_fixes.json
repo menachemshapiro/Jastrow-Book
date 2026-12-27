@@ -33501,6 +33501,1005 @@
    "old": "Ar. s. v. ג׳ דלטייא׃ גרדנא or",
    "new": "Ar. s. v. גרדנא: ג׳ דלטייא or",
    "why": "The book, against the digital text: seen on the scan (second look at the lines that differed in order, 27 Dec 2026, evening), line 531:21."
+  },
+  {
+   "page": "49",
+   "entry": "",
+   "line": "49-0",
+   "card": "n-49-0",
+   "old": "אי' מי in the case",
+   "new": "אי' מי ש— in the case",
+   "why": "The book, against the digital text (the user, review page, 27 Dec 2026, 18:57), line 49:0; checked on the scan."
+  },
+  {
+   "page": "246",
+   "entry": "C00901",
+   "line": "246-52",
+   "card": "n-246-52",
+   "old": "(b. h.; <i>filth",
+   "new": "(b. h.; גלל) <i>filth",
+   "why": "The book, against the digital text (the user, review page, 27 Dec 2026, 18:57), line 246:52; checked on the scan."
+  },
+  {
+   "page": "484",
+   "entry": "H01311",
+   "line": "484-52",
+   "card": "n-484-52",
+   "old": "<span class=\"bf\">חוּן</span> <span class=\"s\"><span class=\"d\"> = ",
+   "new": "(fr. <span class=\"bf\">חוּן</span> <span class=\"s\"><span class=\"d\"> = ",
+   "why": "The book, against the digital text (the user, review page, 27 Dec 2026, 18:57), line 484:52; checked on the scan."
+  },
+  {
+   "page": "568",
+   "entry": "J00187",
+   "line": "568-95",
+   "card": "n-568-95",
+   "old": "(b. h.; <i>parents",
+   "new": "(b. h.; יָלַד) <i>parents",
+   "why": "The book, against the digital text (the user, review page, 27 Dec 2026, 18:57), line 568:95; checked on the scan."
+  },
+  {
+   "page": "299",
+   "entry": "D00595",
+   "line": "299-49",
+   "card": "n-299-49",
+   "old": "<span class=\"d\"> v. <a class=\"x\" href=\"#D00443\">",
+   "new": "<span class=\"d\"> &amp;c.), v. <a class=\"x\" href=\"#D00443\">",
+   "why": "The book, against the digital text (the user, review page, 27 Dec 2026, 18:57), line 299:49; checked on the scan."
+  },
+  {
+   "page": "144",
+   "entry": "B00209",
+   "line": "144-35",
+   "card": "n-144-35",
+   "old": "פִּיטַגְמָטִין(אֶ)",
+   "new": "‏(אֶ)פִּיטַגְמָטִין",
+   "why": "The book, against the digital text (the user, review page, 27 Dec 2026, 18:57), line 144:35; checked on the scan."
+  },
+  {
+   "page": "274",
+   "entry": "C01431",
+   "line": "274-97",
+   "card": "order",
+   "old": "(שעת)הג'",
+   "new": "‏(שעת)הג'",
+   "why": "The bracketed word at the front stands at the right, joined to the next word, as in the book; the brackets had made it come out at the left (as line 144-35, the user, 27 Dec 2026); line 274:97; checked on the scan."
+  },
+  {
+   "page": "354",
+   "entry": "E00592",
+   "line": "354-68",
+   "card": "order",
+   "old": "(מר)בר המדורי",
+   "new": "‏(מר)בר המדורי",
+   "why": "The bracketed word at the front stands at the right, joined to the next word, as in the book; the brackets had made it come out at the left (as line 144-35, the user, 27 Dec 2026); line 354:68; checked on the scan."
+  },
+  {
+   "page": "30",
+   "entry": "A00785",
+   "line": "30-82",
+   "card": "n-30-82",
+   "old": "I Chr. Chr. I, 5",
+   "new": "I Chr. I, 5",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 27 Dec 2026, 18:58: \"mark as typo\"), line 30:82; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "261",
+   "entry": "C01190",
+   "line": "261-73",
+   "card": "n-261-73",
+   "old": "<span class=\"lk\">(h. </span><span class=\"lr\"><a class=\"x\" href=\"#A00083\">h.; cmp. גאל)",
+   "new": "<span class=\"lk\">(b. h.;</span><span class=\"lr\"><a class=\"x\" href=\"#A00083\"> cmp. גאל)",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 27 Dec 2026, 18:58: \"mark as typo\"), line 261:73; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "302",
+   "entry": "D00656",
+   "line": "302-61",
+   "card": "n-302-61",
+   "old": "(M. M. ",
+   "new": "(Ms. M. ",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 27 Dec 2026, 18:58: \"mark as typo\"), line 302:61; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "309",
+   "entry": "D00824",
+   "line": "309-63",
+   "card": "n-309-63",
+   "old": "(Ms. Ms. 1 ",
+   "new": "(Ms. M. 1 ",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 27 Dec 2026, 18:58: \"mark as typo\"), line 309:63; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "332",
+   "entry": "E00095",
+   "line": "332-59",
+   "card": "n-332-59",
+   "old": "(Ms. Ms. על גבי",
+   "new": "(Ms. M. על גבי",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 27 Dec 2026, 18:58: \"mark as typo\"), line 332:59; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "354",
+   "entry": "E00597",
+   "line": "354-81",
+   "card": "n-354-81",
+   "old": "Ms. Ms. (ed.",
+   "new": "Ms. M. (ed.",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 27 Dec 2026, 18:58: \"mark as typo\"), line 354:81; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "416",
+   "entry": "H00017",
+   "line": "416-40",
+   "card": "n-416-40",
+   "old": "(Ms. Ms. 2 ",
+   "new": "(Ms. M. 2 ",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 27 Dec 2026, 18:58: \"mark as typo\"), line 416:40; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "541",
+   "entry": "",
+   "line": "541-1",
+   "card": "n-541-1",
+   "old": "ארמלא Ar. led. <a",
+   "new": "ארמלא Ar. (ed. <a",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 27 Dec 2026, 18:58: \"mark as typo\"), line 541:1; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "5",
+   "entry": "A00112",
+   "line": "5",
+   "card": "bracket",
+   "old": " q. v.), <a c",
+   "new": " q. v., <a c",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 5; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "556",
+   "entry": "",
+   "line": "555",
+   "card": "bracket",
+   "old": "ּף</a>). Part",
+   "new": "ּף</a>. Part",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 555; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "3",
+   "entry": "A00051",
+   "line": "3",
+   "card": "bracket",
+   "old": "βάτης) <i>st",
+   "new": "βάτης)) <i>st",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 3; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "12",
+   "entry": "A00301",
+   "line": "12",
+   "card": "bracket",
+   "old": ". לאג׳. all m",
+   "new": ". לאג׳) all m",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 12; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "32",
+   "entry": "A00840",
+   "line": "32",
+   "card": "bracket",
+   "old": "amp;c. <a cl",
+   "new": "amp;c.) <a cl",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 32; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "36",
+   "entry": "A00941",
+   "line": "36",
+   "card": "bracket",
+   "old": "areth.</span",
+   "new": "areth.]</span",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 36; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "42",
+   "entry": "A01066",
+   "line": "42",
+   "card": "bracket",
+   "old": "ן</a>).</spa",
+   "new": "ן</a>)).</spa",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 42; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "42",
+   "entry": "A01083",
+   "line": "42",
+   "card": "bracket",
+   "old": "ίμητος (some",
+   "new": "ίμητος) (some",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 42; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "44",
+   "entry": "A01136",
+   "line": "44",
+   "card": "bracket",
+   "old": " class=\"n\">1)</span><span",
+   "new": " class=\"n\">1</span><span",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 44; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "51",
+   "entry": "A01352",
+   "line": "51",
+   "card": "bracket",
+   "old": "uered), Rab ",
+   "new": "uered)), Rab ",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 51; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "71",
+   "entry": "A01905",
+   "line": "71",
+   "card": "bracket",
+   "old": "/a>?). [<a c",
+   "new": "/a>?).] [<a c",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 71; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "72",
+   "entry": "A01918",
+   "line": "72",
+   "card": "bracket",
+   "old": "וי אתה) if th",
+   "new": "וי אתה] if th",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 72; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "73",
+   "entry": "A01951",
+   "line": "73",
+   "card": "bracket",
+   "old": "tances.</spa",
+   "new": "tances).</spa",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 73; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "73",
+   "entry": "A01957",
+   "line": "73",
+   "card": "bracket",
+   "old": "25</a>); v. <",
+   "new": "25</a>; v. <",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 73; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "75",
+   "entry": "A01989",
+   "line": "75",
+   "card": "bracket",
+   "old": " supra.—Pl. ",
+   "new": " supra).—Pl. ",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 75; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "77",
+   "entry": "A02039",
+   "line": "77",
+   "card": "bracket",
+   "old": "f</i>.; sinc",
+   "new": "f</i>.); sinc",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 77; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "79",
+   "entry": "A02062",
+   "line": "79",
+   "card": "bracket",
+   "old": "יא</a> <i>to",
+   "new": "יא</a>) <i>to",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 79; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "85",
+   "entry": "A02247",
+   "line": "85",
+   "card": "bracket",
+   "old": "ךְ</a>) </spa",
+   "new": "ךְ</a> </spa",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 85; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "88",
+   "entry": "A02300",
+   "line": "88",
+   "card": "bracket",
+   "old": "p></a>).</spa",
+   "new": "p></a>.</spa",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 88; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "99",
+   "entry": "A02578",
+   "line": "99",
+   "card": "bracket",
+   "old": "ָא</a>); h. t",
+   "new": "ָא</a>; h. t",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 99; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "111",
+   "entry": "A02889",
+   "line": "111",
+   "card": "bracket",
+   "old": "ייצרון, Var. ",
+   "new": "ייצרון( Var. ",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 111; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "119",
+   "entry": "A03092",
+   "line": "119",
+   "card": "bracket",
+   "old": "nk</i>).</spa",
+   "new": "nk</i>].</spa",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 119; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "121",
+   "entry": "A03137",
+   "line": "121",
+   "card": "bracket",
+   "old": "ָן</a>).</spa",
+   "new": "ָן</a>].</spa",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 121; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "128",
+   "entry": "A03314",
+   "line": "128",
+   "card": "bracket",
+   "old": "nh. 92<sup>b</sup></a>. <a class=\"r\" target=\"_bl",
+   "new": "nh. 92<sup>b</sup></a>. (<a class=\"r\" target=\"_bl",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 128; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "132",
+   "entry": "A03395",
+   "line": "132",
+   "card": "bracket",
+   "old": "20</a> [with",
+   "new": "20</a>) [with",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 132; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "136",
+   "entry": "B00061",
+   "line": "136",
+   "card": "bracket",
+   "old": "ד</a>. <a cl",
+   "new": "ד</a>.] <a cl",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 136; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "142",
+   "entry": "B00181",
+   "line": "142",
+   "card": "bracket",
+   "old": ". 12.] <a cl",
+   "new": ". 12.]] <a cl",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 142; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "150",
+   "entry": "B00359",
+   "line": "150",
+   "card": "bracket",
+   "old": "=\"d\"> cmp. <",
+   "new": "=\"d\"> (cmp. <",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 150; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "153",
+   "entry": "B00436",
+   "line": "153",
+   "card": "bracket",
+   "old": " years.</spa",
+   "new": " years).</spa",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 153; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "156",
+   "entry": "B00492",
+   "line": "156",
+   "card": "bracket",
+   "old": "שמתבעט, corr.",
+   "new": "שמתבעט( corr.",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 156; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "167",
+   "entry": "B00737",
+   "line": "167",
+   "card": "bracket",
+   "old": "רא</a>; Ms. ",
+   "new": "רא</a>); Ms. ",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 167; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "168",
+   "entry": "B00764",
+   "line": "168",
+   "card": "bracket",
+   "old": "68</a>). <a c",
+   "new": "68</a>]. <a c",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 168; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "175",
+   "entry": "",
+   "line": "174",
+   "card": "bracket",
+   "old": "י וכ׳ v. Rab",
+   "new": "י וכ׳ (v. Rab",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 174; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "200",
+   "entry": "B01375",
+   "line": "200",
+   "card": "bracket",
+   "old": "ֵל</a>.—<a c",
+   "new": "ֵל</a>).—<a c",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 200; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "202",
+   "entry": "C00027",
+   "line": "202",
+   "card": "bracket",
+   "old": "ing it.]</sp",
+   "new": "ing it).]</sp",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 202; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "219",
+   "entry": "C00329",
+   "line": "219",
+   "card": "bracket",
+   "old": "amp;c.—<a cl",
+   "new": "amp;c.)—<a cl",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 219; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "223",
+   "entry": "C00426",
+   "line": "223",
+   "card": "bracket",
+   "old": "ַן</a> <i>to",
+   "new": "ַן</a>) <i>to",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 223; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "223",
+   "entry": "C00433",
+   "line": "223",
+   "card": "bracket",
+   "old": " a. l.). <a c",
+   "new": " a. l.]. <a c",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 223; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "225",
+   "entry": "C00456",
+   "line": "225",
+   "card": "bracket",
+   "old": "> אגף (ed. La",
+   "new": "> אגף ed. La",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 225; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "225",
+   "entry": "C00461",
+   "line": "225",
+   "card": "bracket",
+   "old": "גופנא.</span",
+   "new": "גופנא.]</span",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 225; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "241",
+   "entry": "C00802",
+   "line": "241",
+   "card": "bracket",
+   "old": "7</a> (Ms. גֵ",
+   "new": "7</a> Ms. גֵ",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 241; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "244",
+   "entry": "C00870",
+   "line": "244",
+   "card": "bracket",
+   "old": "ִתְגּוֹלָלוּ). Targ. Hos.",
+   "new": "ִתְגּוֹלָלוּ. Targ. Hos.",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 244; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "244",
+   "entry": "C00870",
+   "line": "244",
+   "card": "bracket",
+   "old": " Lag. ed. אִ",
+   "new": " Lag. (ed. אִ",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 244; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "246",
+   "entry": "C00889",
+   "line": "246",
+   "card": "bracket",
+   "old": "/span>) he (t",
+   "new": "/span> he (t",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 246; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "250",
+   "entry": "C00974",
+   "line": "250",
+   "card": "bracket",
+   "old": "ַּלֶּה).</spa",
+   "new": "ַּלֶּה.</spa",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 250; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "257",
+   "entry": "C01093",
+   "line": "257",
+   "card": "bracket",
+   "old": "beauty; (Ms.",
+   "new": "beauty); (Ms.",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 257; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "259",
+   "entry": "C01140",
+   "line": "259",
+   "card": "bracket",
+   "old": "ֶז</a>).</spa",
+   "new": "ֶז</a>].</spa",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 259; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "264",
+   "entry": "C01255",
+   "line": "264",
+   "card": "bracket",
+   "old": "=\"d\"> denom.",
+   "new": "=\"d\"> (denom.",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 264; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "270",
+   "entry": "C01354",
+   "line": "270",
+   "card": "bracket",
+   "old": "25</a>) כהדין",
+   "new": "25</a>] כהדין",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 270; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "276",
+   "entry": "D00038",
+   "line": "276",
+   "card": "bracket",
+   "old": "ַד</a>.]</sp",
+   "new": "ַד</a>).]</sp",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 276; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "294",
+   "entry": "D00468",
+   "line": "294",
+   "card": "bracket",
+   "old": "ends).—2) <i",
+   "new": "ends).]—2) <i",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 294; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "312",
+   "entry": "D00867",
+   "line": "312",
+   "card": "bracket",
+   "old": "ם</a>.)</span",
+   "new": "ם</a>.]</span",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 312; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "333",
+   "entry": "E00129",
+   "line": "333",
+   "card": "bracket",
+   "old": "w.</a>).</spa",
+   "new": "w.</a>].</spa",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 333; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "342",
+   "entry": "E00313",
+   "line": "342",
+   "card": "bracket",
+   "old": "׳</a>).</spa",
+   "new": "׳</a>)).</spa",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 342; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "347",
+   "entry": "E00428",
+   "line": "347",
+   "card": "bracket",
+   "old": "נא לך (ed. (=",
+   "new": "נא לך ed. (=",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 347; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "354",
+   "entry": "E00597",
+   "line": "354",
+   "card": "bracket",
+   "old": "b.</a> באו ע",
+   "new": "b.</a>) באו ע",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 354; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "367",
+   "entry": "E00874",
+   "line": "367",
+   "card": "bracket",
+   "old": "הוֹרְ׳); Mish",
+   "new": "הוֹרְ׳; Mish",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 367; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "368",
+   "entry": "E00891",
+   "line": "368",
+   "card": "bracket",
+   "old": "rm</i>) to on",
+   "new": "rm</i>( to on",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 368; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "370",
+   "entry": "E00927",
+   "line": "370",
+   "card": "bracket",
+   "old": "ְכַלֶּה</a>).</span></sp",
+   "new": "ְכַלֶּה</a>)).</span></sp",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 370; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "370",
+   "entry": "E00941",
+   "line": "370",
+   "card": "bracket",
+   "old": "ָה</a>), <i>H",
+   "new": "ָה</a>, <i>H",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 370; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "380",
+   "entry": "G00064",
+   "line": "380",
+   "card": "bracket",
+   "old": "א וכ׳ some e",
+   "new": "א וכ׳ (some e",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 380; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "382",
+   "entry": "G00102",
+   "line": "382",
+   "card": "bracket",
+   "old": "חח</a>)] <i>t",
+   "new": "חח</a>] <i>t",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 382; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "385",
+   "entry": "G00147",
+   "line": "385",
+   "card": "bracket",
+   "old": "amp;c.) <i>Zu",
+   "new": "amp;c.] <i>Zu",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 385; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "390",
+   "entry": "G00250",
+   "line": "390",
+   "card": "bracket",
+   "old": " dust.</span",
+   "new": " dust.]</span",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 390; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "391",
+   "entry": "G00290",
+   "line": "391",
+   "card": "bracket",
+   "old": "רַיָּא).</spa",
+   "new": "רַיָּא].</spa",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 391; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "396",
+   "entry": "",
+   "line": "395",
+   "card": "bracket",
+   "old": "ַקָּק.]</span",
+   "new": "ַקָּק.)</span",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 395; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "404",
+   "entry": "G00536",
+   "line": "404",
+   "card": "bracket",
+   "old": " מערעי).</spa",
+   "new": " מערעי].</spa",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 404; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "412",
+   "entry": "G00673",
+   "line": "412",
+   "card": "bracket",
+   "old": " notes).—<a c",
+   "new": " notes].—<a c",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 412; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "431",
+   "entry": "H00292",
+   "line": "431",
+   "card": "bracket",
+   "old": "/sup> (read:]",
+   "new": "/sup> [read:]",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 431; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "439",
+   "entry": "H00448",
+   "line": "439",
+   "card": "bracket",
+   "old": "n</i>.</span",
+   "new": "n</i>.]</span",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 439; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "442",
+   "entry": "H00513",
+   "line": "442",
+   "card": "bracket",
+   "old": "זְווָנָא</a>.</span></sp",
+   "new": "זְווָנָא</a>).</span></sp",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 442; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "446",
+   "entry": "H00565",
+   "line": "446",
+   "card": "bracket",
+   "old": "itions).</spa",
+   "new": "itions].</spa",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 446; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "450",
+   "entry": "H00649",
+   "line": "450",
+   "card": "bracket",
+   "old": "lived.</span",
+   "new": "lived.]</span",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 450; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "457",
+   "entry": "H00794",
+   "line": "457",
+   "card": "bracket",
+   "old": "ה</a>—<a cla",
+   "new": "ה</a>—[<a cla",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 457; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "458",
+   "entry": "",
+   "line": "457",
+   "card": "bracket",
+   "old": "י ed. Ms. M.",
+   "new": "י ed. (Ms. M.",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 457; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "458",
+   "entry": "H00825",
+   "line": "458",
+   "card": "bracket",
+   "old": "גא</a>). <a c",
+   "new": "גא</a>]. <a c",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 458; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "475",
+   "entry": "H01144",
+   "line": "475",
+   "card": "bracket",
+   "old": ". חמר).</spa",
+   "new": ". חמר)].</spa",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 475; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "478",
+   "entry": "H01201",
+   "line": "478",
+   "card": "bracket",
+   "old": "וא וכ׳].—Ib.",
+   "new": "וא וכ׳)].—Ib.",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 478; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "511",
+   "entry": "H01850",
+   "line": "511",
+   "card": "bracket",
+   "old": "נא</a>).</spa",
+   "new": "נא</a>].</spa",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 511; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "525",
+   "entry": "I00190",
+   "line": "525",
+   "card": "bracket",
+   "old": ". דטאס]; a. f",
+   "new": ". דטאס); a. f",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 525; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "542",
+   "entry": "I00602",
+   "line": "542",
+   "card": "bracket",
+   "old": "שׁ</a>.]</sp",
+   "new": "שׁ</a>).]</sp",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 542; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "544",
+   "entry": "I00616",
+   "line": "544",
+   "card": "bracket",
+   "old": "[read:) אינן ",
+   "new": "[read:] אינן ",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 544; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "550",
+   "entry": "I00712",
+   "line": "550",
+   "card": "bracket",
+   "old": " infra).</spa",
+   "new": " infra].</spa",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 550; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "558",
+   "entry": "I00906",
+   "line": "558",
+   "card": "bracket",
+   "old": "hem up; [Ar.",
+   "new": "hem up); [Ar.",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 558; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "561",
+   "entry": "J00049",
+   "line": "561",
+   "card": "bracket",
+   "old": "a> ch.</span",
+   "new": "a> ch.]</span",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 561; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "561",
+   "entry": "J00053",
+   "line": "561",
+   "card": "bracket",
+   "old": "ָא</a>).</spa",
+   "new": "ָא</a>].</spa",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 561; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "579",
+   "entry": "J00403",
+   "line": "579",
+   "card": "bracket",
+   "old": "ָה</a>).</spa",
+   "new": "ָה</a>.</spa",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 579; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "584",
+   "entry": "J00480",
+   "line": "584",
+   "card": "bracket",
+   "old": "rothal; a. e",
+   "new": "rothal); a. e",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 584; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "589",
+   "entry": "J00541",
+   "line": "589",
+   "card": "bracket",
+   "old": "rnacle.</spa",
+   "new": "rnacle).</spa",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 589; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "592",
+   "entry": "J00578",
+   "line": "592",
+   "card": "bracket",
+   "old": " וִיק׳). V. <",
+   "new": " וִיק׳]. V. <",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 592; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "99",
+   "entry": "A02588",
+   "line": "99-33",
+   "card": "blind",
+   "old": "לודנית) prob.",
+   "new": "לודנית prob.",
+   "why": "The book, against the digital text: seen on the scan (second look at the lines that differed in order, 27 Dec 2026, evening), line 99:33."
+  },
+  {
+   "page": "111",
+   "entry": "A02889",
+   "line": "",
+   "card": "bracket",
+   "old": "ן( ",
+   "new": "ן (",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. ; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "156",
+   "entry": "B00492",
+   "line": "",
+   "card": "bracket",
+   "old": "ט( ",
+   "new": "ט (",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. ; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "368",
+   "entry": "E00891",
+   "line": "",
+   "card": "bracket",
+   "old": "harm</i>( ",
+   "new": "harm</i> (",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. ; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
+  },
+  {
+   "page": "198",
+   "entry": "B01354",
+   "line": "198-0",
+   "card": "bracket",
+   "old": "Vien.; oth. ed. פשט)",
+   "new": "(ed. Vien.; oth. ed. פשט)",
+   "why": "A bracket the printer of 1903 forgot, or the wrong one; mended (the user, 27 Dec 2026, 18:58), p. 198:0; kept in Jastrow-Notes, book_misprints.json. Not for training the readers."
   }
  ]
 }

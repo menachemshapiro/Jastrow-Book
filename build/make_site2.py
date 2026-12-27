@@ -673,6 +673,9 @@ def transform(h):
         h2 = HEB_LINK.sub(lambda m: '<span class="h">%s%s%s%s</a>%s%s%s</span>' % (m.group(1), m.group(2), m.group(3), m.group(4), m.group(5), m.group(6) or "", m.group(7) or ""), h2)
         if h2 == h: break
         h = h2
+    # a bracketed word joined to the front of the next one ("(\u05d0)\u05e4\u05d9\u05d8...", pp. 144, 274, 354) stands at its right in the book; such a
+    # place is marked with an RLM before the bracket (late_fixes.json) and becomes one right-to-left run
+    h = re.sub(r'\u200f([(\[])<span class="h">([^<]*)</span>([)\]])<span class="h">', '<span class="h">\u200f\\1\\2\\3', h)
     return h.replace('href="#e=', 'href="#')
 
 
