@@ -13961,15 +13961,6 @@
    "why": "The book, against the digital text: read on the scan, pp. 301-600 (26 Dec 2026), line 522:44."
   },
   {
-   "page": "523",
-   "entry": "I00146",
-   "line": "523-13",
-   "card": "n600",
-   "old": "IV, 21</a> טוֹטְלָוַותְ׳.</span></span>",
-   "new": "IV, 21</a> טוֹטְלָיַותְ׳.</span></span>",
-   "why": "The book, against the digital text: read on the scan, pp. 301-600 (26 Dec 2026), line 523:13."
-  },
-  {
    "page": "528",
    "entry": "I00271",
    "line": "528-53",
@@ -13986,15 +13977,6 @@
    "old": ". 110</a>.—Pl. טִיסְסַיָּיא, <a class=\"x\" href=\"#I00361\">",
    "new": ". 110</a>.—Pl. טִיכְסַיָּיא, <a class=\"x\" href=\"#I00361\">",
    "why": "The book, against the digital text: read on the scan, pp. 301-600 (26 Dec 2026), line 531:88."
-  },
-  {
-   "page": "532",
-   "entry": "I00365",
-   "line": "532-4",
-   "card": "n600",
-   "old": "son</i>.—Pl. טִילְיִי. Koh. R. to XI, ",
-   "new": "son</i>.—Pl. טִילְוַי. Koh. R. to XI, ",
-   "why": "The book, against the digital text: read on the scan, pp. 301-600 (26 Dec 2026), line 532:4."
   },
   {
    "page": "554",
@@ -14531,15 +14513,6 @@
    "old": ". Naz. II, 51<sup>b</sup> bot. לשון ה",
    "new": ". Naz. II, 51<sup><sup>d</sup></sup> bot. לשון ה",
    "why": "The book, against the digital text: read on the scan, pp. 301-600 (26 Dec 2026), line 309:22."
-  },
-  {
-   "page": "310",
-   "entry": "D00828",
-   "line": "310-6",
-   "card": "n600",
-   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Megillah.13a.22\">Meg. 13<sup>a</sup></a> ד",
-   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Megillah.13a.22\">Meg. 15<sup>a</sup></a> ד",
-   "why": "The book, against the digital text: read on the scan, pp. 301-600 (26 Dec 2026), line 310:6."
   },
   {
    "page": "311",
@@ -17789,15 +17762,6 @@
    "why": "The book, against the digital text: read on the scan, pp. 301-600 (26 Dec 2026), line 520:81."
   },
   {
-   "page": "520",
-   "entry": "I00105",
-   "line": "520-88",
-   "card": "n600",
-   "old": " כמו שנתנה לך מה הוא בט׳ אף אתה בט׳ M",
-   "new": " כמו שנתנה לך מה היא בט׳ אף אתה בט׳ M",
-   "why": "The book, against the digital text: read on the scan, pp. 301-600 (26 Dec 2026), line 520:88."
-  },
-  {
    "page": "521",
    "entry": "I00109",
    "line": "521-41",
@@ -18819,15 +18783,6 @@
    "old": "ן יְקָרָם שלעתיד לכוא וכ׳ that they s",
    "new": "ן יְקָרָם שלעתיד לבוא וכ׳ that they s",
    "why": "The book, against the digital text: read on the scan, pp. 301-600 (26 Dec 2026), line 593:1."
-  },
-  {
-   "page": "593",
-   "entry": "J00591",
-   "line": "593-57",
-   "card": "n600",
-   "old": "<a class=\"x\" href=\"#J00650\">יָרַע</a>; a. fr.—<i>",
-   "new": "<a class=\"x\" href=\"#J00650\">יָדַע</a>; a. fr.—<i>",
-   "why": "The book, against the digital text: read on the scan, pp. 301-600 (26 Dec 2026), line 593:57."
   },
   {
    "page": "593",
@@ -26924,6 +26879,3309 @@
    "old": "<sup>d</sup> bot. משם של ישו פנדירא .... <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Yoma.2a.3\">",
    "new": "<sup>d</sup> bot. <span class=\"h\">.... משם של ישו פנדירא</span> <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Yoma.2a.3\">",
    "why": "The book, against the digital text: the dots of a Hebrew quotation stand inside it, on the side the scan shows, so that they stay there when the line wraps (at the word of the user, 27 Dec 2026), line 599:104."
+  },
+  {
+   "page": "529",
+   "entry": "I00306",
+   "line": "529-93",
+   "card": "l6-529-93",
+   "old": "<span class=\"d\">, v. sub טבר׳.</span></span></span>",
+   "new": "<span class=\"d\">, v. sub טבד׳.</span></span></span>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 529:93; checked on the scan."
+  },
+  {
+   "page": "341",
+   "entry": "E00288",
+   "line": "341-64",
+   "card": "m6-341-64",
+   "old": "n Bab. אוֹשַׁעְיָא, q. v.) 1) R. H.</span><span class=\"nt\">",
+   "new": "n Bab. אוֹשַׁעְיָא</span><span class=\"nt\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 341:64; checked on the scan."
+  },
+  {
+   "page": "377",
+   "entry": "F00115",
+   "line": "377-1",
+   "card": "m6-377-1",
+   "old": "e</i> (of bowels). (of bowels).</span></span><span class=\"s\">",
+   "new": "e</i> (of bowels).</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 377:1; checked on the scan."
+  },
+  {
+   "page": "479",
+   "entry": "H01212",
+   "line": "479-18",
+   "card": "m6-479-18",
+   "old": "<span class=\"d\"> same. Pes. 40 same.</span><span class=\"nt\">",
+   "new": "<span class=\"d\"> same.</span><span class=\"nt\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 479:18; checked on the scan."
+  },
+  {
+   "page": "507",
+   "entry": "H01778",
+   "line": "507-24",
+   "card": "m6-507-24",
+   "old": "<span class=\"d\"> same. B. Kam. 86 same.</span><span class=\"nt\">",
+   "new": "<span class=\"d\"> same.</span><span class=\"nt\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 507:24; checked on the scan."
+  },
+  {
+   "page": "547",
+   "entry": "I00660",
+   "line": "547-93",
+   "card": "m6-547-93",
+   "old": "<span class=\"d\"> same. B. Kam. 10 same.</span><span class=\"nt\">",
+   "new": "<span class=\"d\"> same.</span><span class=\"nt\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 547:93; checked on the scan."
+  },
+  {
+   "page": "477",
+   "entry": "H01186",
+   "line": "477-70",
+   "card": "m6-477-70",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Onkelos_Exodus.12.15\">Targ. Ex. XII., 15</a>; a. fr.—Y",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Onkelos_Exodus.12.15\">Targ. Ex. XII, 15</a>; a. fr.—Y",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 477:70; checked on the scan."
+  },
+  {
+   "page": "525",
+   "entry": "I00198",
+   "line": "525-63",
+   "card": "m6-525-63",
+   "old": "<a class=\"x\" href=\"#I00208\"></a><a class=\"x\" href=\"#I00208\">טוֹפֵס</a>.</span></span></span></p></div><div class=\"e\" id=\"I00199\"><p class=\"ep\"><span class=\"hw\" lang=\"he\" dir=\"rtl\">טוֹפֵחַ</span> <span class=\"pos\"> m.</span><span class=\"ss\"><span class=\"s\"><span class=\"d\"> (טָפַח II) <i>irrigating engine</i>. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Mishnah_Peah.5.3\">Peah V, 3</a> אין מגלגלין בט׳ (Y. ed. <a class=\"x\" href=\"#I00201\">טוֹפֵיחַ</a>) one must not irrigate (a field) with an irrigator (before the poor have collected their share; v. Tosef. ib. II, 20); Y. ib. V, 19<sup>a</sup> top. [Maim. identifying our w. with <a class=\"x\" href=\"#I00200\">next w.</a> explains: you must not <i>sow the tofaḥ</i> in conjunction with other seeds.]</span></span></span></p></div><div class=\"e\" id=\"I00200\"><p class=\"ep\"><span class=\"hw\" lang=\"he\" dir=\"rtl\">טוֹפַח</span> <span class=\"pos\"> m.</span><span class=\"ss\"><span class=\"s\"><span class=\"d\"> (v. <a class=\"x\" href=\"#I00199\">preced.</a>) an <i>aquatic plant</i> like the Colocasia; <i>bean, tofaḥ;</i> [Maim. קרטמאן Arab., defining it ‘a seed similar to barley.’] <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Mishnah_Kilayim.1.1\">Kil. I, 1</a>. T’bul Yom I, 2; <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Tosefta_Kilaim.1.1\">Tosef. ib. I, 1</a><a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Mishnah_Tevul_Yom.1.2\">",
+   "new": "<a class=\"x\" href=\"#I00208\">טוֹפֵס</a>.</span></span></span></p></div><div class=\"e\" id=\"I00199\"><p class=\"ep\"><span class=\"hw\" lang=\"he\" dir=\"rtl\">טוֹפֵחַ</span> <span class=\"pos\"> m.</span><span class=\"ss\"><span class=\"s\"><span class=\"d\"> (טָפַח II) <i>irrigating engine</i>. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Mishnah_Peah.5.3\">Peah V, 3</a> אין מגלגלין בט׳ (Y. ed. <a class=\"x\" href=\"#I00201\">טוֹפֵיחַ</a>) one must not irrigate (a field) with an irrigator (before the poor have collected their share; v. Tosef. ib. II, 20); Y. ib. V, 19<sup>a</sup> top. [Maim. identifying our w. with <a class=\"x\" href=\"#I00200\">next w.</a> explains: you must not <i>sow the tofaḥ</i> in conjunction with other seeds.]</span></span></span></p></div><div class=\"e\" id=\"I00200\"><p class=\"ep\"><span class=\"hw\" lang=\"he\" dir=\"rtl\">טוֹפַח</span> <span class=\"pos\"> m.</span><span class=\"ss\"><span class=\"s\"><span class=\"d\"> (v. <a class=\"x\" href=\"#I00199\">preced.</a>) an <i>aquatic plant</i> like the Colocasia; <i>bean, tofaḥ;</i> [Maim. קרטמאן Arab., defining it ‘a seed similar to barley.’] <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Mishnah_Kilayim.1.1\">Kil. I, 1</a>. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Mishnah_Tevul_Yom.1.2\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 525:63; checked on the scan."
+  },
+  {
+   "page": "14",
+   "entry": "A00338",
+   "line": "14-26",
+   "card": "m3-14-26",
+   "old": "<span class=\"d\"> same. Targ. Y. Deut. XXIII, 5 (4).—B. Mets. 77 same.</span><span class=\"nt\"> Targ. Y. Deut. XXIII, 5 (4)",
+   "new": "<span class=\"d\"> same. Targ. Y. </span><span class=\"nt\">Deut. XXIII, 5 (4)",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 14:26; checked on the scan."
+  },
+  {
+   "page": "594",
+   "entry": "J00603",
+   "line": "594-66",
+   "card": "m6-594-66",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Jerusalem_Talmud_Bava_Metzia.5.8.2\"></a><a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Jerusalem_Talmud_Bava_Metzia.5.8.2\">Y. B. Mets. V, beg. 9<sup>c</sup></a> כל הי׳ מחבירו וכ׳ the less valuable metal is in exchange considered the coin, the more valuable is the merchandise. Pesik. R. s. 1<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Taanit.7a\">Taan. 7<sup>a</sup></a> פחות, <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Sifrei_Devarim.48.6\">Sifré Deut. 48</a> גרוע). <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Jerusalem_Talmud_Bava_Metzia.5.8.2\"></a><a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Jerusalem_Talmud_Bava_Metzia.5.8.2\">Y. B. Mets. V, beg. 9<sup>c</sup></a> כל הי׳ מחבירו וכ׳ the less valuable metal is in exchange considered the coin, the more valuable is the merchandise. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Pesikta_Rabbati.13.1\">Pesik. R. s. 13</a> י׳ מכל השבטים the lowest of the tribes (Joseph, being a slave). <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Eichah_Rabbah.4.3\">Lam. R. to IV, 2</a> <span class=\"h\">(אשה) י׳ ממנו</span> a wife of a lower position than himself. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Shemot_Rabbah.30\">Ex. R. s. 30</a> לי׳ שבאומות וכ׳ do you desire to connect yourself with the lowest of all nations (Israel)?; a. fr.—Pl. יְרוּדִים, יְרוּדִין; יְרוּדוֹת. Pesik. R. l. c.</span></span></span></p></div><div class=\"e\" id=\"J00604\"><p class=\"ep\"><span class=\"hw\" lang=\"he\" dir=\"rtl\" data-s=\"1\">*יָרוֹד</span> <span class=\"hn\">I</span>, <span class=\"hw\" lang=\"he\" dir=\"rtl\" data-s=\"1\">יָארוֹד, יָי׳</span> <span class=\"pos\"> m.</span><span class=\"ss\"><span class=\"s\"><span class=\"d\"> [prob. to be read: <a class=\"x\" href=\"#J00615\">יָרוֹר</a>; v. <a class=\"x\" href=\"#H00466\">חֲוַרְוָר</a> a. <a class=\"x\" href=\"#F00094\">וָרִיר</a>] <i>white spot in the eye</i> (<i>leucoma</i>). <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Shabbat.78a\">Sabb. 78<sup>a</sup></a> יא׳ ed. (Ar. יר׳; Ms. O. <a class=\"x\" href=\"#J00005\">יָי׳</a>; Tosef. ib. VIII (IX), 8 <a class=\"x\" href=\"#H00274\">חֲוַורְוָאר</a> ed. Zuck., Var. חוורד, <a class=\"x\" href=\"#H01618\">חרוד</a>, Rashi to Sabb. l. c. quotes <a class=\"x\" href=\"#H00466\">חֲוַרְוָר</a>).</span></span></span></p></div><div class=\"e\" id=\"J00605\"><p class=\"ep\"><span class=\"hw\" lang=\"he\" dir=\"rtl\">יָרוֹד</span> <span class=\"hn\">II</span> <span class=\"hw\" lang=\"he\" dir=\"rtl\" data-s=\"1\">(יָרוֹר)</span> <span class=\"ss\"><span class=\"s\"><span class=\"d\"> c. (v. <a class=\"x\" href=\"#J00606\">next w.</a>) <i>yarod</i>, a bird of solitary habits, mentioned in connection with the ostrich (as in<span class=\"lk\"> b. h. </span><span class=\"lr\"><a class=\"x\" href=\"#unknown\">תנים</a></span> ובנות יענה).</span><span class=\"nt\">—<span class=\"pl\">Pl. יָרוֹדִין,</span> יָרוֹדוֹת (יָרוֹר'). Tosef. Kil. V, 8 הי' והנעמיות וכ' (Var. הירורין והנעמית) the <i>y</i>. and the ostrich are considered as birds in every respect (opposing the popular belief that the ostrich is a cross-breed between a camel and a bird, v. Sm. Ant. s. v. Strouthos); Y. ib. VIII, 31<sup>c</sup> bot. הירודות והנעמית (some ed. הירור').—[Ab. Zar. 11<sup>b</sup> ירוד, Ms. M., v. יָרִיד.]</span></span></span></p></div><div class=\"e\" id=\"J00606\"><p class=\"ep\"><span class=\"hw\" lang=\"he\" dir=\"rtl\" data-s=\"1\">יָרוֹד, יָרוֹדָא (יָרוּדָא)</span> <span class=\"lk\"> ch. </span><span class=\"ss\"><span class=\"s\"><span class=\"d\">(v. P. Sm. 1630) 1) <a class=\"x\" href=\"#J00605\">same</a>.</span></span><span class=\"s\"><span class=\"n\"></span><span class=\"d\"><a class=\"x\" href=\"#J00605\"></a>—Pl. יָרוֹדִין, י",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Jerusalem_Talmud_Bava_Metzia.5.8.2\">Y. B. Mets. V, beg. 9<sup>c</sup></a> כל הי׳ מחבירו וכ׳ the less valuable metal is in exchange considered the coin, the more <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Taanit.7a\"></a><a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Jerusalem_Talmud_Bava_Metzia.5.8.2\"></a>valuable is the merchandise. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Pesikta_Rabbati.13.1\">Pesik. R. s. 13</a> י׳ מכל השבטים the lowest of the tribes (Joseph, being a slave). <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Eichah_Rabbah.4.3\">Lam. R. to IV, 2</a> <span class=\"h\">(אשה) י׳ ממנו</span> a wife of a lower position than himself. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Shemot_Rabbah.30\">Ex. R. s. 30</a> לי׳ שבאומות וכ׳ do you desire to connect yourself with the lowest of all nations (Israel)?; a. fr.—Pl. יְרוּדִים, יְרוּדִין; יְרוּדוֹת. Pesik. R. l. c.</span></span></span></p></div><div class=\"e\" id=\"J00604\"><p class=\"ep\"><span class=\"hw\" lang=\"he\" dir=\"rtl\" data-s=\"1\">*יָרוֹד</span> <span class=\"hn\">I</span>, <span class=\"hw\" lang=\"he\" dir=\"rtl\" data-s=\"1\">יָארוֹד, יָי׳</span> <span class=\"pos\"> m.</span><span class=\"ss\"><span class=\"s\"><span class=\"d\"> [prob. to be read: <a class=\"x\" href=\"#J00615\">יָרוֹר</a>; v. <a class=\"x\" href=\"#H00466\">חֲוַרְוָר</a> a. <a class=\"x\" href=\"#F00094\">וָרִיר</a>] <i>white spot in the eye</i> (<i>leucoma</i>). <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Shabbat.78a\">Sabb. 78<sup>a</sup></a> יא׳ ed. (Ar. יר׳; Ms. O. <a class=\"x\" href=\"#J00005\">יָי׳</a>; Tosef. ib. VIII (IX), 8 <a class=\"x\" href=\"#H00274\">חֲוַורְוָאר</a> ed. Zuck., Var. חוורד, <a class=\"x\" href=\"#H01618\">חרוד</a>, Rashi to Sabb. l. c. quotes <a class=\"x\" href=\"#H00466\">חֲוַרְוָר</a>).</span></span></span></p></div><div class=\"e\" id=\"J00605\"><p class=\"ep\"><span class=\"hw\" lang=\"he\" dir=\"rtl\">יָרוֹד</span> <span class=\"hn\">II</span> <span class=\"hw\" lang=\"he\" dir=\"rtl\" data-s=\"1\">(יָרוֹר)</span> <span class=\"ss\"><span class=\"s\"><span class=\"d\"> c. (v. <a class=\"x\" href=\"#J00606\">next w.</a>) <i>yarod</i>, a bird of solitary habits, mentioned in connection with the ostrich (as in<span class=\"lk\"> b. h. </span><span class=\"lr\"><a class=\"x\" href=\"#unknown\">תנים</a></span> ובנות יענה).</span><span class=\"nt\">—<span class=\"pl\">Pl. יָרוֹדִין,</span> יָרוֹדוֹת (יָרוֹר'). Tosef. Kil. V, 8 הי' והנעמיות וכ' (Var. הירורין והנעמית) the <i>y</i>. and the ostrich are considered as birds in every respect (opposing the popular belief that the ostrich is a cross-breed between a camel and a bird, v. Sm. Ant. s. v. Strouthos); Y. ib. VIII, 31<sup>c</sup> bot. הירודות והנעמית (some ed. הירור').—[Ab. Zar. 11<sup>b</sup> ירוד, Ms. M., v. יָרִיד.]</span></span></span></p></div><div class=\"e\" id=\"J00606\"><p class=\"ep\"><span class=\"hw\" lang=\"he\" dir=\"rtl\" data-s=\"1\">יָרוֹד, יָרוֹדָא (יָרוּדָא)</span> <span class=\"lk\"> ch. </span><span class=\"ss\"><span class=\"s\"><span class=\"d\">(v. P. Sm. 1630) 1) <a class=\"x\" href=\"#J00605\">same</a>.</span></span><span class=\"s\"><span class=\"n\"></span><span class=\"d\">—Pl. יָרוֹדִין, י",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 594:66; checked on the scan."
+  },
+  {
+   "page": "176",
+   "entry": "B00942",
+   "line": "176-87",
+   "card": "m3-176-87",
+   "old": "</sup> משום בונה (isguilty) because it",
+   "new": "</sup> משום בונה (is guilty) because it",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 176:87; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "92",
+   "entry": "A02412",
+   "line": "92-0",
+   "card": "m3-92-0",
+   "old": "<span class=\"d\"><i>infront of the royal",
+   "new": "<span class=\"d\"><i>in front of the royal",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 92:0; checked on the scan."
+  },
+  {
+   "page": "329",
+   "entry": "E00029",
+   "line": "329-19",
+   "card": "m6-329-19",
+   "old": "<a class=\"x\" href=\"#E00027\">הבב</a> <i>toglow;</i> cmp. הבל",
+   "new": "<a class=\"x\" href=\"#E00027\">הבב</a> <i>to glow;</i> cmp. הבל",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 329:19; checked on the scan."
+  },
+  {
+   "page": "558",
+   "entry": "I00904",
+   "line": "558-27",
+   "card": "m6-558-27",
+   "old": "he space of <i>onecubit</i>, the tex",
+   "new": "he space of <i>one cubit</i>, the tex",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 558:27; checked on the scan."
+  },
+  {
+   "page": "319",
+   "entry": "D01011",
+   "line": "319-60",
+   "card": "m6-319-60",
+   "old": "<a class=\"x\" href=\"#D01010\">preced.</a>) <i>apalm-gardener</i>.",
+   "new": "<a class=\"x\" href=\"#D01010\">preced.</a>) <i>a palm-gardener</i>.",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 319:60; checked on the scan."
+  },
+  {
+   "page": "535",
+   "entry": "I00451",
+   "line": "535-6",
+   "card": "m6-535-6",
+   "old": " surname of one R.Ḥănina. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Keritot.9a.89\">",
+   "new": " surname of one R. Ḥănina. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Keritot.9a.89\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 535:6; checked on the scan."
+  },
+  {
+   "page": "491",
+   "entry": "H01446",
+   "line": "491-80",
+   "card": "m6-491-80",
+   "old": "ct</i>, cmp. Arab.<i>ḥafaš</i>, a. <i>",
+   "new": "ct</i>, cmp. Arab. <i>ḥafaš</i>, a. <i>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 491:80; checked on the scan."
+  },
+  {
+   "page": "493",
+   "entry": "H01480",
+   "line": "493-28",
+   "card": "m6-493-28",
+   "old": "te</i>, cmp. Arab.<i>ḥafaš decortica",
+   "new": "te</i>, cmp. Arab. <i>ḥafaš decortica",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 493:28; checked on the scan."
+  },
+  {
+   "page": "519",
+   "entry": "I00081",
+   "line": "519-21",
+   "card": "m6-519-21",
+   "old": "<span class=\"d\">, <i>coin;Tebʿa</i>. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Genesis.24.22\">",
+   "new": "<span class=\"d\">, <i>coin; Tebʿa</i>. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Genesis.24.22\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 519:21; checked on the scan."
+  },
+  {
+   "page": "539",
+   "entry": "I00553",
+   "line": "539-97",
+   "card": "m6-539-97",
+   "old": "idden, secret;</i>(also as noun) <i>",
+   "new": "idden, secret;</i> (also as noun) <i>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 539:97; checked on the scan."
+  },
+  {
+   "page": "330",
+   "entry": "E00058",
+   "line": "330-96",
+   "card": "m6-330-96",
+   "old": " lecture?; a. fr.—13) <i>Haggadah</i>",
+   "new": " lecture?; a. fr.—3) <i>Haggadah</i>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 330:96; checked on the scan."
+  },
+  {
+   "page": "348",
+   "entry": "E00462",
+   "line": "348-73",
+   "card": "m6-348-73",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">הִינִי</span> <span class=\"pos\"> pr. n. pl.</span><span class=\"ss\">",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">הִינִי</span><span class=\"pos\"> </span><span class=\"ss\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 348:73; checked on the scan."
+  },
+  {
+   "page": "349",
+   "entry": "E00488",
+   "line": "349-72",
+   "card": "m6-349-72",
+   "old": "ght not <i>h</i>. he meant (by <i>m’r",
+   "new": "ght not <i>h</i>. be meant (by <i>m’r",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 349:72; checked on the scan."
+  },
+  {
+   "page": "351",
+   "entry": "E00528",
+   "line": "351-100",
+   "card": "m6-351-100",
+   "old": "XII, 12</a>, a. חשבׄת, <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Psalms.18.12\">",
+   "new": "XII, 12</a>, a. חשכׄת, <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Psalms.18.12\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 351:100; checked on the scan."
+  },
+  {
+   "page": "355",
+   "entry": "E00620",
+   "line": "355-82",
+   "card": "m6-355-82",
+   "old": "<a class=\"x\" href=\"#E00426\">הִימְלְכָא</a>.</span></span>",
+   "new": "<a class=\"x\" href=\"#E00426\">הִימְלְטָא</a>.</span></span>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 355:82; checked on the scan."
+  },
+  {
+   "page": "360",
+   "entry": "E00719",
+   "line": "360-59",
+   "card": "m6-360-59",
+   "old": "h. ib.)?—Y. Maas. Sh. III, 54<sup>c</sup>",
+   "new": "h. ib.)?—Y. Maas. III, 54<sup>c</sup>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 360:59; checked on the scan."
+  },
+  {
+   "page": "364",
+   "entry": "E00796",
+   "line": "364-59",
+   "card": "m6-364-59",
+   "old": "<span class=\"d\"> (קום) 1) same.</span><span class=\"nt\">",
+   "new": "<span class=\"d\"> (קום</span><span class=\"nt\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 364:59; checked on the scan."
+  },
+  {
+   "page": "372",
+   "entry": "F00004",
+   "line": "372-1",
+   "card": "m6-372-1",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Genesis.33.16\">Gen. XXXIII, 16</a>) is sp",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Genesis.33.16\">Gen. XXIII, 16</a>) is sp",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 372:1; checked on the scan."
+  },
+  {
+   "page": "375",
+   "entry": "F00089",
+   "line": "375-89",
+   "card": "m6-375-89",
+   "old": "D. S. a. l. note; B. Ḥănanel: <a class=\"x\" href=\"#F00085\">",
+   "new": "D. S. a. l. note; R. Ḥănanel: <a class=\"x\" href=\"#F00085\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 375:89; checked on the scan."
+  },
+  {
+   "page": "374",
+   "entry": "F00064",
+   "line": "374-42",
+   "card": "m6-374-42",
+   "old": "<span class=\"d\"> p. n. m. (θὐάλης, Valens) <i>",
+   "new": "<span class=\"d\"> p. n. m. (Οὐάλης, Valens) <i>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 374:42; checked on the scan."
+  },
+  {
+   "page": "415",
+   "entry": "H00012",
+   "line": "415-74",
+   "card": "m6-415-74",
+   "old": "<a class=\"x\" href=\"#H00011\">same</a>, <a class=\"x\" href=\"#H00011\">same</a>, <i>to love, cherish",
+   "new": "<a class=\"x\" href=\"#H00011\">same</a>, <i>to love, cherish",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 415:74; checked on the scan."
+  },
+  {
+   "page": "429",
+   "entry": "H00246",
+   "line": "429-81",
+   "card": "m6-429-81",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Makkot.7a.3\">Macc. 7<sup>a</sup></a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Makkot.7a.3\">Bab. 7<sup>a</sup></a>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 429:81; checked on the scan."
+  },
+  {
+   "page": "431",
+   "entry": "H00296",
+   "line": "431-20",
+   "card": "m6-431-20",
+   "old": "<a class=\"x\" href=\"#H00295\">same</a>, <a class=\"x\" href=\"#H00295\">same</a>, <i>to fasten, strap",
+   "new": "<a class=\"x\" href=\"#H00295\">same</a>, <i>to fasten, strap",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 431:20; checked on the scan."
+  },
+  {
+   "page": "459",
+   "entry": "H00839",
+   "line": "459-5",
+   "card": "m6-459-5",
+   "old": "<span class=\"d\"> (חיּף I, cmp. <a class=\"x\" href=\"#H00425\">",
+   "new": "<span class=\"d\"> (חוּף I, cmp. <a class=\"x\" href=\"#H00425\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 459:5; checked on the scan."
+  },
+  {
+   "page": "463",
+   "entry": "H00941",
+   "line": "463-42",
+   "card": "m6-463-42",
+   "old": "<sup>a</sup></a> ת\"ה מרבים וכ׳ scholar",
+   "new": "<sup>a</sup></a> ת\"ח מרבים וכ׳ scholar",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 463:42; checked on the scan."
+  },
+  {
+   "page": "469",
+   "entry": "H01073",
+   "line": "469-90",
+   "card": "m6-469-90",
+   "old": "<span class=\"d\"> [ [<i>to set in motio",
+   "new": "<span class=\"d\"> [<i>to set in motio",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 469:90; checked on the scan."
+  },
+  {
+   "page": "470",
+   "entry": "H01073",
+   "line": "470-40",
+   "card": "m6-470-40",
+   "old": "<span class=\"d\"> [ [<i>to be perforate",
+   "new": "<span class=\"d\"> [<i>to be perforate",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 470:40; checked on the scan."
+  },
+  {
+   "page": "472",
+   "entry": "H01106",
+   "line": "472-47",
+   "card": "m6-472-47",
+   "old": "<a class=\"x\" href=\"#E00570\">הִילְ׳</a>.</span></span>",
+   "new": "<a class=\"x\" href=\"#E00570\">חִילְ׳</a>.</span></span>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 472:47; checked on the scan."
+  },
+  {
+   "page": "506",
+   "entry": "H01773",
+   "line": "506-80",
+   "card": "m6-506-80",
+   "old": "<a class=\"x\" href=\"#H00447\">חוֹר</a> 1. 1.</span></span><span class=\"s\">",
+   "new": "<a class=\"x\" href=\"#H00447\">חוֹר</a> I.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 506:80; checked on the scan."
+  },
+  {
+   "page": "561",
+   "entry": "J00049",
+   "line": "561-19",
+   "card": "m6-561-19",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Jerusalem_Talmud_Yoma.8.7.10\">Y. Yoma VIII, 44<sup>b</sup></a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Jerusalem_Talmud_Yoma.8.7.10\">Y. Yoma VII, 44<sup>b</sup></a>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 561:19; checked on the scan."
+  },
+  {
+   "page": "558",
+   "entry": "I00899",
+   "line": "558-9",
+   "card": "m6-558-9",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_I_Samuel.18.6\">Targ. I Sam. XVIII, 6</a> (ed. Lag. ",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_I_Samuel.18.6\">Targ. I Sam. XVII, 6</a> (ed. Lag. ",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 558:9; checked on the scan."
+  },
+  {
+   "page": "578",
+   "entry": "J00369",
+   "line": "578-68",
+   "card": "m6-578-68",
+   "old": " קיימו את (החיו) הו׳ they spared the ",
+   "new": " קיימו את (החיו) הי׳ they spared the ",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 578:68; checked on the scan."
+  },
+  {
+   "page": "582",
+   "entry": "J00467",
+   "line": "582-102",
+   "card": "m6-582-102",
+   "old": "<a class=\"x\" href=\"#K00332\">כּוּסְמָּא</a>.</span></span>",
+   "new": "<a class=\"x\" href=\"#K00332\">כּוּסְפָּא</a>.</span></span>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 582:102; checked on the scan."
+  },
+  {
+   "page": "426",
+   "entry": "H00190",
+   "line": "426-35",
+   "card": "m6-426-35",
+   "old": " c. ומְחַדְּיֵי לכין who will enterta",
+   "new": " c. ומְחַדְּיֵי לכון who will enterta",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 426:35; checked on the scan."
+  },
+  {
+   "page": "432",
+   "entry": "H00309",
+   "line": "432-16",
+   "card": "m6-432-16",
+   "old": "</sup></a> דאחוי אַחְיָיֵי (not <a class=\"x\" href=\"#H00309\">",
+   "new": "</sup></a> דאחוי אַחְוָיֵי (not <a class=\"x\" href=\"#H00309\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 432:16; checked on the scan."
+  },
+  {
+   "page": "493",
+   "entry": "H01484",
+   "line": "493-69",
+   "card": "m6-493-69",
+   "old": "ת לו חלוק והוא לא הי׳ וכ׳ ed. Zuck. (",
+   "new": "ת לו חלוק והוא לא חי׳ וכ׳ ed. Zuck. (",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 493:69; checked on the scan."
+  },
+  {
+   "page": "558",
+   "entry": "I00913",
+   "line": "558-85",
+   "card": "m6-558-85",
+   "old": "שקי</a>; cmp. טַצְיְּקָא) <i>troughs</i>",
+   "new": "שקי</a>; cmp. טַצְדְּקָא) <i>troughs</i>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 558:85; checked on the scan."
+  },
+  {
+   "page": "564",
+   "entry": "J00100",
+   "line": "564-44",
+   "card": "m6-564-44",
+   "old": " ארבעה צריכין להוֹרוֹת four persons a",
+   "new": " ארבעה צריכין להוֹדוֹת four persons a",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 564:44; checked on the scan."
+  },
+  {
+   "page": "564",
+   "entry": "J00104",
+   "line": "564-82",
+   "card": "m6-564-82",
+   "old": "</sup></a>, a. e. יְרִיעַת בית רבו שמה ",
+   "new": "</sup></a>, a. e. יְדִיעַת בית רבו שמה ",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 564:82; checked on the scan."
+  },
+  {
+   "page": "572",
+   "entry": "J00261",
+   "line": "572-51",
+   "card": "m6-572-51",
+   "old": "<span class=\"d\">, <i>Pi</i>. יִוֵּן (denom. of <a class=\"x\" href=\"#G00558\">",
+   "new": "<span class=\"d\">, <i>Pi</i>. יִזֵּן (denom. of <a class=\"x\" href=\"#G00558\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 572:51; checked on the scan."
+  },
+  {
+   "page": "304",
+   "entry": "D00687",
+   "line": "304-45",
+   "card": "m6-304-45",
+   "old": "<span class=\"hn\">I</span><span class=\"ss\"><span class=\"s\">",
+   "new": "<span class=\"hn\">I</span>,<span class=\"ss\"><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 304:45; checked on the scan."
+  },
+  {
+   "page": "304",
+   "entry": "D00688",
+   "line": "304-46",
+   "card": "m6-304-46",
+   "old": "<span class=\"d\"> m (<a class=\"x\" href=\"#D00687\">",
+   "new": "<span class=\"d\"> m. (<a class=\"x\" href=\"#D00687\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 304:46; checked on the scan."
+  },
+  {
+   "page": "305",
+   "entry": "D00736",
+   "line": "305-91",
+   "card": "m6-305-91",
+   "old": "<a class=\"x\" href=\"#D00731\">דִּירָה I</a></span><span class=\"ss\">",
+   "new": "<a class=\"x\" href=\"#D00731\">דִּירָה I</a>.</span><span class=\"ss\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 305:91; checked on the scan."
+  },
+  {
+   "page": "308",
+   "entry": "D00793",
+   "line": "308-31",
+   "card": "m6-308-31",
+   "old": "em over the fence)—<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Bereishit_Rabbah.70.19\">",
+   "new": "em over the fence).—<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Bereishit_Rabbah.70.19\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 308:31; checked on the scan."
+  },
+  {
+   "page": "308",
+   "entry": "D00797",
+   "line": "308-41",
+   "card": "m6-308-41",
+   "old": "<span class=\"d\"> (contract, of דְּאִי לָא) <i>",
+   "new": "<span class=\"d\"> (contract. of דְּאִי לָא) <i>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 308:41; checked on the scan."
+  },
+  {
+   "page": "309",
+   "entry": "D00826",
+   "line": "309-74",
+   "card": "m6-309-74",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">דִּלָט׳</span> <span class=\"ss\">",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">דִּלָט׳,</span> <span class=\"ss\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 309:74; checked on the scan."
+  },
+  {
+   "page": "313",
+   "entry": "D00891",
+   "line": "313-19",
+   "card": "m6-313-19",
+   "old": "nced, undone</i>].].</span></span><span class=\"s\">",
+   "new": "nced, undone</i>].</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 313:19; checked on the scan."
+  },
+  {
+   "page": "313",
+   "entry": "D00891",
+   "line": "313-32",
+   "card": "m6-313-32",
+   "old": "48<sup>b</sup></a></span></span><span class=\"s\">",
+   "new": "48<sup>b</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 313:32; checked on the scan."
+  },
+  {
+   "page": "313",
+   "entry": "D00893",
+   "line": "313-76",
+   "card": "m6-313-76",
+   "old": "<span class=\"hn\">II</span><span class=\"ss\"><span class=\"s\">",
+   "new": "<span class=\"hn\">II</span>,<span class=\"ss\"><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 313:76; checked on the scan."
+  },
+  {
+   "page": "317",
+   "entry": "D00963",
+   "line": "317-42",
+   "card": "m6-317-42",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">דפליסט׳</span> <span class=\"ss\">",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">דפליסט׳,</span> <span class=\"ss\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 317:42; checked on the scan."
+  },
+  {
+   "page": "323",
+   "entry": "D01095",
+   "line": "323-66",
+   "card": "m6-323-66",
+   "old": "</span><span class=\"nt\">. Targ. Is. XXVIII,",
+   "new": "</span><span class=\"nt\"> Targ. Is. XXVIII,",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 323:66; checked on the scan."
+  },
+  {
+   "page": "325",
+   "entry": "D01128",
+   "line": "325-45",
+   "card": "m6-325-45",
+   "old": "s. 18</a> (explain, <a class=\"x\" href=\"#G00661\">",
+   "new": "s. 18</a> (explain. <a class=\"x\" href=\"#G00661\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 325:45; checked on the scan."
+  },
+  {
+   "page": "328",
+   "entry": "E00006",
+   "line": "328-20",
+   "card": "m6-328-20",
+   "old": "ֵכְדֵין) <i>so</i></span></span><span class=\"s\">",
+   "new": "ֵכְדֵין) <i>so</i>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 328:20; checked on the scan."
+  },
+  {
+   "page": "337",
+   "entry": "E00197",
+   "line": "337-19",
+   "card": "m6-337-19",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">הוגנוס׳</span> <span class=\"ss\">",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">הוגנוס׳,</span> <span class=\"ss\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 337:19; checked on the scan."
+  },
+  {
+   "page": "339",
+   "entry": "E00248",
+   "line": "339-82",
+   "card": "m6-339-82",
+   "old": "<sup>d</sup> bot. (ח').</span><span class=\"nt\">",
+   "new": "<sup>d</sup> bot. (ח'</span><span class=\"nt\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 339:82; checked on the scan."
+  },
+  {
+   "page": "340",
+   "entry": "E00266",
+   "line": "340-55",
+   "card": "m6-340-55",
+   "old": "38<sup>a</sup></a></span></span><span class=\"s\">",
+   "new": "38<sup>a</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 340:55; checked on the scan."
+  },
+  {
+   "page": "341",
+   "entry": "E00283",
+   "line": "341-40",
+   "card": "m6-341-40",
+   "old": "ot. 49<sup>b</sup></span></span><span class=\"s\">",
+   "new": "ot. 49<sup>b</sup>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 341:40; checked on the scan."
+  },
+  {
+   "page": "343",
+   "entry": "E00341",
+   "line": "343-79",
+   "card": "m6-343-79",
+   "old": "<a class=\"x\" href=\"#E00363\">הַיְידָּא</a>).). Targ. II Esth. VI",
+   "new": "<a class=\"x\" href=\"#E00363\">הַיְידָּא</a>). Targ. II Esth. VI",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 343:79; checked on the scan."
+  },
+  {
+   "page": "355",
+   "entry": "E00624",
+   "line": "355-97",
+   "card": "m6-355-97",
+   "old": "<span class=\"hn\">II</span><span class=\"ss\"><span class=\"s\">",
+   "new": "<span class=\"hn\">II</span>,<span class=\"ss\"><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 355:97; checked on the scan."
+  },
+  {
+   "page": "360",
+   "entry": "E00713",
+   "line": "360-1",
+   "card": "m6-360-1",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Numbers.8.7\">Num. VIII, 7</a>; <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Numbers.6.5\">",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Numbers.8.7\">Num. VIII, 7</a>, <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Numbers.6.5\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 360:1; checked on the scan."
+  },
+  {
+   "page": "360",
+   "entry": "E00716",
+   "line": "360-21",
+   "card": "m6-360-21",
+   "old": "69<sup>a</sup></a></span></span><span class=\"s\">",
+   "new": "69<sup>a</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 360:21; checked on the scan."
+  },
+  {
+   "page": "362",
+   "entry": "E00748",
+   "line": "362-11",
+   "card": "m6-362-11",
+   "old": "li</i> (Lev. l. c. Num. l. c.) אחד ה",
+   "new": "li</i> (Lev. l. c., Num. l. c.) אחד ה",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 362:11; checked on the scan."
+  },
+  {
+   "page": "362",
+   "entry": "E00760",
+   "line": "362-97",
+   "card": "m6-362-97",
+   "old": "11<sup>a</sup></a></span></span><span class=\"s\">",
+   "new": "11<sup>a</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 362:97; checked on the scan."
+  },
+  {
+   "page": "363",
+   "entry": "E00763",
+   "line": "363-22",
+   "card": "m6-363-22",
+   "old": " 8<sup>b</sup></a></span></span><span class=\"s\">",
+   "new": " 8<sup>b</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 363:22; checked on the scan."
+  },
+  {
+   "page": "364",
+   "entry": "E00800",
+   "line": "364-80",
+   "card": "m6-364-80",
+   "old": "68<sup>b</sup></a></span></span><span class=\"s\">",
+   "new": "68<sup>b</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 364:80; checked on the scan."
+  },
+  {
+   "page": "365",
+   "entry": "E00804",
+   "line": "365-2",
+   "card": "m6-365-2",
+   "old": "</span><span class=\"s\"> <span class=\"n\">2)",
+   "new": "</span><span class=\"s\">—<span class=\"n\">2)",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 365:2; checked on the scan."
+  },
+  {
+   "page": "366",
+   "entry": "E00836",
+   "line": "366-38",
+   "card": "m6-366-38",
+   "old": "<span class=\"hn\">I</span><span class=\"ss\"><span class=\"s\">",
+   "new": "<span class=\"hn\">I</span>,<span class=\"ss\"><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 366:38; checked on the scan."
+  },
+  {
+   "page": "367",
+   "entry": "E00856",
+   "line": "367-29",
+   "card": "m6-367-29",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">הַרְטָבָה׳</span> <span class=\"ss\">",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">הַרְטָבָה׳,</span> <span class=\"ss\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 367:29; checked on the scan."
+  },
+  {
+   "page": "368",
+   "entry": "E00897",
+   "line": "368-82",
+   "card": "m6-368-82",
+   "old": "ed. דהַרְפְּנָאֵי) v. <a class=\"x\" href=\"#D01001\">",
+   "new": "ed. דהַרְפְּנָאֵי), v. <a class=\"x\" href=\"#D01001\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 368:82; checked on the scan."
+  },
+  {
+   "page": "368",
+   "entry": "E00897",
+   "line": "368-83",
+   "card": "m6-368-83",
+   "old": " (Ms. M. נהר פניא) [<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Kiddushin.72b.7\">",
+   "new": " (Ms. M. נהר פניא). [<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Kiddushin.72b.7\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 368:83; checked on the scan."
+  },
+  {
+   "page": "371",
+   "entry": "E00958",
+   "line": "371-73",
+   "card": "m6-371-73",
+   "old": "warning precede it, immediately. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Jerusalem_Talmud_Pesachim.5.4.9\">",
+   "new": "warning precede it immediately. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Jerusalem_Talmud_Pesachim.5.4.9\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 371:73; checked on the scan."
+  },
+  {
+   "page": "371",
+   "entry": "F00001",
+   "line": "371-42",
+   "card": "m6-371-42",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">ו׳</span> <span class=\"ss\">",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">ו׳,</span> <span class=\"ss\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 371:42; checked on the scan."
+  },
+  {
+   "page": "372",
+   "entry": "F00022",
+   "line": "372-92",
+   "card": "m6-372-92",
+   "old": "nḥ. ed. Bub. l. c.; וה וּוַיי; Tanḥ. ",
+   "new": "nḥ. ed. Bub. l. c. וה וּוַיי; Tanḥ. ",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 372:92; checked on the scan."
+  },
+  {
+   "page": "373",
+   "entry": "F00041",
+   "line": "373-47",
+   "card": "m6-373-47",
+   "old": "38<sup>a</sup></a> <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Eruvin.102a.17\">",
+   "new": "38<sup>a</sup></a>; <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Eruvin.102a.17\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 373:47; checked on the scan."
+  },
+  {
+   "page": "379",
+   "entry": "G00040",
+   "line": "379-11",
+   "card": "m6-379-11",
+   "old": "ְבַן</a> <i>Pa</i></span></span><span class=\"s\">",
+   "new": "ְבַן</a> <i>Pa</i>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 379:11; checked on the scan."
+  },
+  {
+   "page": "380",
+   "entry": "G00061",
+   "line": "380-33",
+   "card": "m6-380-33",
+   "old": "(3) בית זוג׳ glass house.—<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Berakhot.31a.2\">",
+   "new": "(3) בית זוג׳ glass-house.—<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Berakhot.31a.2\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 380:33; checked on the scan."
+  },
+  {
+   "page": "380",
+   "entry": "G00072",
+   "line": "380-82",
+   "card": "m6-380-82",
+   "old": "ed with extinction, <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Shabbat.69a.1\">",
+   "new": "ed with extinction; <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Shabbat.69a.1\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 380:82; checked on the scan."
+  },
+  {
+   "page": "385",
+   "entry": "G00154",
+   "line": "385-78",
+   "card": "m6-385-78",
+   "old": "וע; h. text יֵרַךְ).</span><span class=\"nt\">",
+   "new": "וע; h. text יֵרַךְ</span><span class=\"nt\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 385:78; checked on the scan."
+  },
+  {
+   "page": "386",
+   "entry": "G00162",
+   "line": "386-21",
+   "card": "m6-386-21",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">זוּטַר</span> <span class=\"hn\">II</span>",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">זוּטַר,</span> <span class=\"hn\">II</span>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 386:21; checked on the scan."
+  },
+  {
+   "page": "388",
+   "entry": "G00198",
+   "line": "388-15",
+   "card": "m6-388-15",
+   "old": "</i> (for priesthood), Ib. ז׳ ז׳ כשמה th",
+   "new": "</i> (for priesthood). Ib. ז׳ ז׳ כשמה th",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 388:15; checked on the scan."
+  },
+  {
+   "page": "390",
+   "entry": "G00239",
+   "line": "390-0",
+   "card": "m6-390-0",
+   "old": "מי זו׳ (Ms. O. זר׳, Ms. M. <a class=\"x\" href=\"#G00235\">",
+   "new": "מי זו׳ (Ms. O. זר׳; Ms. M. <a class=\"x\" href=\"#G00235\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 390:0; checked on the scan."
+  },
+  {
+   "page": "391",
+   "entry": "G00294",
+   "line": "391-97",
+   "card": "m6-391-97",
+   "old": "51<sup>b</sup></a></span></span><span class=\"s\">",
+   "new": "51<sup>b</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 391:97; checked on the scan."
+  },
+  {
+   "page": "397",
+   "entry": "G00442",
+   "line": "397-98",
+   "card": "m6-397-98",
+   "old": "ll. 52<sup>a</sup></span></span><span class=\"s\">",
+   "new": "ll. 52<sup>a</sup>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 397:98; checked on the scan."
+  },
+  {
+   "page": "399",
+   "entry": "G00456",
+   "line": "399-28",
+   "card": "m6-399-28",
+   "old": "<a class=\"x\" href=\"#N01193\">נקה</a>).). <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Jeremiah.25.29\">",
+   "new": "<a class=\"x\" href=\"#N01193\">נקה</a>). <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Jeremiah.25.29\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 399:28; checked on the scan."
+  },
+  {
+   "page": "399",
+   "entry": "G00456",
+   "line": "399-31",
+   "card": "m6-399-31",
+   "old": " the beggar says … ‘obtain a claim &amp;",
+   "new": " the beggar says …, ‘obtain a claim &amp;",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 399:31; checked on the scan."
+  },
+  {
+   "page": "404",
+   "entry": "G00538",
+   "line": "404-101",
+   "card": "m6-404-101",
+   "old": " Jer. XVIII, 7</a>; <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Jeremiah.18.9\">",
+   "new": " Jer. XVIII, 7</a>, <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Jeremiah.18.9\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 404:101; checked on the scan."
+  },
+  {
+   "page": "405",
+   "entry": "G00538",
+   "line": "405-0",
+   "card": "m6-405-0",
+   "old": "<span class=\"d\">משתיהון Ms (ed. בזמר בית מ׳)",
+   "new": "<span class=\"d\">משתיהון Ms. (ed. בזמר בית מ׳)",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 405:0; checked on the scan."
+  },
+  {
+   "page": "415",
+   "entry": "H00001",
+   "line": "415-56",
+   "card": "m6-415-56",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">ח׳</span> <span class=\"ss\">",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">ח׳,</span> <span class=\"ss\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 415:56; checked on the scan."
+  },
+  {
+   "page": "416",
+   "entry": "H00034",
+   "line": "416-102",
+   "card": "m6-416-102",
+   "old": "manent discoloring, <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Shabbat.107b.4\">",
+   "new": "manent discoloring. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Shabbat.107b.4\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 416:102; checked on the scan."
+  },
+  {
+   "page": "419",
+   "entry": "H00068",
+   "line": "419-15",
+   "card": "m6-419-15",
+   "old": "16<sup>a</sup></a></span></span><span class=\"s\">",
+   "new": "16<sup>a</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 419:15; checked on the scan."
+  },
+  {
+   "page": "425",
+   "entry": "H00175",
+   "line": "425-58",
+   "card": "m6-425-58",
+   "old": " (on the Holy Day)—Trnsf. <i>to whet",
+   "new": " (on the Holy Day).—Trnsf. <i>to whet",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 425:58; checked on the scan."
+  },
+  {
+   "page": "429",
+   "entry": "H00247",
+   "line": "429-83",
+   "card": "m6-429-83",
+   "old": "16<sup>a</sup></a> v. <a class=\"x\" href=\"#H00248\">",
+   "new": "16<sup>a</sup></a>, v. <a class=\"x\" href=\"#H00248\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 429:83; checked on the scan."
+  },
+  {
+   "page": "436",
+   "entry": "H00392",
+   "line": "436-23",
+   "card": "m6-436-23",
+   "old": "f the High-priest), Ib. bot. ומאי ח׳ ",
+   "new": "f the High-priest). Ib. bot. ומאי ח׳ ",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 436:23; checked on the scan."
+  },
+  {
+   "page": "438",
+   "entry": "H00435",
+   "line": "438-25",
+   "card": "m6-438-25",
+   "old": " &amp;c.—<i>Pl</i> חוֹצְלוֹת. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Mishnah_Eduyot.3.4\">",
+   "new": " &amp;c.—<i>Pl</i>. חוֹצְלוֹת. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Mishnah_Eduyot.3.4\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 438:25; checked on the scan."
+  },
+  {
+   "page": "439",
+   "entry": "H00457",
+   "line": "439-90",
+   "card": "m6-439-90",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Jerusalem_Talmud_Kilayim.4.6.4\">Y. Kil. IV end, 29<sup>c</sup>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Jerusalem_Talmud_Kilayim.4.6.4\">Y. Kil. IV, end, 29<sup>c</sup>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 439:90; checked on the scan."
+  },
+  {
+   "page": "442",
+   "entry": "H00498",
+   "line": "442-1",
+   "card": "m6-442-1",
+   "old": "<i>sexual innocence; purity</i>. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Yalkut_Shimoni_on_Torah.766\">",
+   "new": "<i>sexual innocence, purity</i>. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Yalkut_Shimoni_on_Torah.766\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 442:1; checked on the scan."
+  },
+  {
+   "page": "445",
+   "entry": "H00554",
+   "line": "445-84",
+   "card": "m6-445-84",
+   "old": "</span><span class=\"nt\">. Targ. Prov. IV, 1",
+   "new": "</span><span class=\"nt\"> Targ. Prov. IV, 1",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 445:84; checked on the scan."
+  },
+  {
+   "page": "448",
+   "entry": "H00598",
+   "line": "448-16",
+   "card": "m6-448-16",
+   "old": "m. (Mishn. <i>sing;</i> Talm. ed. חט",
+   "new": "m. (Mishn. <i>sing.;</i> Talm. ed. חט",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 448:16; checked on the scan."
+  },
+  {
+   "page": "449",
+   "entry": "H00631",
+   "line": "449-89",
+   "card": "m6-449-89",
+   "old": " R. s. 26</a> (ref to <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Exodus.17.5\">",
+   "new": " R. s. 26</a> (ref. to <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Exodus.17.5\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 449:89; checked on the scan."
+  },
+  {
+   "page": "455",
+   "entry": "H00748",
+   "line": "455-49",
+   "card": "m6-455-49",
+   "old": "<a class=\"x\" href=\"#H00673\">חַיָּה II</a></span><span class=\"ss\">",
+   "new": "<a class=\"x\" href=\"#H00673\">חַיָּה II</a>,</span><span class=\"ss\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 455:49; checked on the scan."
+  },
+  {
+   "page": "457",
+   "entry": "H00791",
+   "line": "457-38",
+   "card": "m6-457-38",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">חֶילְקָא</span> <span class=\"hn\">II</span>",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">חֶילְקָא,</span> <span class=\"hn\">II</span>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 457:38; checked on the scan."
+  },
+  {
+   "page": "466",
+   "entry": "H01013",
+   "line": "466-32",
+   "card": "m6-466-32",
+   "old": ". R. s. 7</a>, end—<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Shabbat.26a.3\">",
+   "new": ". R. s. 7</a>, end.—<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Shabbat.26a.3\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 466:32; checked on the scan."
+  },
+  {
+   "page": "471",
+   "entry": "H01082",
+   "line": "471-13",
+   "card": "m6-471-13",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">חֲלַם</span> <span class=\"lk\">ch.</span> <span class=\"lr\">same.</span><span class=\"ss\"><span class=\"s\"> <span class=\"d\">v. <a class=\"x\" href=\"#H01049\">",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">חֲלַם</span> <span class=\"lk\">ch.</span> <span class=\"lr\">same,</span><span class=\"ss\"><span class=\"s\"> <span class=\"d\">v. <a class=\"x\" href=\"#H01049\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 471:13; checked on the scan."
+  },
+  {
+   "page": "474",
+   "entry": "H01129",
+   "line": "474-90",
+   "card": "m6-474-90",
+   "old": " Kings XII, 10</a> <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Aramaic_Targum_to_Ecclesiastes.10.17\">",
+   "new": " Kings XII, 10</a>. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Aramaic_Targum_to_Ecclesiastes.10.17\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 474:90; checked on the scan."
+  },
+  {
+   "page": "475",
+   "entry": "H01147",
+   "line": "475-88",
+   "card": "m6-475-88",
+   "old": "</span><span class=\"nt\">).</span></span><span class=\"s\">",
+   "new": "</span><span class=\"nt\"></span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 475:88; checked on the scan."
+  },
+  {
+   "page": "480",
+   "entry": "H01236",
+   "line": "480-82",
+   "card": "m6-480-82q",
+   "old": " v. <i>Bottle</i>), <i>bottle, bag.</i>",
+   "new": " v. <i>Bottle</i>); <i>bottle, bag.</i>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 480:82; checked on the scan."
+  },
+  {
+   "page": "481",
+   "entry": "H01244",
+   "line": "481-25",
+   "card": "m6-481-25",
+   "old": "Geder</i>. [Meg. l, c. (expl. חמת, Jo",
+   "new": "Geder</i>. [Meg. l. c. (expl. חמת, Jo",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 481:25; checked on the scan."
+  },
+  {
+   "page": "488",
+   "entry": "H01393",
+   "line": "488-26",
+   "card": "m6-488-26",
+   "old": ".</span> <span class=\"lr\">same.</span><span class=\"ss\"><span class=\"s\">",
+   "new": ".</span> <span class=\"lr\">same,</span><span class=\"ss\"><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 488:26; checked on the scan."
+  },
+  {
+   "page": "491",
+   "entry": "H01451",
+   "line": "491-97",
+   "card": "m6-491-97",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">חֲפוּפְתָּא</span> <span class=\"lk\">",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">חֲפוּפְתָּא,</span> <span class=\"lk\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 491:97; checked on the scan."
+  },
+  {
+   "page": "496",
+   "entry": "H01532",
+   "line": "496-3",
+   "card": "m6-496-3",
+   "old": "<span class=\"lr\">same.</span><span class=\"ss\">",
+   "new": "<span class=\"lr\">same;</span><span class=\"ss\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 496:3; checked on the scan."
+  },
+  {
+   "page": "503",
+   "entry": "H01701",
+   "line": "503-9",
+   "card": "m6-503-9",
+   "old": "98<sup>a</sup></a></span></span><span class=\"s\">",
+   "new": "98<sup>a</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 503:9; checked on the scan."
+  },
+  {
+   "page": "503",
+   "entry": "H01712",
+   "line": "503-63",
+   "card": "m6-503-63",
+   "old": "<a class=\"x\" href=\"#H01710\">חֲרָךְ I</a></span><span class=\"ss\">",
+   "new": "<a class=\"x\" href=\"#H01710\">חֲרָךְ I</a>,</span><span class=\"ss\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 503:63; checked on the scan."
+  },
+  {
+   "page": "507",
+   "entry": "H01778",
+   "line": "507-18",
+   "card": "m6-507-18",
+   "old": "<span class=\"hn\">II</span><span class=\"ss\"><span class=\"s\">",
+   "new": "<span class=\"hn\">II</span>,<span class=\"ss\"><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 507:18; checked on the scan."
+  },
+  {
+   "page": "508",
+   "entry": "H01793",
+   "line": "508-0",
+   "card": "m6-508-0",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">חֲרַת</span> <span class=\"lk\">",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">חֲרַת,</span> <span class=\"lk\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 508:0; checked on the scan."
+  },
+  {
+   "page": "509",
+   "entry": "H01813",
+   "line": "509-52",
+   "card": "m6-509-52",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">חֲשַׁד</span> <span class=\"lk\">",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">חֲשַׁד,</span> <span class=\"lk\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 509:52; checked on the scan."
+  },
+  {
+   "page": "514",
+   "entry": "H01900",
+   "line": "514-12",
+   "card": "m6-514-12",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">חֲתַם</span> <span class=\"lk\">",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">חֲתַם,</span> <span class=\"lk\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 514:12; checked on the scan."
+  },
+  {
+   "page": "524",
+   "entry": "I00183",
+   "line": "524-70",
+   "card": "m6-524-70",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Deuteronomy.27.15\">Targ. Y. I ib. XXVII, 15</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Deuteronomy.27.15\">Targ. Y. I, ib. XXVII, 15</a>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 524:70; checked on the scan."
+  },
+  {
+   "page": "526",
+   "entry": "I00214",
+   "line": "526-21",
+   "card": "m6-526-21",
+   "old": "<span class=\"hn\">I</span><span class=\"ss\"><span class=\"s\">",
+   "new": "<span class=\"hn\">I</span>,<span class=\"ss\"><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 526:21; checked on the scan."
+  },
+  {
+   "page": "533",
+   "entry": "I00407",
+   "line": "533-31",
+   "card": "m6-533-31",
+   "old": "<span class=\"hn\">I</span><span class=\"ss\"><span class=\"s\">",
+   "new": "<span class=\"hn\">I</span>,<span class=\"ss\"><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 533:31; checked on the scan."
+  },
+  {
+   "page": "534",
+   "entry": "I00435",
+   "line": "534-48",
+   "card": "m6-534-48",
+   "old": "<span class=\"lr\">same.</span><span class=\"ss\">",
+   "new": "<span class=\"lr\">same,</span><span class=\"ss\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 534:48; checked on the scan."
+  },
+  {
+   "page": "537",
+   "entry": "I00509",
+   "line": "537-76",
+   "card": "m6-537-76",
+   "old": ", 21</a> (O. <i>Af;</i> h. text ויסך",
+   "new": ", 21</a> (O. <i>Af.;</i> h. text ויסך",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 537:76; checked on the scan."
+  },
+  {
+   "page": "539",
+   "entry": "I00529",
+   "line": "539-10",
+   "card": "m6-539-10",
+   "old": "29<sup>b</sup></a></span></span><span class=\"s\">",
+   "new": "29<sup>b</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 539:10; checked on the scan."
+  },
+  {
+   "page": "539",
+   "entry": "I00530",
+   "line": "539-13",
+   "card": "m6-539-13",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">טְמָא</span> <span class=\"lk\">ch.</span> <span class=\"lr\">same.</span><span class=\"ss\"><span class=\"s\"> <span class=\"d\">v. <a class=\"x\" href=\"#I00543\">",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">טְמָא</span> <span class=\"lk\">ch.</span> <span class=\"lr\">same,</span><span class=\"ss\"><span class=\"s\"> <span class=\"d\">v. <a class=\"x\" href=\"#I00543\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 539:13; checked on the scan."
+  },
+  {
+   "page": "539",
+   "entry": "I00532",
+   "line": "539-27",
+   "card": "m6-539-27",
+   "old": "<span class=\"lr\">same.</span><span class=\"ss\">",
+   "new": "<span class=\"lr\">same,</span><span class=\"ss\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 539:27; checked on the scan."
+  },
+  {
+   "page": "541",
+   "entry": "I00578",
+   "line": "541-36",
+   "card": "m6-541-36",
+   "old": "o drivel</i>, Germ, <i>geifern</i>) <i>",
+   "new": "o drivel</i>, Germ. <i>geifern</i>) <i>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 541:36; checked on the scan."
+  },
+  {
+   "page": "547",
+   "entry": "I00648",
+   "line": "547-8",
+   "card": "m6-547-8",
+   "old": "39<sup>b</sup></a></span></span><span class=\"s\">",
+   "new": "39<sup>b</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 547:8; checked on the scan."
+  },
+  {
+   "page": "547",
+   "entry": "I00651",
+   "line": "547-25",
+   "card": "m6-547-25",
+   "old": " טפו׳ (corr. acc.) <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Bereishit_Rabbah.33\">",
+   "new": " טפו׳ (corr. acc.). <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Bereishit_Rabbah.33\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 547:25; checked on the scan."
+  },
+  {
+   "page": "549",
+   "entry": "I00682",
+   "line": "549-4",
+   "card": "m6-549-4",
+   "old": ", טְפֵישׁ</span> <span class=\"lk\">ch.</span> <span class=\"lr\">same.</span><span class=\"ss\"><span class=\"s\"> <span class=\"d\">v. infra.",
+   "new": ", טְפֵישׁ</span> <span class=\"lk\">ch.</span> <span class=\"lr\">same,</span><span class=\"ss\"><span class=\"s\"> <span class=\"d\">v. infra.",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 549:4; checked on the scan."
+  },
+  {
+   "page": "551",
+   "entry": "I00733",
+   "line": "551-28",
+   "card": "m6-551-28",
+   "old": "55<sup>b</sup></a></span></span><span class=\"s\">",
+   "new": "55<sup>b</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 551:28; checked on the scan."
+  },
+  {
+   "page": "551",
+   "entry": "I00744",
+   "line": "551-88",
+   "card": "m6-551-88",
+   "old": "</a> (h. text יטריח).).</span></span><span class=\"s\">",
+   "new": "</a> (h. text יטריח).</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 551:88; checked on the scan."
+  },
+  {
+   "page": "555",
+   "entry": "I00852",
+   "line": "555-69",
+   "card": "m6-555-69",
+   "old": "<a class=\"x\" href=\"#I00849\">טַרְסִי I</a></span><span class=\"ss\">",
+   "new": "<a class=\"x\" href=\"#I00849\">טַרְסִי I</a>.</span><span class=\"ss\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 555:69; checked on the scan."
+  },
+  {
+   "page": "556",
+   "entry": "I00859",
+   "line": "556-28",
+   "card": "m6-556-28",
+   "old": "ame <i>t’refah</i></span></span><span class=\"s\">",
+   "new": "ame <i>t’refah</i>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 556:28; checked on the scan."
+  },
+  {
+   "page": "559",
+   "entry": "J00016",
+   "line": "559-81",
+   "card": "m6-559-81",
+   "old": "</span><span class=\"nt\">. Num. R. s. 14; a.",
+   "new": "</span><span class=\"nt\"> Num. R. s. 14; a.",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 559:81; checked on the scan."
+  },
+  {
+   "page": "561",
+   "entry": "J00050",
+   "line": "561-24",
+   "card": "m6-561-24",
+   "old": "<span class=\"hn\">II</span><span class=\"ss\"><span class=\"s\">",
+   "new": "<span class=\"hn\">II</span>,<span class=\"ss\"><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 561:24; checked on the scan."
+  },
+  {
+   "page": "565",
+   "entry": "J00107",
+   "line": "565-42",
+   "card": "m6-565-42",
+   "old": "XXX, 26</a>; a. fr:—Fut. <a class=\"x\" href=\"#J00107\">",
+   "new": "XXX, 26</a>; a. fr.—Fut. <a class=\"x\" href=\"#J00107\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 565:42; checked on the scan."
+  },
+  {
+   "page": "566",
+   "entry": "J00124",
+   "line": "566-45",
+   "card": "m6-566-45",
+   "old": " p. 91<sup>a</sup></span></span><span class=\"s\">",
+   "new": " p. 91<sup>a</sup>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 566:45; checked on the scan."
+  },
+  {
+   "page": "566",
+   "entry": "J00135",
+   "line": "566-93",
+   "card": "m6-566-93",
+   "old": "uest or before</i></span></span><span class=\"s\">",
+   "new": "uest or before</i>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 566:93; checked on the scan."
+  },
+  {
+   "page": "567",
+   "entry": "J00156",
+   "line": "567-71",
+   "card": "m6-567-71",
+   "old": "g. Jud. VI, 37</a>; <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Judges.6.39\">",
+   "new": "g. Jud. VI, 37</a>, <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Judges.6.39\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 567:71; checked on the scan."
+  },
+  {
+   "page": "573",
+   "entry": "J00270",
+   "line": "573-78",
+   "card": "m6-573-78",
+   "old": "54<sup>a</sup></a></span></span><span class=\"s\">",
+   "new": "54<sup>a</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 573:78; checked on the scan."
+  },
+  {
+   "page": "576",
+   "entry": "J00322",
+   "line": "576-40",
+   "card": "m6-576-40",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Numbers.21.29\">Targ. Y. I Num. XXI, 29</a>.",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Numbers.21.29\">Targ. Y. I, Num. XXI, 29</a>.",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 576:40; checked on the scan."
+  },
+  {
+   "page": "582",
+   "entry": "J00453",
+   "line": "582-35",
+   "card": "m6-582-35",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">יְסַד</span> <span class=\"lk\">",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">יְסַד,</span> <span class=\"lk\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 582:35; checked on the scan."
+  },
+  {
+   "page": "590",
+   "entry": "J00547",
+   "line": "590-18",
+   "card": "m6-590-18",
+   "old": "<a class=\"x\" href=\"#M00001\">מ׳</a> a. e., v. <a class=\"x\" href=\"#A02947\">",
+   "new": "<a class=\"x\" href=\"#M00001\">מ׳</a>, a. e., v. <a class=\"x\" href=\"#A02947\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 590:18; checked on the scan."
+  },
+  {
+   "page": "596",
+   "entry": "J00631",
+   "line": "596-75",
+   "card": "m6-596-75",
+   "old": "</sup></a> י׳ שבעין בכי י׳ שבעכו, (Ms. M. <a class=\"x\" href=\"#J00604\">",
+   "new": "</sup></a> י׳ שבעין בכי, י׳ שבעכו (Ms. M. <a class=\"x\" href=\"#J00604\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 596:75; checked on the scan."
+  },
+  {
+   "page": "597",
+   "entry": "J00647",
+   "line": "597-9",
+   "card": "m6-597-9",
+   "old": "14<sup>b</sup></a></span></span><span class=\"s\">",
+   "new": "14<sup>b</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 597:9; checked on the scan."
+  },
+  {
+   "page": "600",
+   "entry": "J00685",
+   "line": "600-36",
+   "card": "m6-600-36",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Vayikra_Rabbah.24.4\">Lev. R. s. 24</a>; <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Moed_Katan.5a.23\">",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Vayikra_Rabbah.24.4\">Lev. R. s. 24</a>. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Moed_Katan.5a.23\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 600:36; checked on the scan."
+  },
+  {
+   "page": "530",
+   "entry": "I00311",
+   "line": "530-16",
+   "card": "m6-530-16",
+   "old": "ar. וטגים), read: אותו וטִיגְּנוּ or וטִיגְּנוּהוּ.",
+   "new": "ar. וטגים), read: וטִיגְּנוּ אותו or וטִיגְּנוּהוּ.",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 530:16; checked on the scan."
+  },
+  {
+   "page": "3",
+   "entry": "A00055",
+   "line": "3-73",
+   "card": "m3-3-73",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\" data-s=\"1\">אִיבּוּב, אַבּוּב</span> <span class=\"pos\">",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\" data-s=\"1\">אִיבּוּב אַבּוּב</span> <span class=\"pos\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 3:73; checked on the scan."
+  },
+  {
+   "page": "2",
+   "entry": "A00019",
+   "line": "2-48",
+   "card": "m3-2-48",
+   "old": "<span class=\"hn\">III</span><span class=\"ss\"><span class=\"s\">",
+   "new": "<span class=\"hn\">III</span>,<span class=\"ss\"><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 2:48; checked on the scan."
+  },
+  {
+   "page": "15",
+   "entry": "A00369",
+   "line": "15-64",
+   "card": "m3-15-64",
+   "old": "t</i>. Y. Ber. III. end, 7<sup>a</sup>",
+   "new": "t</i>. Y. Ber. III, end, 7<sup>a</sup>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 15:64; checked on the scan."
+  },
+  {
+   "page": "15",
+   "entry": "A00378",
+   "line": "15-92",
+   "card": "m3-15-92",
+   "old": "I (cmp. Y. Erub. I 19<sup>c</sup> bo",
+   "new": "I (cmp. Y. Erub. I, 19<sup>c</sup> bo",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 15:92; checked on the scan."
+  },
+  {
+   "page": "22",
+   "entry": "A00545",
+   "line": "22-0",
+   "card": "m3-22-0",
+   "old": "<i>something rounded basin, disk</i>. ",
+   "new": "<i>something rounded, basin, disk</i>. ",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 22:0; checked on the scan."
+  },
+  {
+   "page": "23",
+   "entry": "A00592",
+   "line": "23-55",
+   "card": "m3-23-55",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Genesis.18.2\">Targ. Y. I Gen. XVIII, 2</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Genesis.18.2\">Targ. Y. I, Gen. XVIII, 2</a>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 23:55; checked on the scan."
+  },
+  {
+   "page": "30",
+   "entry": "A00775",
+   "line": "30-21",
+   "card": "m3-30-21",
+   "old": "<span class=\"hn\">I</span><span class=\"ss\"><span class=\"s\">",
+   "new": "<span class=\"hn\">I</span>,<span class=\"ss\"><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 30:21; checked on the scan."
+  },
+  {
+   "page": "49",
+   "entry": "A01304",
+   "line": "49-82",
+   "card": "m3-49-82",
+   "old": "<span class=\"lr\">same</span><span class=\"ss\">",
+   "new": "<span class=\"lr\">same,</span><span class=\"ss\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 49:82; checked on the scan."
+  },
+  {
+   "page": "64",
+   "entry": "A01735",
+   "line": "64-87",
+   "card": "m3-64-87",
+   "old": "*אַכְסָן</span> <span class=\"hn\">II</span><span class=\"ss\"><span class=\"s\"><span class=\"d\">",
+   "new": "*אַכְסָן</span> <span class=\"hn\">II</span>,<span class=\"ss\"><span class=\"s\"><span class=\"d\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 64:87; checked on the scan."
+  },
+  {
+   "page": "68",
+   "entry": "A01819",
+   "line": "68-15",
+   "card": "m3-68-15",
+   "old": "<span class=\"hn\">II</span><span class=\"ss\"><span class=\"s\">",
+   "new": "<span class=\"hn\">II</span>,<span class=\"ss\"><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 68:15; checked on the scan."
+  },
+  {
+   "page": "76",
+   "entry": "A02004",
+   "line": "76-54",
+   "card": "m3-76-54",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Numbers.21.29\">Targ. Y. I Num. XXI, 29</a>.",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Numbers.21.29\">Targ. Y. I, Num. XXI, 29</a>.",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 76:54; checked on the scan."
+  },
+  {
+   "page": "80",
+   "entry": "A02087",
+   "line": "80-48",
+   "card": "m3-80-48",
+   "old": "<span class=\"hn\">II</span><span class=\"ss\"><span class=\"s\">",
+   "new": "<span class=\"hn\">II</span>,<span class=\"ss\"><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 80:48; checked on the scan."
+  },
+  {
+   "page": "84",
+   "entry": "A02208",
+   "line": "84-37",
+   "card": "m3-84-37",
+   "old": ". Till. Ps. XV</a> beg., perh. מוֹנִ",
+   "new": ". Till. Ps. XV</a>, beg., perh. מוֹנִ",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 84:37; checked on the scan."
+  },
+  {
+   "page": "114",
+   "entry": "A02957",
+   "line": "114-4",
+   "card": "m3-114-4",
+   "old": "<span class=\"hn\">II</span><span class=\"ss\"><span class=\"s\">",
+   "new": "<span class=\"hn\">II</span>,<span class=\"ss\"><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 114:4; checked on the scan."
+  },
+  {
+   "page": "121",
+   "entry": "A03141",
+   "line": "121-92",
+   "card": "m3-121-92",
+   "old": "<span class=\"hn\">II</span><span class=\"pos\">",
+   "new": "<span class=\"hn\">II</span>,<span class=\"pos\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 121:92; checked on the scan."
+  },
+  {
+   "page": "124",
+   "entry": "A03216",
+   "line": "124-95",
+   "card": "m3-124-95",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Numbers.23.15\">Targ. Y. I Num. XXIII, 15</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Numbers.23.15\">Targ. Y. I, Num. XXIII, 15</a>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 124:95; checked on the scan."
+  },
+  {
+   "page": "126",
+   "entry": "A03253",
+   "line": "126-59",
+   "card": "m3-126-59",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Exodus.15.4\">Targ. Y. I Ex. XV, 4</a> (Y.",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Exodus.15.4\">Targ. Y. I, Ex. XV, 4</a> (Y.",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 126:59; checked on the scan."
+  },
+  {
+   "page": "127",
+   "entry": "A03280",
+   "line": "127-54",
+   "card": "m3-127-54",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Genesis.35.16\">Targ. Y. I Gen. XXXV, 16</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Genesis.35.16\">Targ. Y. I, Gen. XXXV, 16</a>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 127:54; checked on the scan."
+  },
+  {
+   "page": "153",
+   "entry": "B00435",
+   "line": "153-24",
+   "card": "m3-153-24",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Genesis.17.5\">Targ. Y. I Gen. XVII, 5</a> ",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Genesis.17.5\">Targ. Y. I, Gen. XVII, 5</a> ",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 153:24; checked on the scan."
+  },
+  {
+   "page": "155",
+   "entry": "B00474",
+   "line": "155-8",
+   "card": "m3-155-8",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Numbers.21.27\">Targ. Y. I Num. XXI, 27</a> ",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Numbers.21.27\">Targ. Y. I, Num. XXI, 27</a> ",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 155:8; checked on the scan."
+  },
+  {
+   "page": "201",
+   "entry": "C00002",
+   "line": "201-59",
+   "card": "m3-201-59",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">ג׳</span> <span class=\"ss\">",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">ג׳,</span> <span class=\"ss\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 201:59; checked on the scan."
+  },
+  {
+   "page": "210",
+   "entry": "C00168",
+   "line": "210-76",
+   "card": "m3-210-76",
+   "old": "<span class=\"hn\">II</span><span class=\"ss\"><span class=\"s\">",
+   "new": "<span class=\"hn\">II</span>,<span class=\"ss\"><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 210:76; checked on the scan."
+  },
+  {
+   "page": "234",
+   "entry": "C00618",
+   "line": "234-34",
+   "card": "m3-234-34",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">גיבס׳</span> <span class=\"ss\">",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">גיבס׳,</span> <span class=\"ss\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 234:34; checked on the scan."
+  },
+  {
+   "page": "243",
+   "entry": "C00834",
+   "line": "243-4",
+   "card": "m3-243-4",
+   "old": "<span class=\"hn\">II</span><span class=\"ss\"><span class=\"s\">",
+   "new": "<span class=\"hn\">II</span>,<span class=\"ss\"><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 243:4; checked on the scan."
+  },
+  {
+   "page": "279",
+   "entry": "D00106",
+   "line": "279-78",
+   "card": "m3-279-78",
+   "old": "<span class=\"hn\">I</span><span class=\"ss\"><span class=\"s\">",
+   "new": "<span class=\"hn\">I</span>,<span class=\"ss\"><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 279:78; checked on the scan."
+  },
+  {
+   "page": "279",
+   "entry": "D00108",
+   "line": "279-89",
+   "card": "m3-279-89",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">דָּגַל</span> <span class=\"hn\">II</span><span class=\"ss\"><span class=\"s\"><span class=\"d\">",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">דָּגַל</span> <span class=\"hn\">II</span>,<span class=\"ss\"><span class=\"s\"><span class=\"d\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 279:89; checked on the scan."
+  },
+  {
+   "page": "283",
+   "entry": "D00211",
+   "line": "283-92",
+   "card": "m3-283-92",
+   "old": " </i> pl. דָּוִוים v. <a class=\"x\" href=\"#D00232\">",
+   "new": " </i> pl. דָּוִוים, v. <a class=\"x\" href=\"#D00232\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 283:92; checked on the scan."
+  },
+  {
+   "page": "295",
+   "entry": "D00471",
+   "line": "295-12",
+   "card": "m3-295-12",
+   "old": "<span class=\"lr\">same</span><span class=\"ss\">",
+   "new": "<span class=\"lr\">same,</span><span class=\"ss\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 295:12; checked on the scan."
+  },
+  {
+   "page": "9",
+   "entry": "A00202",
+   "line": "9-5",
+   "card": "m3-9-5",
+   "old": "30<sup>b</sup></a></span></span><span class=\"s\">",
+   "new": "30<sup>b</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 9:5; checked on the scan."
+  },
+  {
+   "page": "16",
+   "entry": "A00383",
+   "line": "16-5",
+   "card": "m3-16-5",
+   "old": "Edomite nation</i></span></span><span class=\"s\">",
+   "new": "Edomite nation</i>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 16:5; checked on the scan."
+  },
+  {
+   "page": "26",
+   "entry": "A00675",
+   "line": "26-22",
+   "card": "m3-26-22",
+   "old": " X, 28<sup>d</sup></span></span><span class=\"s\">",
+   "new": " X, 28<sup>d</sup>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 26:22; checked on the scan."
+  },
+  {
+   "page": "26",
+   "entry": "A00676",
+   "line": "26-24",
+   "card": "m3-26-24",
+   "old": "<a class=\"x\" href=\"#A00674\">אוּלָם I</a></span><span class=\"ss\">",
+   "new": "<a class=\"x\" href=\"#A00674\">אוּלָם I</a>.</span><span class=\"ss\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 26:24; checked on the scan."
+  },
+  {
+   "page": "54",
+   "entry": "A01411",
+   "line": "54-74",
+   "card": "m3-54-74",
+   "old": " bot. מִסְטְוָיוֹת, V. מִסְטְוָה.</span>",
+   "new": " bot. מִסְטְוָיוֹת. V. מִסְטְוָה.</span>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 54:74; checked on the scan."
+  },
+  {
+   "page": "65",
+   "entry": "A01740",
+   "line": "65-36",
+   "card": "m3-65-36",
+   "old": "36<sup>b</sup></a></span></span><span class=\"s\">",
+   "new": "36<sup>b</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 65:36; checked on the scan."
+  },
+  {
+   "page": "72",
+   "entry": "A01930",
+   "line": "72-64",
+   "card": "m3-72-64",
+   "old": "66<sup>a</sup></a></span></span><span class=\"s\">",
+   "new": "66<sup>a</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 72:64; checked on the scan."
+  },
+  {
+   "page": "75",
+   "entry": "A01989",
+   "line": "75-91",
+   "card": "m3-75-91",
+   "old": "19<sup>b</sup></a></span></span><span class=\"s\">",
+   "new": "19<sup>b</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 75:91; checked on the scan."
+  },
+  {
+   "page": "123",
+   "entry": "A03199",
+   "line": "123-95",
+   "card": "m3-123-95",
+   "old": "ן to collect taxes Pesik. Shek. 11<sup>",
+   "new": "ן to collect taxes. Pesik. Shek. 11<sup>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 123:95; checked on the scan."
+  },
+  {
+   "page": "128",
+   "entry": "A03295",
+   "line": "128-9",
+   "card": "m3-128-9",
+   "old": "21<sup>a</sup></a></span></span><span class=\"s\">",
+   "new": "21<sup>a</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 128:9; checked on the scan."
+  },
+  {
+   "page": "128",
+   "entry": "A03304",
+   "line": "128-35",
+   "card": "m3-128-35",
+   "old": "butcher’s shop</i>, סכינא דא׳ <i>butc",
+   "new": "butcher’s shop</i>. סכינא דא׳ <i>butc",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 128:35; checked on the scan."
+  },
+  {
+   "page": "146",
+   "entry": "B00258",
+   "line": "146-26",
+   "card": "m3-146-26",
+   "old": "to II, 2</a>. Ibid, לאיבדא (לע׳) בולי",
+   "new": "to II, 2</a>. Ibid. לאיבדא (לע׳) בולי",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 146:26; checked on the scan."
+  },
+  {
+   "page": "165",
+   "entry": "B00702",
+   "line": "165-73",
+   "card": "m3-165-73",
+   "old": "18<sup>a</sup></a></span></span><span class=\"s\">",
+   "new": "18<sup>a</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 165:73; checked on the scan."
+  },
+  {
+   "page": "167",
+   "entry": "B00747",
+   "line": "167-68",
+   "card": "m3-167-68",
+   "old": "73<sup>d</sup></a></span></span><span class=\"s\">",
+   "new": "73<sup>d</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 167:68; checked on the scan."
+  },
+  {
+   "page": "168",
+   "entry": "B00753",
+   "line": "168-44",
+   "card": "m3-168-44",
+   "old": "46<sup>b</sup></a></span></span><span class=\"s\">",
+   "new": "46<sup>b</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 168:44; checked on the scan."
+  },
+  {
+   "page": "232",
+   "entry": "C00581",
+   "line": "232-67",
+   "card": "m3-232-67",
+   "old": "aré Par. 2, ch. II <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Bereishit_Rabbah.98\">",
+   "new": "aré Par. 2, ch. II. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Bereishit_Rabbah.98\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 232:67; checked on the scan."
+  },
+  {
+   "page": "235",
+   "entry": "C00635",
+   "line": "235-34",
+   "card": "m3-235-34",
+   "old": "00<sup>b</sup></a></span></span><span class=\"s\">",
+   "new": "00<sup>b</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 235:34; checked on the scan."
+  },
+  {
+   "page": "245",
+   "entry": "C00872",
+   "line": "245-36",
+   "card": "m3-245-36",
+   "old": "73<sup>b</sup></a></span></span><span class=\"s\">",
+   "new": "73<sup>b</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 245:36; checked on the scan."
+  },
+  {
+   "page": "250",
+   "entry": "C00963",
+   "line": "250-24",
+   "card": "m3-250-24",
+   "old": "62<sup>a</sup></a></span></span><span class=\"s\">",
+   "new": "62<sup>a</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 250:24; checked on the scan."
+  },
+  {
+   "page": "253",
+   "entry": "C01037",
+   "line": "253-44",
+   "card": "m3-253-44",
+   "old": "24<sup>a</sup></a></span></span><span class=\"s\">",
+   "new": "24<sup>a</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 253:44; checked on the scan."
+  },
+  {
+   "page": "261",
+   "entry": "C01181",
+   "line": "261-27",
+   "card": "m3-261-27",
+   "old": "63<sup>b</sup></a></span></span><span class=\"s\">",
+   "new": "63<sup>b</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 261:27; checked on the scan."
+  },
+  {
+   "page": "266",
+   "entry": "C01287",
+   "line": "266-40",
+   "card": "m3-266-40",
+   "old": "50<sup>a</sup></a></span></span><span class=\"s\">",
+   "new": "50<sup>a</sup></a>.</span></span><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 266:40; checked on the scan."
+  },
+  {
+   "page": "203",
+   "entry": "C00033",
+   "line": "203-77",
+   "card": "m3-203-77",
+   "old": "94<sup>b</sup></a>; <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Moed_Katan.25b.4\">",
+   "new": "94<sup>b</sup></a>. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Moed_Katan.25b.4\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 203:77; checked on the scan."
+  },
+  {
+   "page": "205",
+   "entry": "C00068",
+   "line": "205-67",
+   "card": "m3-205-67",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">גָּבֵחַ</span> <span class=\"ss\">",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">גָּבֵחַ;</span> <span class=\"ss\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 205:67; checked on the scan."
+  },
+  {
+   "page": "66",
+   "entry": "A01765",
+   "line": "66-23",
+   "card": "m3-66-23",
+   "old": "<span class=\"d\"> a prefix, = <a class=\"x\" href=\"#P00757\">",
+   "new": "<span class=\"d\"> a prefix; = <a class=\"x\" href=\"#P00757\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 66:23; checked on the scan."
+  },
+  {
+   "page": "139",
+   "entry": "B00130",
+   "line": "139-101",
+   "card": "m3-139-101",
+   "old": "t</i>. Targ. Y. II. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Numbers.16.28\">",
+   "new": "t</i>. Targ. Y. II, <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Numbers.16.28\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 139:101; checked on the scan."
+  },
+  {
+   "page": "158",
+   "entry": "B00536",
+   "line": "158-76",
+   "card": "m3-158-76",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Aramaic_Targum_to_Song_of_Songs.1.13\">13</a>; <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Aramaic_Targum_to_Song_of_Songs.1.14\">",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Aramaic_Targum_to_Song_of_Songs.1.13\">13</a>, <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Aramaic_Targum_to_Song_of_Songs.1.14\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 158:76; checked on the scan."
+  },
+  {
+   "page": "191",
+   "entry": "B01214",
+   "line": "191-48",
+   "card": "m3-191-48",
+   "old": "ְּרוֹתָא</span> <span class=\"lk\"> ch. </span><span class=\"lr\">same.</span><span class=\"ss\"><span class=\"s\"> <span class=\"d\">v. <a class=\"x\" href=\"#B01342\">",
+   "new": "ְּרוֹתָא</span> <span class=\"lk\"> ch. </span><span class=\"lr\">same,</span><span class=\"ss\"><span class=\"s\"> <span class=\"d\">v. <a class=\"x\" href=\"#B01342\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 191:48; checked on the scan."
+  },
+  {
+   "page": "230",
+   "entry": "C00549",
+   "line": "230-25",
+   "card": "m3-230-25",
+   "old": "<a class=\"x\" href=\"#A00083\"> גְּזֵלָה; גזל)</a></span><span class=\"ss\">",
+   "new": "<a class=\"x\" href=\"#A00083\"> גְּזֵלָה, גזל)</a></span><span class=\"ss\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 230:25; checked on the scan."
+  },
+  {
+   "page": "293",
+   "entry": "D00443",
+   "line": "293-84",
+   "card": "m3-293-84",
+   "old": " I, 56<sup>b</sup>, די לא כן. Also <a class=\"x\" href=\"#D00596\">",
+   "new": " I, 56<sup>b</sup> די לא כן. Also <a class=\"x\" href=\"#D00596\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 293:84; checked on the scan."
+  },
+  {
+   "page": "34",
+   "entry": "A00883",
+   "line": "34-31",
+   "card": "m3-34-31",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\" data-s=\"1\">אוּרְיָה  I</span> <span class=\"hn\">",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\" data-s=\"1\">אוּרְיָה  I,</span> <span class=\"hn\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 34:31; checked on the scan."
+  },
+  {
+   "page": "46",
+   "entry": "A01181",
+   "line": "46-18",
+   "card": "m3-46-18",
+   "old": "<span class=\"hn\">I</span><span class=\"ss\"><span class=\"s\">",
+   "new": "<span class=\"hn\">I</span>,<span class=\"ss\"><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 46:18; checked on the scan."
+  },
+  {
+   "page": "47",
+   "entry": "A01210",
+   "line": "47-16",
+   "card": "m3-47-16",
+   "old": "<span class=\"hn\">I</span><span class=\"ss\"><span class=\"s\">",
+   "new": "<span class=\"hn\">I</span>,<span class=\"ss\"><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 47:16; checked on the scan."
+  },
+  {
+   "page": "50",
+   "entry": "A01314",
+   "line": "50-23",
+   "card": "m3-50-23",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">אַיֶּלֶת</span> <span class=\"hn\">I</span><span class=\"ss\"><span class=\"s\"><span class=\"d\">",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">אַיֶּלֶת</span> <span class=\"hn\">I</span>,<span class=\"ss\"><span class=\"s\"><span class=\"d\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 50:23; checked on the scan."
+  },
+  {
+   "page": "158",
+   "entry": "B00534",
+   "line": "158-61",
+   "card": "m3-158-61",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Exodus.24.10\">Targ. Y. I Ex. XXIV, 10</a>.—<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Shabbat.116b.2\">",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Exodus.24.10\">Targ. Y. I, Ex. XXIV, 10</a>.—<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Shabbat.116b.2\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 158:61; checked on the scan."
+  },
+  {
+   "page": "166",
+   "entry": "B00714",
+   "line": "166-32",
+   "card": "m3-166-32",
+   "old": "<span class=\"hn\">I</span><span class=\"ss\"><span class=\"s\">",
+   "new": "<span class=\"hn\">I</span>,<span class=\"ss\"><span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 166:32; checked on the scan."
+  },
+  {
+   "page": "206",
+   "entry": "C00086",
+   "line": "206-72",
+   "card": "m3-206-72",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">גביית־</span> <span class=\"ss\">",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\">גביית־,</span> <span class=\"ss\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 206:72; checked on the scan."
+  },
+  {
+   "page": "126",
+   "entry": "A03254",
+   "line": "126-66",
+   "card": "m3-126-66",
+   "old": "<span class=\"d\"><i>fever</i>, א׳ של עצמות. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Gittin.70a.7\">",
+   "new": "<span class=\"d\"><i>fever</i>. א׳ של עצמות. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Gittin.70a.7\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 126:66; checked on the scan."
+  },
+  {
+   "page": "144",
+   "entry": "B00199",
+   "line": "144-4",
+   "card": "m3-144-4",
+   "old": "</span><span class=\"nt\">. Bicc. I, 1; a. fr",
+   "new": "</span><span class=\"nt\"> Bicc. I, 1; a. fr",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 144:4; checked on the scan."
+  },
+  {
+   "page": "176",
+   "entry": "B00942",
+   "line": "176-86",
+   "card": "m3-176-86",
+   "old": " the Sabbath). Ib.] 102<sup>b</sup> מ",
+   "new": " the Sabbath). Ib. 102<sup>b</sup> מ",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 176:86; checked on the scan."
+  },
+  {
+   "page": "61",
+   "entry": "A01641",
+   "line": "61-51",
+   "card": "m3-61-51",
+   "old": "<a class=\"x\" href=\"#A03265\">אִשָּׁה</a>; (cmp. <a class=\"x\" href=\"#A02307\">",
+   "new": "<a class=\"x\" href=\"#A03265\">אִשָּׁה</a>; cmp. <a class=\"x\" href=\"#A02307\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 61:51; checked on the scan."
+  },
+  {
+   "page": "149",
+   "entry": "B00335",
+   "line": "149-23",
+   "card": "m3-149-23",
+   "old": "<a class=\"x\" href=\"#B00328\">בּוֹר I</a></span><span class=\"ss\">",
+   "new": "<a class=\"x\" href=\"#B00328\">בּוֹר I</a>.</span><span class=\"ss\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 149:23; checked on the scan."
+  },
+  {
+   "page": "192",
+   "entry": "B01239",
+   "line": "192-108",
+   "card": "m3-192-108",
+   "old": "ition</i>, whence (cmp. <a class=\"x\" href=\"#A01655\">",
+   "new": "ition</i>, whence 1) (cmp. <a class=\"x\" href=\"#A01655\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 192:108; checked on the scan."
+  },
+  {
+   "page": "182",
+   "entry": "B01062",
+   "line": "182-95",
+   "card": "m3-182-95",
+   "old": "סַר I</a>, Var. לכיפרים.]</span></span>",
+   "new": "סַר I</a>, Var. לכופרים.]</span></span>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 182:95; checked on the scan."
+  },
+  {
+   "page": "83",
+   "entry": "A02162",
+   "line": "83-2",
+   "card": "m3-83-2",
+   "old": "<a class=\"x\" href=\"#E00455\">הִינְדִּיבִי</a>, M",
+   "new": "<a class=\"x\" href=\"#E00455\">חִינְדִּיבִי</a>, M",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 83:2; checked on the scan."
+  },
+  {
+   "page": "60",
+   "entry": "A01603",
+   "line": "60-44",
+   "card": "m3-60-44",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\" data-s=\"1\">*אִירוֹנִית (אִרוֹנִית), חִיר",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\" data-s=\"1\">*אִירוֹנִית, (אִרוֹנִית), חִיר",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 60:44; checked on the scan."
+  },
+  {
+   "page": "341",
+   "entry": "E00277",
+   "line": "341-10",
+   "card": "m6-341-10",
+   "old": "c</sup></a> top איו הוֹרָאָתוֹ הורייה bis decision is not",
+   "new": "c</sup></a> top אין הוֹרָאָתוֹ הורייה his decision is not",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 341:10; checked on the scan."
+  },
+  {
+   "page": "296",
+   "entry": "D00497",
+   "line": "296-29",
+   "card": "m3-296-29",
+   "old": "); Targ. O. ib. 31; 33 <a class=\"x\" href=\"#D00812\">",
+   "new": "); Targ. O. ib. 31, 33 <a class=\"x\" href=\"#D00812\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 296:29; checked on the scan."
+  },
+  {
+   "page": "41",
+   "entry": "A01050",
+   "line": "41-55",
+   "card": "m3-41-55",
+   "old": " מים ראשונים washihg before meals. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Berakhot.53b.32\">",
+   "new": " מים ראשונים washing before meals. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Berakhot.53b.32\">",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 41:55; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "204",
+   "entry": "C00053",
+   "line": "204-68",
+   "card": "m3-204-68",
+   "old": "׳ וכ׳ a high persou looks up to a hig",
+   "new": "׳ וכ׳ a high person looks up to a hig",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 204:68; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "342",
+   "entry": "E00314",
+   "line": "342-75",
+   "card": "m6-342-75",
+   "old": "ough to stand by ilself.</span></span>",
+   "new": "ough to stand by itself.</span></span>",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 342:75; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "394",
+   "entry": "G00363",
+   "line": "394-69",
+   "card": "m6-394-69",
+   "old": "</a>) 1) <i>designatian for a purpose</i>",
+   "new": "</a>) 1) <i>designation for a purpose</i>",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 394:69; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "398",
+   "entry": "G00450",
+   "line": "398-19",
+   "card": "m6-398-19",
+   "old": "ascinum = <i>witchraft</i> a. <i>mem",
+   "new": "ascinum = <i>witchcraft</i> a. <i>mem",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 398:19; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "572",
+   "entry": "J00255",
+   "line": "572-31",
+   "card": "m6-572-31",
+   "old": "ה שהעגל וכ׳ more auxious than the cal",
+   "new": "ה שהעגל וכ׳ more anxious than the cal",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 572:31; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "550",
+   "entry": "I00710",
+   "line": "550-3",
+   "card": "m6-550-3",
+   "old": "ssert</i> (dried fuits &amp;c.). <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Pesachim.107b\">",
+   "new": "ssert</i> (dried fruits &amp;c.). <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Pesachim.107b\">",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 550:3; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "451",
+   "entry": "H00665",
+   "line": "451-39",
+   "card": "m6-451-39",
+   "old": "<i>that which is sqeezed in to fill a",
+   "new": "<i>that which is squeezed in to fill a",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 451:39; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "255",
+   "entry": "C01063",
+   "line": "255-38",
+   "card": "m3-255-38",
+   "old": "ֵּר וכ׳ they intented to destroy the ",
+   "new": "ֵּר וכ׳ they intended to destroy the ",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 255:38; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "255",
+   "entry": "C01067",
+   "line": "255-107",
+   "card": "m3-255-107",
+   "old": " to writing). Arakḥ. 29<sup>a</sup> ר",
+   "new": " to writing). Arakh. 29<sup>a</sup> ר",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 255:107; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "29",
+   "entry": "A00740",
+   "line": "29-9",
+   "card": "m3-29-9",
+   "old": "be written out eveny day. *Pesik. R. ",
+   "new": "be written out every day. *Pesik. R. ",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 29:9; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "21",
+   "entry": "A00532",
+   "line": "21-47",
+   "card": "m3-21-47",
+   "old": "stration from carriyng a load up hill.",
+   "new": "stration from carrying a load up hill.",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 21:47; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "394",
+   "entry": "G00360",
+   "line": "394-38",
+   "card": "m6-394-38",
+   "old": "els, nostrils, gils</i> (Syr. <a class=\"x\" href=\"#G00184\">",
+   "new": "els, nostrils, gills</i> (Syr. <a class=\"x\" href=\"#G00184\">",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 394:38; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "50",
+   "entry": "A01310",
+   "line": "50-10",
+   "card": "m3-50-10",
+   "old": "the ship which leades without having ",
+   "new": "the ship which leaves without having ",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 50:10; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "287",
+   "entry": "D00308",
+   "line": "287-16",
+   "card": "m3-287-16",
+   "old": "on</i> (cmp. meanig of <a class=\"x\" href=\"#C00237\">",
+   "new": "on</i> (cmp. meaning of <a class=\"x\" href=\"#C00237\">",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 287:16; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "196",
+   "entry": "B01307",
+   "line": "196-44",
+   "card": "m3-196-44",
+   "old": "e, is beer; for thet from beer &amp;c",
+   "new": "e, is beer; for that from beer &amp;c",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 196:44; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "204",
+   "entry": "C00049",
+   "line": "204-43",
+   "card": "m3-204-43",
+   "old": "בֵּהַּ והולך he beame more and more ",
+   "new": "בֵּהַּ והולך he became more and more ",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 204:43; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "445",
+   "entry": "H00556",
+   "line": "445-98",
+   "card": "m6-445-98",
+   "old": "aw) <i>taking posssession, posession,",
+   "new": "aw) <i>taking possession, posession,",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 445:98; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "521",
+   "entry": "I00111",
+   "line": "521-58",
+   "card": "m6-521-58",
+   "old": "</a>) <i>happines</i>, used like <a class=\"x\" href=\"#U01961\">",
+   "new": "</a>) <i>happines</i>s, used like <a class=\"x\" href=\"#U01961\">",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 521:58; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "266",
+   "entry": "C01288",
+   "line": "266-43",
+   "card": "m3-266-43",
+   "old": "sparagus). Mekh. Mshp., N’zikin, s. ",
+   "new": "sparagus). Mekh. Mishp., N’zikin, s. ",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 266:43; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "469",
+   "entry": "H01060",
+   "line": "469-42",
+   "card": "m6-469-42",
+   "old": "ִיצַת מַנְעָל) <i>Hălitsah</i>, the c",
+   "new": "ִיצַת מַנְעָל) <i>Ḥălitsah</i>, the c",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 469:42; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "14",
+   "entry": "A00337",
+   "line": "14-17",
+   "card": "m3-14-17",
+   "old": "</sup></a> (intercharging with <a class=\"x\" href=\"#A01696\">",
+   "new": "</sup></a> (interchanging with <a class=\"x\" href=\"#A01696\">",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 14:17; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "140",
+   "entry": "B00150",
+   "line": "140-79",
+   "card": "m3-140-79",
+   "old": " in handling T’rummah. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Bava_Metzia.59b\">",
+   "new": " in handling T’rumah. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Bava_Metzia.59b\">",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 140:79; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "126",
+   "entry": "A03247",
+   "line": "126-32",
+   "card": "m3-126-32",
+   "old": "ּ וכ׳ which Joshuah had cursed. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Pesikta_Rabbati.26.1\">",
+   "new": "ּ וכ׳ which Joshua had cursed. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Pesikta_Rabbati.26.1\">",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 126:32; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "220",
+   "entry": "C00351",
+   "line": "220-67",
+   "card": "m3-220-67",
+   "old": "</i>) asked R. Joshuah ben Karḥah (Baldh",
+   "new": "</i>) asked R. Joshua ben Karḥah (Baldh",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 220:67; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "134",
+   "entry": "B00000",
+   "line": "134-36",
+   "card": "m3-134-36",
+   "old": "s sound lies betwen p (<a class=\"x\" href=\"#Q00000\">",
+   "new": "s sound lies between p (<a class=\"x\" href=\"#Q00000\">",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 134:36; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "279",
+   "entry": "D00105",
+   "line": "279-76",
+   "card": "m3-279-76",
+   "old": "s an analogy betwen <i>dagar</i> (<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Jeremiah.17.11\">",
+   "new": "s an analogy between <i>dagar</i> (<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Jeremiah.17.11\">",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 279:76; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "202",
+   "entry": "C00021",
+   "line": "202-83",
+   "card": "m3-202-83",
+   "old": "re redeemed from Epypt. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Kiddushin.15b.1\">",
+   "new": "re redeemed from Egypt. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Kiddushin.15b.1\">",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 202:83; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "289",
+   "entry": "D00345",
+   "line": "289-33",
+   "card": "m3-289-33",
+   "old": " one observed in Epypt. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Mishnah_Pesachim.9.5\">",
+   "new": " one observed in Egypt. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Mishnah_Pesachim.9.5\">",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 289:33; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "241",
+   "entry": "C00793",
+   "line": "241-51",
+   "card": "m3-241-51",
+   "old": "<span class=\"d\"> (Αἰγύπτιος) <i>Epyptian, Coptic</i>",
+   "new": "<span class=\"d\"> (Αἰγύπτιος) <i>Egyptian, Coptic</i>",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 241:51; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "207",
+   "entry": "C00098",
+   "line": "207-8",
+   "card": "m3-207-8",
+   "old": " R. s. 91</a>; Tanl. Mikkets 8; a. e.",
+   "new": " R. s. 91</a>; Tanḥ. Mikkets 8; a. e.",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 207:8; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "508",
+   "entry": "H01806",
+   "line": "508-58",
+   "card": "m6-508-58",
+   "old": " of rank. Tanḥ. Shmini 9 איש ח׳ שמחש",
+   "new": " of rank. Tanḥ. Sh’mini 9 איש ח׳ שמחש",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 508:58; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "101",
+   "entry": "A02634",
+   "line": "101-23",
+   "card": "m3-101-23",
+   "old": "is used as a footsool is susceptible",
+   "new": "is used as a footstool is susceptible",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 101:23; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "102",
+   "entry": "A02667",
+   "line": "102-40",
+   "card": "m3-102-40",
+   "old": "אֲפוּיִים. Mekh. Bs’hall. Vay. 4.—Fem.",
+   "new": "אֲפוּיִים. Mekh. B’shall. Vay. 4.—Fem.",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 102:40; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "173",
+   "entry": "B00870",
+   "line": "173-19",
+   "card": "m3-173-19",
+   "old": "ורא שלהן; (Mekh. Bshall. s. 2 בלסטרא",
+   "new": "ורא שלהן; (Mekh. B’shall. s. 2 בלסטרא",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 173:19; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "261",
+   "entry": "C01182",
+   "line": "261-34",
+   "card": "m3-261-34",
+   "old": "grant); (Pesik. B’hall. p. 92<sup>b</sup>",
+   "new": "grant); (Pesik. B’shall. p. 92<sup>b</sup>",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 261:34; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "145",
+   "entry": "B00242",
+   "line": "145-38",
+   "card": "m3-145-38",
+   "old": "ound of people runing in excitement ",
+   "new": "ound of people running in excitement ",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 145:38; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "157",
+   "entry": "B00515",
+   "line": "157-43",
+   "card": "m3-157-43",
+   "old": "is own or his neigbor’s idol (so tha",
+   "new": "is own or his neighbor’s idol (so tha",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 157:43; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "173",
+   "entry": "B00880",
+   "line": "173-69",
+   "card": "m3-173-69",
+   "old": "shall be kneaded thogether—<i>Pilp</i>",
+   "new": "shall be kneaded together—<i>Pilp</i>",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 173:69; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "191",
+   "entry": "B01227",
+   "line": "191-93",
+   "card": "m3-191-93",
+   "old": "eing responsible whith all his landed",
+   "new": "eing responsible with all his landed",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 191:93; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "213",
+   "entry": "C00224",
+   "line": "213-38",
+   "card": "m3-213-38",
+   "old": "ryam, the childrens’ nurse.</span></span>",
+   "new": "ryam, the children’s nurse.</span></span>",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 213:38; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "239",
+   "entry": "C00743",
+   "line": "239-39",
+   "card": "m3-239-39",
+   "old": "</sup></a> (childrens’ mnemonical play) ",
+   "new": "</sup></a> (children’s mnemonical play) ",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 239:39; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "308",
+   "entry": "D00792",
+   "line": "308-11",
+   "card": "m6-308-11",
+   "old": "he recalled to Rabs’ mind a tradition,",
+   "new": "he recalled to Rab’s mind a tradition,",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 308:11; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "313",
+   "entry": "D00899",
+   "line": "313-105",
+   "card": "m6-313-105",
+   "old": "</i> (D’min), later mame of <i>Ădami</i>",
+   "new": "</i> (D’min), later name of <i>Ădami</i>",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 313:105; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "329",
+   "entry": "E00035",
+   "line": "329-62",
+   "card": "m6-329-62",
+   "old": "צדיקים וכ׳ the rigtheous do not rely o",
+   "new": "צדיקים וכ׳ the righteous do not rely o",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 329:62; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "349",
+   "entry": "E00471",
+   "line": "349-0",
+   "card": "m6-349-0",
+   "old": "<a class=\"x\" href=\"#O00283\">סוּט</a>) <i>skaking an object so",
+   "new": "<a class=\"x\" href=\"#O00283\">סוּט</a>) <i>shaking an object so",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 349:0; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "373",
+   "entry": "F00034",
+   "line": "373-33",
+   "card": "m6-373-33",
+   "old": "</a>) is indispensible for the legali",
+   "new": "</a>) is indispensable for the legali",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 373:33; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "404",
+   "entry": "G00538",
+   "line": "404-105",
+   "card": "m6-404-105",
+   "old": "e term after the ofther (in case of f",
+   "new": "e term after the other (in case of f",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 404:105; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "409",
+   "entry": "G00646",
+   "line": "409-83",
+   "card": "m6-409-83",
+   "old": " men commanding repect for their age",
+   "new": " men commanding respect for their age",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 409:83; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "429",
+   "entry": "H00235",
+   "line": "429-36",
+   "card": "m6-429-36",
+   "old": "דא ח׳ this one comitted one sin and ",
+   "new": "דא ח׳ this one committed one sin and ",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 429:36; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "477",
+   "entry": "H01179",
+   "line": "477-44",
+   "card": "m6-477-44",
+   "old": "ng water (he is reponsible); a. e.</span>",
+   "new": "ng water (he is responsible); a. e.</span>",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 477:44; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "501",
+   "entry": "H01657",
+   "line": "501-33",
+   "card": "m6-501-33",
+   "old": "<span class=\"d\"> (onompatop.) <i>ḥarḥar</i>",
+   "new": "<span class=\"d\"> (onomatop.) <i>ḥarḥar</i>",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 501:33; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "507",
+   "entry": "H01780",
+   "line": "507-48",
+   "card": "m6-507-48",
+   "old": "15<sup>a</sup>.—Trsnf. <i>scholar</i>.",
+   "new": "15<sup>a</sup>.—Trnsf. <i>scholar</i>.",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 507:48; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "533",
+   "entry": "I00410",
+   "line": "533-43",
+   "card": "m6-533-43",
+   "old": "<a class=\"x\" href=\"#I00409\">.</a> wrds.) </span></span>",
+   "new": "<a class=\"x\" href=\"#I00409\">.</a> wds.) </span></span>",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 533:43; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "566",
+   "entry": "J00125",
+   "line": "566-65",
+   "card": "m6-566-65",
+   "old": "</a> מלך … על הי׳ Mardecai was made ki",
+   "new": "</a> מלך … על הי׳ Mordecai was made ki",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 566:65; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "580",
+   "entry": "J00414",
+   "line": "580-34",
+   "card": "m6-580-34",
+   "old": " text calls him (Mardecai) a Y’mini w",
+   "new": " text calls him (Mordecai) a Y’mini w",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 580:34; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "135",
+   "entry": "B00013",
+   "line": "135-1",
+   "card": "m3-135-1",
+   "old": "for its pomegranats. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Tosefta_Keilim_Metsia.6.10\">",
+   "new": "for its pomegranates. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Tosefta_Keilim_Metsia.6.10\">",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 135:1; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "568",
+   "entry": "J00180",
+   "line": "568-57",
+   "card": "m6-568-57",
+   "old": "י׳ כהן גדול). Maash. Sh. V, 15; <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Mishnah_Sotah.9.10\">",
+   "new": "י׳ כהן גדול). Maas. Sh. V, 15; <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Mishnah_Sotah.9.10\">",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 568:57; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "465",
+   "entry": "H01002",
+   "line": "465-76",
+   "card": "m6-465-76",
+   "old": " life of healthfull energy (v. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Isaiah.58.11\">",
+   "new": " life of healthful energy (v. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Isaiah.58.11\">",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 465:76; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "228",
+   "entry": "C00503",
+   "line": "228-1",
+   "card": "m3-228-1",
+   "old": ". ג׳ עפר a handfull of Palestine eart",
+   "new": ". ג׳ עפר a handful of Palestine eart",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 228:1; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "278",
+   "entry": "D00073",
+   "line": "278-4",
+   "card": "m3-278-4",
+   "old": "pasted the handfull of dough to the w",
+   "new": "pasted the handful of dough to the w",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 278:4; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "480",
+   "entry": "H01231",
+   "line": "480-50",
+   "card": "m6-480-50",
+   "old": "יה דר׳ וכ׳ the sheass of R. &amp;c. ",
+   "new": "יה דר׳ וכ׳ the she-ass of R. &amp;c. ",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 480:50; checked on the scan."
+  },
+  {
+   "page": "229",
+   "entry": "C00537",
+   "line": "229-38",
+   "card": "m3-229-38",
+   "old": "זֶת וכ׳ as the nuttree is trimmed an",
+   "new": "זֶת וכ׳ as the nut-tree is trimmed an",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 229:38; checked on the scan."
+  },
+  {
+   "page": "547",
+   "entry": "I00652",
+   "line": "547-30",
+   "card": "m6-547-30",
+   "old": "ט׳ של סוס <i>horsecloth, housing.</i>",
+   "new": "ט׳ של סוס <i>horse-cloth, housing.</i>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 547:30; checked on the scan."
+  },
+  {
+   "page": "339",
+   "entry": "E00243",
+   "line": "339-48",
+   "card": "m6-339-48",
+   "old": "<span class=\"d\">, v. חֲמוֹנוּת.</span></span>",
+   "new": "<span class=\"d\">, v. הֲמוֹנוּת.</span></span>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 339:48; checked on the scan."
+  },
+  {
+   "page": "421",
+   "entry": "H00107",
+   "line": "421-77",
+   "card": "m6-421-77",
+   "old": "s the priests נֶחְכָּרִים על וכ׳ are ",
+   "new": "s the priests נֶחְבָּרִים על וכ׳ are ",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 421:77; checked on the scan."
+  },
+  {
+   "page": "486",
+   "entry": "H01338",
+   "line": "486-46",
+   "card": "m6-486-46",
+   "old": "</a> (v. Y. Yeb. Xl, 11<sup>d</sup> t",
+   "new": "</a> (v. Y. Yeb. XI, 11<sup>d</sup> t",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 486:46; checked on the scan."
+  },
+  {
+   "page": "376",
+   "entry": "F00102",
+   "line": "376-35",
+   "card": "m6-376-35",
+   "old": "<span class=\"d\">, v. יִיתֵּק.</span></span>",
+   "new": "<span class=\"d\">, v. וִיתֵּק.</span></span>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 376:35; checked on the scan."
+  },
+  {
+   "page": "412",
+   "entry": "G00675",
+   "line": "412-11",
+   "card": "m6-412-11",
+   "old": "<span class=\"hw\" lang=\"he\" dir=\"rtl\" data-s=\"1\">זָרָה  I</span> <span class=\"hn\">",
+   "new": "<span class=\"hw\" lang=\"he\" dir=\"rtl\" data-s=\"1\">זָרָה  I,</span> <span class=\"hn\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 412:11; checked on the scan."
+  },
+  {
+   "page": "7",
+   "entry": "A00172",
+   "line": "7-66",
+   "card": "m3-7-66",
+   "old": " and combinations: .</i> <span class=\"bf\">",
+   "new": " and combinations:</i> <span class=\"bf\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 7:66; checked on the scan."
+  },
+  {
+   "page": "182",
+   "entry": "B01055",
+   "line": "182-59",
+   "card": "m3-182-59",
+   "old": "<i class=\"bn\">Compounds: .</i> <span class=\"bf\">",
+   "new": "<i class=\"bn\">Compounds:</i> <span class=\"bf\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 182:59; checked on the scan."
+  },
+  {
+   "page": "107",
+   "entry": "A02789",
+   "line": "107-76",
+   "card": "m3-107-76",
+   "old": "<sup>a</sup></a> וֹ לתוכו—ואפי׳ נפל א Ms. M. (read נפלה",
+   "new": "<sup>a</sup></a> ואפי׳ נפל א—וֹ לתוכו Ms. M. (read נפלה",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 107:76; checked on the scan."
+  },
+  {
+   "page": "268",
+   "entry": "C01326",
+   "line": "268-27",
+   "card": "n-268-27",
+   "old": "<a class=\"x\" href=\"#C00815\">גִּירְיָּא</a>.</span></span>",
+   "new": "<a class=\"x\" href=\"#C00815\">גִּירְדָּא</a>.</span></span>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 268:27; checked on the scan."
+  },
+  {
+   "page": "582",
+   "entry": "J00453",
+   "line": "582-39",
+   "card": "n-582-39",
+   "old": "d. Lag. לאִתְיַסְּרָא).</span></span>",
+   "new": "d. Lag. לאִתְיַסְּדָא).</span></span>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 582:39; checked on the scan."
+  },
+  {
+   "page": "410",
+   "entry": "G00652",
+   "line": "410-63",
+   "card": "n-410-63",
+   "old": " c. באו ברברים לִיוָּקֵק לו (Pesik. R",
+   "new": " c. באו ברברים לִיזָּקֵק לו (Pesik. R",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 410:63; checked on the scan."
+  },
+  {
+   "page": "459",
+   "entry": "H00866",
+   "line": "459-96",
+   "card": "n-459-96",
+   "old": "<sup>c</sup> הניח ה׳ אמו וכ׳ left his",
+   "new": "<sup>c</sup> הניח ח׳ אמו וכ׳ left his",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 459:96; checked on the scan."
+  },
+  {
+   "page": "574",
+   "entry": "J00284",
+   "line": "574-33",
+   "card": "n-574-33",
+   "old": "y One of the world, as He needs no he",
+   "new": "y One of the world; as He needs no he",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 574:33; checked on the scan."
+  },
+  {
+   "page": "392",
+   "entry": "G00302",
+   "line": "392-42",
+   "card": "n-392-42",
+   "old": ". (Ms. O. ר׳ זיתאי, ed. omitted, v. R",
+   "new": ". (Ms. O. ר׳ זיתאי. ed. omitted, v. R",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 392:42; checked on the scan."
+  },
+  {
+   "page": "273",
+   "entry": "C01403",
+   "line": "273-58",
+   "card": "n-273-58",
+   "old": "<i class=\"bn\">Nithpa</i> <span class=\"bf\">נִתְגָּרֵשׁ, </span> <span class=\"s\">",
+   "new": "<i class=\"bn\">Nithpa</i>. <span class=\"bf\">נִתְגָּרֵשׁ </span> <span class=\"s\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 273:58; checked on the scan."
+  },
+  {
+   "page": "350",
+   "entry": "E00499",
+   "line": "350-24",
+   "card": "n-350-24",
+   "old": "<sup>d</sup> bot. דבנן דה׳ Palestine ",
+   "new": "<sup>d</sup> bot. רבנן דה׳ Palestine ",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 350:24; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "288",
+   "entry": "D00341",
+   "line": "288-81",
+   "card": "n-288-81",
+   "old": "0<sup>b</sup></a> בל הדָּר בא\"י whoev",
+   "new": "0<sup>b</sup></a> כל הדָּר בא\"י whoev",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 288:81; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "174",
+   "entry": "B00885",
+   "line": "174-9",
+   "card": "n-174-9",
+   "old": "from); a. fr.—Pl. כַּלָּנִין. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Mishnah_Shabbat.4.2\">",
+   "new": "from); a. fr.—Pl. בַּלָּנִין. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Mishnah_Shabbat.4.2\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 174:9; checked on the scan."
+  },
+  {
+   "page": "475",
+   "entry": "H01144",
+   "line": "475-73",
+   "card": "n-475-73",
+   "old": "lk. Jer. 271</a> שהָמְדוּ). <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Kohelet_Rabbah.9.7.1\">",
+   "new": "lk. Jer. 271</a> שחָמְדוּ). <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Kohelet_Rabbah.9.7.1\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 475:73; checked on the scan."
+  },
+  {
+   "page": "472",
+   "entry": "H01109",
+   "line": "472-88",
+   "card": "n-472-88",
+   "old": "</a>) מי כתיב ח׳ להם ה׳ מהם וכ׳ is it wr",
+   "new": "</a>) מי כתיב ח׳ להם ח׳ מהם וכ׳ is it wr",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 472:88; checked on the scan."
+  },
+  {
+   "page": "527",
+   "entry": "I00235",
+   "line": "527-13",
+   "card": "n-527-13",
+   "old": "els. Ib. (ref. to סֵעַ: <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Exodus.14.10\">",
+   "new": "els. Ib. (ref. to נֹסֵעַ, <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Exodus.14.10\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 527:13; checked on the scan."
+  },
+  {
+   "page": "475",
+   "entry": "H01134",
+   "line": "475-4",
+   "card": "n-475-4",
+   "old": " 36</a> יצא ח׳ מפוהם Ḥ. came out (of ",
+   "new": " 36</a> יצא ח׳ מפוחם Ḥ. came out (of ",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 475:4; checked on the scan."
+  },
+  {
+   "page": "314",
+   "entry": "D00912",
+   "line": "314-84",
+   "card": "n-314-84",
+   "old": " ed. Lag. (oth. edעין . <a class=\"x\" href=\"#P00601\">.</a>); a. fr.—<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Beitzah.22a.13\">",
+   "new": " ed. Lag. (oth. ed. .. עין); a. fr.—<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Beitzah.22a.13\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 314:84; checked on the scan."
+  },
+  {
+   "page": "182",
+   "entry": "B01054",
+   "line": "182-35",
+   "card": "m3-182-36",
+   "old": "</a> ואִבְּעוּל כמה וכ׳, (Ms. M. ואיבעיל) ",
+   "new": "</a> ואִבְּעוּל כמה, וכ׳ (Ms. M. ואיבעיל) ",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 182:35; checked on the scan."
+  },
+  {
+   "page": "294",
+   "entry": "D00470",
+   "line": "294-96",
+   "card": "m3-294-96",
+   "old": "e gentile prophets בחצי ד׳ only with",
+   "new": "e gentile prophets, בחצי ד׳ only with",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 294:96; checked on the scan."
+  },
+  {
+   "page": "542",
+   "entry": "I00598",
+   "line": "542-34",
+   "card": "m7-542-34",
+   "old": "2<sup>a</sup></a> … וטְעוּנַיְּיהוּ וכ׳ דרמי when they themsel",
+   "new": "2<sup>a</sup></a> דרמי .. וטְעוּנַיְּיהוּ וכ׳ when they themsel",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 542:34; checked on the scan."
+  },
+  {
+   "page": "79",
+   "entry": "A02061",
+   "line": "79-47",
+   "card": "spaces",
+   "old": "(<i>above</i>)<i>;we have been taugh",
+   "new": "(<i>above</i>)<i>; we have been taugh",
+   "why": "A space the book has (the user, 25-26 Dec 2026), line 79:47."
+  },
+  {
+   "page": "22",
+   "entry": "A00565",
+   "line": "22-59",
+   "card": "spaces",
+   "old": "l. <i>Odikutha</i>(h. ציץ) . <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_of_II_Chronicles.20.16\">",
+   "new": "l. <i>Odikutha</i> (h. ציץ) . <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_of_II_Chronicles.20.16\">",
+   "why": "A space the book has (the user, 25-26 Dec 2026), line 22:59."
+  },
+  {
+   "page": "111",
+   "entry": "A02891",
+   "line": "111-88",
+   "card": "spaces",
+   "old": "<i>contraction</i>(h. עֶצֶר) . <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Bekhorot.21b.4\">",
+   "new": "<i>contraction</i> (h. עֶצֶר) . <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Bekhorot.21b.4\">",
+   "why": "A space the book has (the user, 25-26 Dec 2026), line 111:88."
+  },
+  {
+   "page": "477",
+   "entry": "H01190",
+   "line": "477-84",
+   "card": "spaces",
+   "old": "<i>strong leaven</i>(h. שְׂאֹר) ; <i>l",
+   "new": "<i>strong leaven</i> (h. שְׂאֹר) ; <i>l",
+   "why": "A space the book has (the user, 25-26 Dec 2026), line 477:84."
+  },
+  {
+   "page": "480",
+   "entry": "H01222",
+   "line": "480-3",
+   "card": "spaces",
+   "old": "<i>wine </i>(b. h.חֶמֶר) . <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Onkelos_Numbers.6.3\">",
+   "new": "<i>wine </i>(b. h. חֶמֶר) . <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Onkelos_Numbers.6.3\">",
+   "why": "A space the book has (the user, 25-26 Dec 2026), line 480:3."
+  },
+  {
+   "page": "599",
+   "entry": "J00675",
+   "line": "599-66",
+   "card": "spaces",
+   "old": "<span class=\"bf\">הִתְיַישֵּׁב </span> <span class=\"s\">",
+   "new": "<span class=\"bf\">הִתְיַישֵּׁב</span> <span class=\"s\">",
+   "why": "A space the book has (the user, 25-26 Dec 2026), line 599:66."
+  },
+  {
+   "page": "445",
+   "entry": "H00556",
+   "line": "445-98",
+   "card": "m6-445-98-2",
+   "old": "ng possession, posession, usucaption",
+   "new": "ng possession, possession, usucaption",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 445:98; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "293",
+   "entry": "D00443",
+   "line": "293-84",
+   "card": "m3-293-84-2",
+   "old": " if</i>. Y. R. Hasḥ. I, 56<sup>b</sup>",
+   "new": " if</i>. Y. R. Hash. I, 56<sup>b</sup>",
+   "why": "A misprint of the 1903 book, mended (the user, review page, 26-27 Dec 2026), line 293:84; kept in Jastrow-Notes, book_misprints.json."
+  },
+  {
+   "page": "405",
+   "entry": "G00548",
+   "line": "405-50",
+   "card": "m6-405-50q",
+   "old": "</span> <span class=\"hn\">I</span> <span class=\"lk\"> ch. = זֶמֶר</span> <span class=\"hn\">I</span><span class=\"ss\"><span class=\"s\"><span class=\"d\">—זְנֵי ז׳ (זַיְינ",
+   "new": "</span> <span class=\"lk\"> ch. = זֶמֶר</span> <span class=\"hn\">I</span><span class=\"ss\"><span class=\"s\"><span class=\"d\">.—זְנֵי ז׳ (זַיְינ",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 405:50; checked on the scan."
+  },
+  {
+   "page": "503",
+   "entry": "H01700",
+   "line": "503-3",
+   "card": "m6-503-3q",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Jerusalem_Talmud_Yevamot.1.1.6\">Y. Yeb. I. beg. 2<sup>b</sup>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Jerusalem_Talmud_Yevamot.1.1.6\">Y. Yeb. I, beg. 2<sup>b</sup>",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 503:3; checked on the scan."
+  },
+  {
+   "page": "107",
+   "entry": "A02789",
+   "line": "107-76",
+   "card": "m3-107-76",
+   "old": "6<sup>a</sup></a> ואפי׳ נפל א—וֹ לתוכו Ms. M. (read נפלה",
+   "new": "6<sup>a</sup></a> <span class=\"h\">ואפי׳ נפל א—וֹ לתוכו</span> Ms. M. (read נפלה",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 107:76; checked on the scan."
+  },
+  {
+   "page": "314",
+   "entry": "D00912",
+   "line": "314-84",
+   "card": "n-314-84",
+   "old": "d. Lag. (oth. ed. .. עין); a. fr.—<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Beitzah.22a.13\">",
+   "new": "d. Lag. (oth. ed. <span class=\"h\">.. עין</span>); a. fr.—<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Beitzah.22a.13\">",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 314:84; checked on the scan."
+  },
+  {
+   "page": "421",
+   "entry": "H00107",
+   "line": "421-60",
+   "card": "m6-421-60",
+   "old": " unclean &amp;c.—<a class=\"x\" href=\"#M00001\">מ׳</a> (לקרקע) <i>fixed, immovab",
+   "new": " unclean &amp;c.—<span class=\"h\"><a class=\"x\" href=\"#M00001\">מ׳</a> (לקרקע)</span> <i>fixed, immovab",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 421:60; checked on the scan."
+  },
+  {
+   "page": "339",
+   "entry": "E00247",
+   "line": "339-75",
+   "card": "l6-339-75",
+   "old": "אהן מסכינא הׄבׄ הַוְֹֹנָֹךְ מיניה here is t",
+   "new": "אהן מסכינא הׄבׄ הַׄוְׄנָׄךְ מיניה here is t",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 339:75; checked on the scan."
+  },
+  {
+   "page": "366",
+   "entry": "E00833",
+   "line": "366-23",
+   "card": "m6-366-23",
+   "old": "<a class=\"x\" href=\"#E00829\">הַרְיֹּופַנִּין</a>) <i>a ",
+   "new": "<a class=\"x\" href=\"#E00829\">הַרְדּוֹפַנִּין</a>) <i>a ",
+   "why": "The book, against the digital text (the user, review page, answers of 26-27 Dec 2026), line 366:23; checked on the scan."
+  },
+  {
+   "page": "302",
+   "entry": "D00642",
+   "line": "302-19",
+   "card": "sef27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Mishnah_Bava_Batra.10.2\">ib. X, 2</a> דאינון). <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Jerusalem_Talmud_Bava_Metzia.5.3.2\">",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Mishnah_Bava_Batra.10.2\">ib. 2</a> דאינון). <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Jerusalem_Talmud_Bava_Metzia.5.3.2\">",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 302:19."
+  },
+  {
+   "page": "313",
+   "entry": "D00897",
+   "line": "313-92",
+   "card": "sef27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Kiddushin.28b.4\">Ib. 28<sup>b</sup></a> ה",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Kiddushin.28b.4\">Ib.<sup>b</sup></a> ה",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 313:92."
+  },
+  {
+   "page": "324",
+   "entry": "D01098",
+   "line": "324-1",
+   "card": "sef27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Deuteronomy.25.4\">Targ. Y. I Deut. XXV, 4</a>, <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.25.4\">Targ. Y. II, Deut. XXV, 4</a>.",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Deuteronomy.25.4\">Targ. Y. I,</a><a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.25.4\"> II Deut. XXV, 4</a>.",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 324:1."
+  },
+  {
+   "page": "324",
+   "entry": "D01113",
+   "line": "324-72",
+   "card": "sef27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Bava_Metzia.22b\">ib. 22<sup>b</sup></a>.</span>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Bava_Metzia.22b\">ib.<sup>b</sup></a>.</span>",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 324:72."
+  },
+  {
+   "page": "339",
+   "entry": "E00242",
+   "line": "339-44",
+   "card": "sef27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Kiddushin.72b.3\">Ib. 72<sup>b</sup></a>; ",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Kiddushin.72b.3\">Ib.<sup>b</sup></a>; ",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 339:44."
+  },
+  {
+   "page": "340",
+   "entry": "E00264",
+   "line": "340-35",
+   "card": "sef27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Bava_Batra.4b.6\">Ib. 4<sup>b</sup></a> ה",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Bava_Batra.4b.6\">Ib.<sup>b</sup></a> ה",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 340:35."
+  },
+  {
+   "page": "343",
+   "entry": "E00321",
+   "line": "343-6",
+   "card": "sef27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Shabbat.39b.1\">Ib. 39<sup>b</sup></a> ב",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Shabbat.39b.1\">Ib.<sup>b</sup></a> ב",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 343:6."
+  },
+  {
+   "page": "360",
+   "entry": "E00715",
+   "line": "360-17",
+   "card": "sef27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Gittin.12b.14\">Ib. 12<sup>b</sup></a> ל",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Gittin.12b.14\">Ib.<sup>b</sup></a> ל",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 360:17."
+  },
+  {
+   "page": "360",
+   "entry": "E00726",
+   "line": "360-93",
+   "card": "sef27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Mishnah_Nedarim.5.7\">ib. V, 7</a>) שהיתה בה׳ w",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Mishnah_Nedarim.5.7\">ib. 7</a>) שהיתה בה׳ w",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 360:93."
+  },
+  {
+   "page": "371",
+   "entry": "E00957",
+   "line": "371-59",
+   "card": "sef27",
+   "old": "he Sabbath (Mish. ib. XVII, 1); Bab. ib.",
+   "new": "he Sabbath (Mish. XVII, 1); Bab. ib.",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 371:59."
+  },
+  {
+   "page": "402",
+   "entry": "G00501",
+   "line": "402-34",
+   "card": "sef27",
+   "old": "</sup></a> bot. Ib. 44<sup>a</sup> bot. ",
+   "new": "</sup></a> bot. Ib.<sup>a</sup> bot. ",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 402:34."
+  },
+  {
+   "page": "406",
+   "entry": "G00572",
+   "line": "406-32",
+   "card": "sef27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Pesachim.87b.5\">ib. 87<sup>b</sup></a> ו",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Pesachim.87b.5\">ib.<sup>b</sup></a> ו",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 406:32."
+  },
+  {
+   "page": "407",
+   "entry": "G00582",
+   "line": "407-7",
+   "card": "sef27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Pesachim.87b\">ib. 87<sup>b</sup></a> ו",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Pesachim.87b\">ib.<sup>b</sup></a> ו",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 407:7."
+  },
+  {
+   "page": "448",
+   "entry": "H00603",
+   "line": "448-24",
+   "card": "sef27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Obadiah.1.5\">Targ. Ob. I, 5</a>; a. e.</span>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Obadiah.1.5\">Targ. Ob. 5</a>; a. e.</span>",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 448:24."
+  },
+  {
+   "page": "449",
+   "entry": "H00616",
+   "line": "449-41",
+   "card": "sef27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Shabbat.56b.16\">ib. 56<sup>b</sup></a> ו",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Shabbat.56b.16\">ib.<sup>b</sup></a> ו",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 449:41."
+  },
+  {
+   "page": "452",
+   "entry": "H00686",
+   "line": "452-67",
+   "card": "sef27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Leviticus.13.4\">Targ. Y. Lev. XIII, 4</a> (",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Leviticus.13.4\">Targ. Lev. XIII, 4</a> (",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 452:67."
+  },
+  {
+   "page": "460",
+   "entry": "H00873",
+   "line": "460-18",
+   "card": "sef27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Bava_Batra.38b.1\">Ib. 38<sup>b</sup></a> י",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Bava_Batra.38b.1\">Ib.<sup>b</sup></a> י",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 460:18."
+  },
+  {
+   "page": "472",
+   "entry": "H01109",
+   "line": "472-84",
+   "card": "sef27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Yevamot.102b.15\">Ib. 102<sup>b</sup></a> ש",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Yevamot.102b.15\">Ib.<sup>b</sup></a> ש",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 472:84."
+  },
+  {
+   "page": "509",
+   "entry": "H01812",
+   "line": "509-39",
+   "card": "sef27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Bekhorot.30a.3\">Ib. 30<sup>a</sup></a> ח",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Bekhorot.30a.3\">Ib.<sup>a</sup></a> ח",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 509:39."
+  },
+  {
+   "page": "535",
+   "entry": "I00468",
+   "line": "535-73",
+   "card": "sef27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Taanit.3b.1\">Ib. 3<sup>b</sup></a> ט",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Taanit.3b.1\">Ib.<sup>b</sup></a> ט",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 535:73."
+  },
+  {
+   "page": "561",
+   "entry": "J00058",
+   "line": "561-71",
+   "card": "sef27",
+   "old": "<i>yabamim</i>. Ib. 52<sup>b</sup> התקדש",
+   "new": "<i>yabamim</i>. Ib.<sup>b</sup> התקדש",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 561:71."
+  },
+  {
+   "page": "571",
+   "entry": "J00240",
+   "line": "571-82",
+   "card": "sef27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Chullin.108b.4\">Ib. 108<sup>b</sup></a> י",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Chullin.108b.4\">Ib.<sup>b</sup></a> י",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 571:82."
+  },
+  {
+   "page": "594",
+   "entry": "J00597",
+   "line": "594-15",
+   "card": "sef27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Taanit.8a.14\">Ib. 8<sup>a</sup></a> א",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Taanit.8a.14\">Ib.<sup>a</sup></a> א",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 594:15."
+  },
+  {
+   "page": "595",
+   "entry": "J00616",
+   "line": "595-39",
+   "card": "sef27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Kiddushin.37a.13\">Ib. 37<sup>a</sup></a> מ",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Kiddushin.37a.13\">Ib.<sup>a</sup></a> מ",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 595:39."
+  },
+  {
+   "page": "277",
+   "entry": "D00072",
+   "line": "277-98",
+   "card": "sef27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Pesachim.37b\">Ib. 37<sup>b</sup></a></span></span></p>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Pesachim.37b\">Ib.<sup>b</sup></a>.</span></span></p>",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 277:98."
+  },
+  {
+   "page": "184",
+   "entry": "B01094",
+   "line": "184-57",
+   "card": "sef27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Obadiah.1.6\">Ob. I, 6</a>) קליפת ב׳ (",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Obadiah.1.6\">Obad. 6</a>) קליפת ב׳ (",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 184:57."
+  },
+  {
+   "page": "40",
+   "entry": "A01028",
+   "line": "40-34",
+   "card": "sef27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Moed_Katan.20b.3\">Ibid. 20<sup>b</sup></a> ר",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Moed_Katan.20b.3\">Ibid.<sup>b</sup></a> ר",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 40:34."
+  },
+  {
+   "page": "44",
+   "entry": "A01121",
+   "line": "44-27",
+   "card": "sef27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Deuteronomy.14.13\">Targ. Y. I Deut. XIV, 13</a>, <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.14.13\">Targ. Y. II, Deut. XIV, 13</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jonathan_on_Deuteronomy.14.13\">Targ. Y. I,</a><a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.14.13\"> II Deut. XIV, 13</a>",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 44:27."
+  },
+  {
+   "page": "428",
+   "entry": "H00227",
+   "line": "428-28",
+   "card": "sef27",
+   "old": "ּנִין. Targ. Y. II. <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Deuteronomy.32.17\">",
+   "new": "ּנִין. Targ. Y. II <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Deuteronomy.32.17\">",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 428:28."
+  },
+  {
+   "page": "488",
+   "entry": "H01396",
+   "line": "488-36",
+   "card": "sef27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.50.19\">Targ. Y. II, Gen. L, 19</a> חַ",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.50.19\">Targ. Y. II Gen. L, 19</a> חַ",
+   "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 488:36."
   }
  ]
 }

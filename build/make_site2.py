@@ -587,6 +587,27 @@ for p in pages:
 assert not LATE, ("late_fixes.json: no such page", list(LATE))
 for p in pages: p["html"] = holam_vav(p["html"])
 
+# The mark after a shortened Hebrew word is a geresh, as in the book; in 2,075 places the digital text has an English
+# apostrophe instead ("וכ'"). Approved by the user on 26 Dec 2026 (card p6-geresh) for the whole site.
+GERESH = True
+_AFTER_HEB = re.compile("[\u05D0-\u05EA][\u0591-\u05BD\u05BF-\u05C7\u0307]*(')(?![\u05D0-\u05EA'])")
+
+
+def geresh(h):
+    ch, i = [], 0
+    while i < len(h):
+        if h[i] == "<":
+            if re.match(r"</?(?:p|div)\b", h[i:]): ch.append(-1)      # a new paragraph is no next letter
+            i = h.index(">", i) + 1; continue
+        ch.append(i); i += 1
+    out = list(h)
+    for m in _AFTER_HEB.finditer("".join(h[k] if k >= 0 else "\n" for k in ch)): out[ch[m.start(1)]] = "\u05F3"
+    return "".join(out)
+
+
+if GERESH:
+    for p in pages: p["html"] = geresh(p["html"])
+
 # The book has no space before a comma, semicolon, colon, stop or closing bracket; the page has one after nearly every
 # headword and after a numbered reference ("אַף II , nose"), 11,379 in all. Approved by the user on 26 Dec 2026 (card c-comma). Where a word is missing before the mark (". .", "(b. h. ,") the gap stays as it is.
 CLOSE_MARKS = True
