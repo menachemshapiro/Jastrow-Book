@@ -8,6 +8,8 @@
 #   5. everything is sent
 # usage: bash build/audit/next_pages.sh FIRST LAST
 # What is done is kept: if it stops, run the same command again and it goes on from there.
+# KRAKEN=r7 bash build/audit/next_pages.sh ... : kraken r7 reads them instead (train_r7.sh), once its scores are better than
+# r6's. The files and the reader keep the name kraken_r6, for all that comes after; the page's kraken_r6.model says which it was.
 # If it can't tell which files the r6 models are, give them: K_EVEN=/path K_ODD=/path bash build/audit/next_pages.sh ...
 set -euo pipefail
 cd "$(dirname "$0")/../.."
@@ -34,11 +36,16 @@ if len(got) != 1:
 print(got.pop())
 PY
 }
+KRAKEN=${KRAKEN:-r6}
+if [ "$KRAKEN" != r6 ]; then                                         # a later training: its folder holds one finished model a half
+  for h in even odd; do set -- "$W/kraken/$KRAKEN/model_$h"/best_*.safetensors
+    [ $# = 1 ] && [ -e "$1" ] || { echo "kraken $KRAKEN: no finished model, or more than one, in $W/kraken/$KRAKEN/model_$h"; exit 1; }
+    if [ $h = even ]; then K_EVEN=${K_EVEN:-$1}; else K_ODD=${K_ODD:-$1}; fi; done; set -- "$first" "$last"; fi
 K_EVEN=${K_EVEN:-$(find_model even)} || { echo "Give the model: K_EVEN=/path bash $0 $first $last"; exit 1; }
 K_ODD=${K_ODD:-$(find_model odd)} || { echo "Give the model: K_ODD=/path bash $0 $first $last"; exit 1; }
 for f in "$K_EVEN" "$K_ODD" "$SEG" "$W/ocrtrain/models/jline_even_eng_r6.traineddata" "$W/ocrtrain/models/jline_odd_eng_r6.traineddata"; do
   [ -e "$f" ] || { echo "Not found: $f"; exit 1; }; done
-say "kraken r6 even: $K_EVEN"; say "kraken r6 odd:  $K_ODD"
+say "kraken $KRAKEN even: $K_EVEN"; say "kraken $KRAKEN odd:  $K_ODD"
 
 pages=(); skipped=()
 for p in $(seq "$first" "$last"); do d=$(printf '%s/p%04d' "$P" "$p")
@@ -58,11 +65,11 @@ printf '%s\n' "${pages[@]}" | nice xargs -P "$jobs" -I{} bash -c 'seg "$@"' _ "$
 say "1b. lines cut off on the left made whole"
 nice python3 build/audit/widen_lines.py --pages "$first-$last" || say "NOT widened: the pages go on as they were cut"
 
-say "2. kraken r6 reads them"
+say "2. kraken $KRAKEN reads them"
 rd() { d=$(printf '%s/p%04d' "$1" "$4"); [ -e "$d/kraken_mccatmus.xml" ] || exit 0; [ -e "$d/kraken_r6.xml" ] && exit 0
   if [ $(($4 % 2)) = 1 ]; then m=$2; h=even; else m=$3; h=odd; fi
   python3 build/audit/kraken_eval.py read --model "$m" --name "r6_next_$h" --pages "$4" --into kraken_r6.part.xml --threads 3 \
-    && mv "$d/kraken_r6.part.xml" "$d/kraken_r6.xml" || echo "p. $4 FAILED"; }
+    && mv "$d/kraken_r6.part.xml" "$d/kraken_r6.xml" && echo "$m" > "$d/kraken_r6.model" || echo "p. $4 FAILED"; }
 export -f rd
 printf '%s\n' "${pages[@]}" | nice xargs -P "$jobs" -I{} bash -c 'rd "$@"' _ "$P" "$K_EVEN" "$K_ODD" {}
 

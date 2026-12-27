@@ -80,6 +80,7 @@ def label(P, a, b, end, X, R, points):
     cl = [x for _, x in sorted(enumerate(cl), key=lambda q: (q[1][0], q[0]))]
     s = "".join(unicodedata.normalize("NFD", c)[::-1] if r and len(c) > 1 and c != "..." else unicodedata.normalize("NFD", c) for _, c, r in cl)
     s = re.sub(r"\s+", " ", s).strip()
+    s = re.sub(r" (?=[,;:)\]])", "", s)                         # the space that follows a Hebrew word at the line's start, drawn before its comma
     s = re.sub(r"\bi\.e\.", "i. e.", re.sub(r"\be\.g\.", "e. g.", s))
     return (s.rstrip("-\u2010") + end) if end else s
 
