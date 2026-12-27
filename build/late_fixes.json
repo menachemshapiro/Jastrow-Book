@@ -22910,6 +22910,438 @@
    "old": " טִינּוֹפוֹת, טִנּ'</span><i>worthles",
    "new": " טִינּוֹפוֹת, טִנּ׳ </span><i>worthles",
    "why": "The book, against the digital text: a comma, stop, semicolon, space or hyphen, plain on the enlarged scan (the user, 27 Dec 2026: fill these in without asking), line 533:5."
+  },
+  {
+   "page": "7",
+   "entry": "A00160",
+   "line": "7-20",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Leviticus.10.19\">Targ. Y. II, Lev. X, 19</a> <a class=\"x\" href=\"#A00130\">",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Leviticus.10.19\">Targ. Y. II Lev. X, 19</a> <a class=\"x\" href=\"#A00130\">",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 7:20."
+  },
+  {
+   "page": "30",
+   "entry": "A00785",
+   "line": "30-84",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.10.2\">Targ. Y. II, Gen. X, 2</a> <a class=\"x\" href=\"#A02262\">",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.10.2\">Targ. Y. II Gen. X, 2</a> <a class=\"x\" href=\"#A02262\">",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 30:84."
+  },
+  {
+   "page": "86",
+   "entry": "A02256",
+   "line": "86-11",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.38.25\">Targ. Y. II, Gen. XXXVIII, 25</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.38.25\">Targ. Y. II Gen. XXXVIII, 25</a>",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 86:11."
+  },
+  {
+   "page": "86",
+   "entry": "A02267",
+   "line": "86-101",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Leviticus.7.30\">Targ. Y. II, Lev. VII, 30</a> ",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Leviticus.7.30\">Targ. Y. II Lev. VII, 30</a> ",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 86:101."
+  },
+  {
+   "page": "93",
+   "entry": "A02430",
+   "line": "93-28",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.10.3\">Targ. Y. II, Gen. X, 3</a>; <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/I_Chronicles.1.6\">",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.10.3\">Targ. Y. II Gen. X, 3</a>; <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/I_Chronicles.1.6\">",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 93:28."
+  },
+  {
+   "page": "112",
+   "entry": "A02895",
+   "line": "112-4",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.40.16\">Targ. Y. II, Gen. XL, 16</a> ר",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.40.16\">Targ. Y. II Gen. XL, 16</a> ר",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 112:4."
+  },
+  {
+   "page": "132",
+   "entry": "A03397",
+   "line": "132-68",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.33.16\">Targ. Y. II, Deut. XXXIII, 16</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.33.16\">Targ. Y. II Deut. XXXIII, 16</a>",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 132:68."
+  },
+  {
+   "page": "183",
+   "entry": "B01066",
+   "line": "183-26",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.15.10\">Targ. Y. II, Deut. XV, 10</a> ",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.15.10\">Targ. Y. II Deut. XV, 10</a> ",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 183:26."
+  },
+  {
+   "page": "190",
+   "entry": "B01172",
+   "line": "190-11",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.10.3\">Targ. Y. II, Gen. X, 3</a>; <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_of_I_Chronicles.1.6\">",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.10.3\">Targ. Y. II Gen. X, 3</a>; <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_of_I_Chronicles.1.6\">",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 190:11."
+  },
+  {
+   "page": "198",
+   "entry": "B01353",
+   "line": "198-95",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.49.21\">Targ. Y. II, Gen. XLIX, 21</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.49.21\">Targ. Y. II Gen. XLIX, 21</a>",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 198:95."
+  },
+  {
+   "page": "200",
+   "entry": "B01373",
+   "line": "200-0",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.21.7\">Targ. Y. II, Gen. XXI, 7</a>.</span>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.21.7\">Targ. Y. II Gen. XXI, 7</a>.</span>",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 200:0."
+  },
+  {
+   "page": "212",
+   "entry": "C00210",
+   "line": "212-44",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.22.12\">Targ. Y. II, Deut. XXII, 12</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.22.12\">Targ. Y. II Deut. XXII, 12</a>",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 212:44."
+  },
+  {
+   "page": "222",
+   "entry": "C00408",
+   "line": "222-93",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Numbers.15.38\">Targ. Y. II, Num. XV, 38</a> ג",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Numbers.15.38\">Targ. Y. II Num. XV, 38</a> ג",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 222:93."
+  },
+  {
+   "page": "228",
+   "entry": "C00515",
+   "line": "228-56",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.14.12\">Targ. Y. II, Deut. XIV, 12</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.14.12\">Targ. Y. II Deut. XIV, 12</a>",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 228:56."
+  },
+  {
+   "page": "232",
+   "entry": "C00579",
+   "line": "232-50",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.32.33\">Targ. Y. II, Deut. XXXII, 33</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.32.33\">Targ. Y. II Deut. XXXII, 33</a>",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 232:50."
+  },
+  {
+   "page": "249",
+   "entry": "C00952",
+   "line": "249-50",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.49.26\">Targ. Y. II, Gen. XLIX, 26</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.49.26\">Targ. Y. II Gen. XLIX, 26</a>",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 249:50."
+  },
+  {
+   "page": "270",
+   "entry": "C01367",
+   "line": "270-76",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.10.3\">Targ. Y. II, Gen. X, 3</a>; <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_of_I_Chronicles.1.6\">",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.10.3\">Targ. Y. II Gen. X, 3</a>; <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_of_I_Chronicles.1.6\">",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 270:76."
+  },
+  {
+   "page": "290",
+   "entry": "D00390",
+   "line": "290-99",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Numbers.11.8\">Targ. Y. II, Num. XI, 8</a> אד",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Numbers.11.8\">Targ. Y. II Num. XI, 8</a> אד",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 290:99."
+  },
+  {
+   "page": "314",
+   "entry": "D00917",
+   "line": "314-102",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Numbers.34.15\">Targ. Y. II, Num. XXXIV, 15</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Numbers.34.15\">Targ. Y. II Num. XXXIV, 15</a>",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 314:102."
+  },
+  {
+   "page": "329",
+   "entry": "E00031",
+   "line": "329-40",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.44.19\">Targ. Y. II, Gen. XLIV, 19</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.44.19\">Targ. Y. II Gen. XLIV, 19</a>",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 329:40."
+  },
+  {
+   "page": "339",
+   "entry": "E00245",
+   "line": "339-50",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.14.5\">Targ. Y. II, Gen. XIV, 5</a> ב",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.14.5\">Targ. Y. II Gen. XIV, 5</a> ב",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 339:50."
+  },
+  {
+   "page": "362",
+   "entry": "E00747",
+   "line": "362-1",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.18.2\">Targ. Y. II, Gen. XVIII, 2</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.18.2\">Targ. Y. II Gen. XVIII, 2</a>",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 362:1."
+  },
+  {
+   "page": "380",
+   "entry": "G00076",
+   "line": "380-94",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Leviticus.24.12\">Targ. Y. II, Lev. XXIV, 12</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Leviticus.24.12\">Targ. Y. II Lev. XXIV, 12</a>",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 380:94."
+  },
+  {
+   "page": "384",
+   "entry": "G00124",
+   "line": "384-3",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.2.18\">Targ. Y. II, Gen. II, 18</a>; ",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.2.18\">Targ. Y. II Gen. II, 18</a>; ",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 384:3."
+  },
+  {
+   "page": "384",
+   "entry": "G00131",
+   "line": "384-32",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.15.14\">Targ. Y. II, Deut. XV, 14</a> ",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.15.14\">Targ. Y. II Deut. XV, 14</a> ",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 384:32."
+  },
+  {
+   "page": "398",
+   "entry": "G00449",
+   "line": "398-18",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.18.11\">Targ. Y. II, Deut. XVIII, 11</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.18.11\">Targ. Y. II Deut. XVIII, 11</a>",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 398:18."
+  },
+  {
+   "page": "410",
+   "entry": "G00653",
+   "line": "410-104",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Numbers.5.19\">Targ. Y. II, Num. V, 19</a> הִ",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Numbers.5.19\">Targ. Y. II Num. V, 19</a> הִ",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 410:104."
+  },
+  {
+   "page": "418",
+   "entry": "H00052",
+   "line": "418-67",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.27.23\">Targ. Y. II, Deut. XXVII, 23</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.27.23\">Targ. Y. II Deut. XXVII, 23</a>",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 418:67."
+  },
+  {
+   "page": "420",
+   "entry": "H00090",
+   "line": "420-57",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.22.10\">Targ. Y. II, Gen. XXII, 10</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.22.10\">Targ. Y. II Gen. XXII, 10</a>",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 420:57."
+  },
+  {
+   "page": "430",
+   "entry": "H00269",
+   "line": "430-38",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Leviticus.7.7\">Targ. Y. II, Lev. VII, 7</a> (",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Leviticus.7.7\">Targ. Y. II Lev. VII, 7</a> (",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 430:38."
+  },
+  {
+   "page": "442",
+   "entry": "H00509",
+   "line": "442-42",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Exodus.3.3\">Targ. Y. II, Ex. III, 3</a> (<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Exodus.1\">",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Exodus.3.3\">Targ. Y. II Ex. III, 3</a> (<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Exodus.1\">",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 442:42."
+  },
+  {
+   "page": "442",
+   "entry": "H00509",
+   "line": "442-42",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.12.6\">Targ. Y. II, Gen. XII, 6</a>; ",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.12.6\">Targ. Y. II Gen. XII, 6</a>; ",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 442:42."
+  },
+  {
+   "page": "443",
+   "entry": "H00529",
+   "line": "443-46",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Exodus.38.8\">Targ. Y. II, Ex. XXXVIII, 8</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Exodus.38.8\">Targ. Y. II Ex. XXXVIII, 8</a>",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 443:46."
+  },
+  {
+   "page": "446",
+   "entry": "H00561",
+   "line": "446-77",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.49.19\">Targ. Y. II, Gen. XLIX, 19</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.49.19\">Targ. Y. II Gen. XLIX, 19</a>",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 446:77."
+  },
+  {
+   "page": "454",
+   "entry": "H00717",
+   "line": "454-44",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.3.1\">Targ. Y. II, Deut. III, 1</a>;",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.3.1\">Targ. Y. II Deut. III, 1</a>;",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 454:44."
+  },
+  {
+   "page": "461",
+   "entry": "H00913",
+   "line": "461-91",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.28.27\">Targ. Y. II, Deut. XXVIII, 27</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.28.27\">Targ. Y. II Deut. XXVIII, 27</a>",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 461:91."
+  },
+  {
+   "page": "462",
+   "entry": "H00940",
+   "line": "462-99",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.37.33\">Targ. Y. II, Gen. XXXVII, 33</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.37.33\">Targ. Y. II Gen. XXXVII, 33</a>",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 462:99."
+  },
+  {
+   "page": "474",
+   "entry": "H01116",
+   "line": "474-36",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.49.21\">Targ. Y. II, Gen. XLIX, 21</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.49.21\">Targ. Y. II Gen. XLIX, 21</a>",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 474:36."
+  },
+  {
+   "page": "474",
+   "entry": "H01124",
+   "line": "474-70",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Numbers.20.26\">Targ. Y. II, Num. XX, 26</a> ו",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Numbers.20.26\">Targ. Y. II Num. XX, 26</a> ו",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 474:70."
+  },
+  {
+   "page": "488",
+   "entry": "H01396",
+   "line": "488-35",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.31.24\">Targ. Y. II, Deut. XXXI, 24</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.31.24\">Targ. Y. II Deut. XXXI, 24</a>",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 488:35."
+  },
+  {
+   "page": "488",
+   "entry": "H01396",
+   "line": "488-40",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Numbers.17.23\">Targ. Y. II, Num. XVII, 23</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Numbers.17.23\">Targ. Y. II Num. XVII, 23</a>",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 488:40."
+  },
+  {
+   "page": "537",
+   "entry": "I00499",
+   "line": "537-20",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.49.1\">Targ. Y. II, Gen. XLIX, 1</a> ",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.49.1\">Targ. Y. II Gen. XLIX, 1</a> ",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 537:20."
+  },
+  {
+   "page": "544",
+   "entry": "I00617",
+   "line": "544-85",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Numbers.13.23\">Targ. Y. II, Num. XIII, 23</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Numbers.13.23\">Targ. Y. II Num. XIII, 23</a>",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 544:85."
+  },
+  {
+   "page": "550",
+   "entry": "I00714",
+   "line": "550-65",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.49.1\">Targ. Y. II, Gen. XLIX, 1</a>.",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.49.1\">Targ. Y. II Gen. XLIX, 1</a>.",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 550:65."
+  },
+  {
+   "page": "554",
+   "entry": "I00812",
+   "line": "554-36",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.10.17\">Targ. Y. II, Gen. X, 17</a> (h",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.10.17\">Targ. Y. II Gen. X, 17</a> (h",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 554:36."
+  },
+  {
+   "page": "573",
+   "entry": "J00269",
+   "line": "573-57",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Numbers.31.50\">Targ. Y. II, Num. XXXI, 50</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Numbers.31.50\">Targ. Y. II Num. XXXI, 50</a>",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 573:57."
+  },
+  {
+   "page": "478",
+   "entry": "H01202",
+   "line": "478-45",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.18.1\">Targ. Y. II, Gen. XVIII, 1</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.18.1\">Targ. Y. II Gen. XVIII, 1</a>",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 478:45."
+  },
+  {
+   "page": "432",
+   "entry": "H00309",
+   "line": "432-11",
+   "card": "auto27",
+   "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.34.1\">Targ. Y. II, Deut. XXXIV, 1</a>",
+   "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Deuteronomy.34.1\">Targ. Y. II Deut. XXXIV, 1</a>",
+   "why": "The book, against the digital text: no comma after \"Y. II\", plain on the enlarged scan (the user, 27 Dec 2026), line 432:11."
   }
  ]
 }
