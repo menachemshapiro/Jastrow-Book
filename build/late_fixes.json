@@ -33067,6 +33067,150 @@
    "why": "The book's stop at the end of the entry, seen on the scan (27 Dec 2026), line 596:72."
   },
   {
+   "page": "118",
+   "entry": "A03061",
+   "line": "118-5",
+   "card": "stop",
+   "old": "<i>path</i></span></span></span><p ",
+   "new": "<i>path</i>.</span></span></span><p ",
+   "why": "The book's stop at the end of the paragraph, seen on the scan (27 Dec 2026), line 118:5."
+  },
+  {
+   "page": "168",
+   "entry": "",
+   "line": "168-40",
+   "card": "stop",
+   "old": "<i>cases of the T’fillin</i></span></span></span><p ",
+   "new": "<i>cases of the T’fillin</i>.</span></span></span><p ",
+   "why": "The book's stop at the end of the paragraph, seen on the scan (27 Dec 2026), line 168:40."
+  },
+  {
+   "page": "254",
+   "entry": "C01055",
+   "line": "254-80",
+   "card": "stop",
+   "old": "<sup>a</sup></span></span></span><p ",
+   "new": "<sup>a</sup>.</span></span></span><p ",
+   "why": "The book's stop at the end of the paragraph, seen on the scan (27 Dec 2026), line 254:80."
+  },
+  {
+   "page": "254",
+   "entry": "C01061",
+   "line": "254-94",
+   "card": "stop",
+   "old": "</sup></a></span></span></span><p ",
+   "new": "</sup></a>.</span></span></span><p ",
+   "why": "The book's stop at the end of the paragraph, seen on the scan (27 Dec 2026), line 254:94."
+  },
+  {
+   "page": "293",
+   "entry": "D00434",
+   "line": "293-38",
+   "card": "stop",
+   "old": "</sup></a></span></span></span><p ",
+   "new": "</sup></a>.</span></span></span><p ",
+   "why": "The book's stop at the end of the paragraph, seen on the scan (27 Dec 2026), line 293:38."
+  },
+  {
+   "page": "366",
+   "entry": "E00835",
+   "line": "366-33",
+   "card": "stop",
+   "old": "<sup>a</sup></span></span></span><p ",
+   "new": "<sup>a</sup>.</span></span></span><p ",
+   "why": "The book's stop at the end of the paragraph, seen on the scan (27 Dec 2026), line 366:33."
+  },
+  {
+   "page": "379",
+   "entry": "G00045",
+   "line": "379-42",
+   "card": "stop",
+   "old": "</sup></a></span></span></span><p ",
+   "new": "</sup></a>.</span></span></span><p ",
+   "why": "The book's stop at the end of the paragraph, seen on the scan (27 Dec 2026), line 379:42."
+  },
+  {
+   "page": "391",
+   "entry": "G00277",
+   "line": "391-24",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#B01359\">בָּשַׁל</a></span></span></span><p ",
+   "new": "<a class=\"x\" href=\"#B01359\">בָּשַׁל</a>.</span></span></span><p ",
+   "why": "The book's stop at the end of the paragraph, seen on the scan (27 Dec 2026), line 391:24."
+  },
+  {
+   "page": "448",
+   "entry": "H00607",
+   "line": "448-43",
+   "card": "stop",
+   "old": "<sup>a</sup></span></span></span><p ",
+   "new": "<sup>a</sup>.</span></span></span><p ",
+   "why": "The book's stop at the end of the paragraph, seen on the scan (27 Dec 2026), line 448:43."
+  },
+  {
+   "page": "471",
+   "entry": "H01082",
+   "line": "471-13",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H01049\">חַלִּים</a></span></span></span><p ",
+   "new": "<a class=\"x\" href=\"#H01049\">חַלִּים</a>.</span></span></span><p ",
+   "why": "The book's stop at the end of the paragraph, seen on the scan (27 Dec 2026), line 471:13."
+  },
+  {
+   "page": "478",
+   "entry": "H01202",
+   "line": "478-38",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#H00369\">חוּם</a></span></span></span><p ",
+   "new": "<a class=\"x\" href=\"#H00369\">חוּם</a>.</span></span></span><p ",
+   "why": "The book's stop at the end of the paragraph, seen on the scan (27 Dec 2026), line 478:38."
+  },
+  {
+   "page": "488",
+   "entry": "H01398",
+   "line": "488-72",
+   "card": "stop",
+   "old": "</sup></a></span></span></span><p ",
+   "new": "</sup></a>.</span></span></span><p ",
+   "why": "The book's stop at the end of the paragraph, seen on the scan (27 Dec 2026), line 488:72."
+  },
+  {
+   "page": "516",
+   "entry": "I00042",
+   "line": "516-47",
+   "card": "stop",
+   "old": "<a class=\"x\" href=\"#M00963\">מַטְבְּחַיָּיא</a></span></span></span><p ",
+   "new": "<a class=\"x\" href=\"#M00963\">מַטְבְּחַיָּיא</a>.</span></span></span><p ",
+   "why": "The book's stop at the end of the paragraph, seen on the scan (27 Dec 2026), line 516:47."
+  },
+  {
+   "page": "517",
+   "entry": "I00062",
+   "line": "517-51",
+   "card": "stop",
+   "old": "<i>Tahăroth</i></span></span></span><p ",
+   "new": "<i>Tahăroth</i>.</span></span></span><p ",
+   "why": "The book's stop at the end of the paragraph, seen on the scan (27 Dec 2026), line 517:51."
+  },
+  {
+   "page": "549",
+   "entry": "I00696",
+   "line": "549-71",
+   "card": "stop",
+   "old": "<i>trimmed</i></span></span></span><p ",
+   "new": "<i>trimmed</i>.</span></span></span><p ",
+   "why": "The book's stop at the end of the paragraph, seen on the scan (27 Dec 2026), line 549:71."
+  },
+  {
+   "page": "562",
+   "entry": "J00071",
+   "line": "562-48",
+   "card": "stop",
+   "old": "<sup>a</sup></span></span></span><p ",
+   "new": "<sup>a</sup>.</span></span></span><p ",
+   "why": "The book's stop at the end of the paragraph, seen on the scan (27 Dec 2026), line 562:48."
+  },
+  {
    "page": "560",
    "entry": "J00037",
    "line": "560-75",
