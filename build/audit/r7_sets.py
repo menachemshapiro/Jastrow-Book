@@ -9,7 +9,7 @@
 sets     work/kraken/r7_cut/pNNNN: copies of pp. 1-300's line cuts, with the lines cut off on the left made whole
          (widen_lines.py; the pages' own files are not touched); then kraken's PAGE XML from the labels:
          DIR/even, DIR/odd to train on (a line of weight 3 stands --weight times), DIR/val_even, DIR/val_odd once each.
-         Pp. 151-160 and the lines of --hold are left out. With --points the outlines reach 10 pixels lower, so that
+         Pp. 151-160, the lines of --hold and the book's own misprints (misprints.py) are left out. With --points the outlines reach 10 pixels lower, so that
          the points under the letters are whole, and pp. 151-160 get such a file too, kraken_r7p_in.xml, to be read in the test.
 letters  a model's reading of pages of the other half against the labels: letters wrong, and the confusions of
          dalet / resh and the other look-alikes. Pages it was not trained on, so the numbers of two models compare.
@@ -58,7 +58,10 @@ def lower(ln, q, by):
 
 def sets(a):
     import paths
+    import misprints
     L = labels(a.labels); hold = set(json.load(open(a.hold))) if a.hold else set()
+    never = misprints.lines(); print("left out now, though they have a label: %d (misprints of the book, or left out by hand)" % sum(v["id"] in never for x in L.values() for v in x.values()))
+    hold |= {x.replace("-", ":") for x in never}       # also when the labels were made before a misprint was found
     pages = sorted(int(p) for p in L if int(p) <= 300); C = cuts(pages, paths.WORK); n = collections.Counter()
     ET.register_namespace("", NS)
     for p in pages:

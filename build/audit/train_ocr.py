@@ -94,12 +94,15 @@ def prepare(spec, clear=True):
     CO.CM, CO.HCM = OM.build(os.path.join(AUDIT, "pages"), marks)
     real_errors = {((m.get("finding") or {}).get("page"), (m.get("finding") or {}).get("eid")) for m in marks.values()
                    if m.get("verdict") == "error"}
+    import misprints                             # no line numbers here, only words: an entry with a misprint is left out whole,
+    real_errors |= misprints.entries()           # and where the entry is not known, the page
+    no_pages = {str(x["page"]) for x in misprints.items() if not x.get("entry")}
     gt = {k: os.path.join(ROOT, "gt", k) for k in ("eng", "heb")}
     for d in gt.values():
         if clear and os.path.isdir(d): shutil.rmtree(d)
         os.makedirs(d, exist_ok=True)
     n_lat = n_heb = 0
-    pages = page_list(spec)
+    pages = [p for p in page_list(spec) if p not in no_pages]
     print("preparing training pairs from %d page(s)..." % len(pages))
     for pid in pages:
         wd = os.path.join(AUDIT, "pages", "p%04d" % int(pid))

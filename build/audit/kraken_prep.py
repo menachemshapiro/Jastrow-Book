@@ -495,6 +495,9 @@ def main():
     ap.add_argument("--out", default=os.path.join(paths.WORK, "kraken", "train"))
     a = ap.parse_args()
     if a.hold: HOLD_LINES.update(json.load(open(a.hold)))
+    if a.cmd == "export":                      # the book's misprints are never learned from; tess_lines.py comes through here too
+        import misprints
+        HOLD_LINES.update(x.replace("-", ":") for x in misprints.lines())
     {"plan": cmd_plan, "gemini": cmd_gemini, "review": cmd_review, "export": cmd_export}[a.cmd](a)
 
 

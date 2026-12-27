@@ -6,8 +6,8 @@
 
 --site       a checkout with the approved corrections in it (data/)
 --findings   check_pages.py's findings on that same site: lines with an open difference are left out
---leave-out  a JSON list of line ids more: misprints of the 1903 book (the site is right there and the picture is not),
-             lines still waiting for the user's answer
+--leave-out  a JSON list of line ids more. The misprints of the 1903 book (the site is right there and the picture is not)
+             and the lines left out by hand are always left out: misprints.py
 
 A line's place in the text is taken only where both r6 readers, each on its own, chose the same run of words. The order
 of the letters is not computed by rule: each page is laid out in a browser with the site's own markup, and the letters
@@ -132,6 +132,8 @@ def main():
     W = LE.Work.__new__(LE.Work); W.book, W.pages, W.marks, W.lines = book, {}, {}, {i: dict(l, site=l.get("site") or "") for i, l in L.items()}
     with tempfile.NamedTemporaryFile("w", suffix=".json") as f, contextlib.redirect_stdout(io.StringIO()): recs = LE.propose(W, f.name)
     why = collections.Counter(); bad = set(json.load(open(a.leave_out))) if a.leave_out else set()
+    import misprints; bad |= misprints.lines()          # always: the book's own misprints and what is left out by hand
+    for x in misprints.unplaced(lo, hi): sys.exit("STOPPED: a misprint on p. %s has no line yet (%s): add it in book_misprints.json first" % (x["page"], x["book"]))
     # a finding shuts its line out; but a headword neither reader saw whole was cut off in the picture, and widen_lines.py mends that
     for x in json.load(open(os.path.expanduser(a.findings), encoding="utf-8")):
         if x["kind"] in ("points", "worn", "alike"): continue

@@ -12,6 +12,7 @@
 # What is new against r6 (Jastrow-Notes, line-ends/HANDOFF_LINE_ENDS.md, 6 D):
 #   - labels.py: the text of each line from the site with the approved corrections, in the order the letters stand in
 #     the book, with the book's number of dots; the book's own misprints and all open places left out
+#     (again when the training files are made: misprints.py, the one list Jastrow-Notes/line-ends/book_misprints.json)
 #   - the 764 lines whose headword was cut off on the left are made whole
 #   - lines where r6 or Tesseract took a letter for its look-alike (dalet / resh above all) stand twice
 # Each half learns from its own pages (even / odd) and is tested on the other's. Pp. 151-160 and the Greek test are kept out.
@@ -32,6 +33,7 @@ if [ "$what" != run ]; then
   for u in next-pages train-r7 kraken-r6 tess-r6; do systemctl --user is-active --quiet $u.scope && no "$u is running. Let it finish first."; done
   [ -n "$E6" ] && [ -n "$O6" ] || no "r6's two models are not where they should be: $W/kraken/r6/model_even and model_odd"
   [ -e "$LAB" ] || no "the labels are not there: $LAB  (cd $J/Jastrow-Notes && git pull)"
+  python3 build/audit/misprints.py "$LAB" || no "the list of the book's misprints is missing; it must be there"
   [ -e "$HOLD" ] || no "the list of the Greek test is missing: $HOLD"
   python3 -c "import kraken, scipy, numpy" || no "kraken's environment is not complete"
   python3 - "$W" "$LAB" <<'PY' || no "page images or line cuts are missing"
