@@ -821,6 +821,7 @@ for p_i, p in enumerate(pages):
         seg = src[k:src.find('<div class="e', k + 10) if src.find('<div class="e', k + 10) > 0 else len(src)]
         seg = re.sub(r'<span class="hw".*?</span>', "", seg, count=1)
         g = re.sub(r"\s+", " ", _html.unescape(TAG.sub("", seg))).strip()
+        g = re.sub(r"^\)\s*", "", g)      # the closing bracket of "X (Y)" stands after the headword's span
         if len(g) > 80:
             g = g[:80].rsplit(" ", 1)[0] + "\u2026"
         sef = cur.get(eid, {}).get("headword", "")

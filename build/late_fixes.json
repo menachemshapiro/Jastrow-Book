@@ -14172,7 +14172,7 @@
    "entry": "D00661",
    "line": "302-97",
    "card": "n600",
-   "head": "דִּיסְקַנְסְ (דיסגנים, דיסגניס, דיסקניס) m.",
+   "head": "דִּיסְקַנְסְ (דיסגנים, דיסגניס, דיסקניס)",
    "why": "The book, against the digital text: read on the scan, pp. 301-600 (26 Dec 2026), line 302:97."
   },
   {
@@ -30182,6 +30182,135 @@
    "old": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.50.19\">Targ. Y. II, Gen. L, 19</a> חַ",
    "new": "<a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Targum_Jerusalem,_Genesis.50.19\">Targ. Y. II Gen. L, 19</a> חַ",
    "why": "The book's shorter reference, which the Sefaria site had written out (kept in Jastrow-Notes, sefaria_changes.json; the user, 26 Dec 2026), line 488:36."
+  },
+  {
+   "page": "23",
+   "entry": "A00599",
+   "line": "A00599",
+   "card": "star",
+   "head": "*אוּזְיָא (אוּסְיָא)",
+   "why": "The star stands before the first form, at the start of the line, and there is no comma: seen on the scan (the user, 27 Dec 2026)."
+  },
+  {
+   "page": "52",
+   "entry": "A01369",
+   "line": "A01369",
+   "card": "star",
+   "head": "*אִינְגַּד (נגד)",
+   "why": "The star stands before the first form, at the start of the line, and there is no comma: seen on the scan (the user, 27 Dec 2026)."
+  },
+  {
+   "page": "53",
+   "entry": "A01397",
+   "line": "A01397",
+   "card": "star",
+   "head": "*אִיס (אס)",
+   "why": "The star stands before the first form, at the start of the line, and there is no comma: seen on the scan (the user, 27 Dec 2026)."
+  },
+  {
+   "page": "53",
+   "entry": "A01403",
+   "line": "A01403",
+   "card": "star",
+   "head": "*אִיסוֹפּוֹלִיטְיָיא (אספלטייא)",
+   "why": "The star stands before the first form, at the start of the line, and there is no comma: seen on the scan (the user, 27 Dec 2026)."
+  },
+  {
+   "page": "55",
+   "entry": "A01429",
+   "line": "A01429",
+   "card": "star",
+   "head": "*אִיסְטַטְיוֹן (אישטטיון)",
+   "why": "The star stands before the first form, at the start of the line, and there is no comma: seen on the scan (the user, 27 Dec 2026)."
+  },
+  {
+   "page": "55",
+   "entry": "A01460",
+   "line": "A01460",
+   "card": "star",
+   "head": "*אִיסְטְרִידָא (איסטדירא), אִיסְתְּ׳, אִצְטְ׳",
+   "why": "The star stands before the first form, at the start of the line, and there is no comma: seen on the scan (the user, 27 Dec 2026)."
+  },
+  {
+   "page": "56",
+   "entry": "A01497",
+   "line": "A01497",
+   "card": "star",
+   "head": "*אִיסְקוֹזוּת (אִיסקוֹזִית)",
+   "why": "The star stands before the first form, at the start of the line, and there is no comma: seen on the scan (the user, 27 Dec 2026)."
+  },
+  {
+   "page": "86",
+   "entry": "A02258",
+   "line": "A02258",
+   "card": "star",
+   "head": "*אֲנַנְקָתָא (אַנְקַקְתָּא)",
+   "why": "The star stands before the first form, at the start of the line, and there is no comma: seen on the scan (the user, 27 Dec 2026)."
+  },
+  {
+   "page": "88",
+   "entry": "A02296",
+   "line": "A02296",
+   "card": "star",
+   "head": "*אֶנְקְלוּמָא (אנקלומה)",
+   "why": "The star stands before the first form, at the start of the line, and there is no comma: seen on the scan (the user, 27 Dec 2026)."
+  },
+  {
+   "page": "94",
+   "entry": "A02456",
+   "line": "A02456",
+   "card": "star",
+   "head": "*אַסְכְּמָא (אסכמה)",
+   "why": "The star stands before the first form, at the start of the line, and there is no comma: seen on the scan (the user, 27 Dec 2026)."
+  },
+  {
+   "page": "96",
+   "entry": "A02516",
+   "line": "A02516",
+   "card": "star",
+   "head": "*אספר (ספיר)",
+   "why": "The star stands before the first form, at the start of the line, and there is no comma: seen on the scan (the user, 27 Dec 2026)."
+  },
+  {
+   "page": "100",
+   "entry": "A02620",
+   "line": "A02620",
+   "card": "star",
+   "head": "*אַפּוּלְיָא (אפיליא)",
+   "why": "The star stands before the first form, at the start of the line, and there is no comma: seen on the scan (the user, 27 Dec 2026)."
+  },
+  {
+   "page": "152",
+   "entry": "B00425",
+   "line": "B00425",
+   "card": "star",
+   "head": "*בָּזוֹזִיתָא (בָּזוֹנִיתָא)",
+   "why": "The star stands before the first form, at the start of the line, and there is no comma: seen on the scan (the user, 27 Dec 2026)."
+  },
+  {
+   "page": "239",
+   "entry": "C00765",
+   "line": "C00765",
+   "card": "star",
+   "head": "*גִּינִּין (גּונין)",
+   "why": "The star stands before the first form, at the start of the line, and there is no comma: seen on the scan (the user, 27 Dec 2026)."
+  },
+  {
+   "page": "535",
+   "entry": "I00475",
+   "line": "I00475",
+   "card": "star",
+   "head": "*טָלֵה (טֶלַה)",
+   "why": "The star stands before the first form, at the start of the line, and there is no comma: seen on the scan (the user, 27 Dec 2026)."
+  },
+  {
+   "page": "532",
+   "entry": "I00365",
+   "line": "532-4",
+   "card": "l6-532-4q",
+   "old": "—Pl. טִילְיִי. Koh.",
+   "new": "—Pl. טִילְוֵי. Koh.",
+   "why": "The book prints a vav with one short mark under it, a misprint for the tzere: so סִירְוָא, Pl. סִירְוֵי (p. 987). The user, 27 Dec 2026; in Jastrow-Notes, book_misprints.json. Not for training the readers."
   }
  ]
 }

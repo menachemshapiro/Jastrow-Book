@@ -1208,7 +1208,7 @@ async function showDD() {
     res.forEach(ri => {
       const r = S.hw[ri];
       ddItems.push({ t: "entry", v: r[0] });
-      html += '<div class="row" data-k="' + (ddItems.length - 1) + '"><span class="hwv" lang="he">' + esc(r[2].split("|").join(" ")) +
+      html += '<div class="row" data-k="' + (ddItems.length - 1) + '"><span class="hwv" lang="he">' + esc(listForms(r[2])) +
         '</span><span class="gl">' + esc(r[3]) + '</span><span class="pp">p. ' + esc(label(r[1])) + "</span></div>";
     });
     const wp = wherePage(q);
@@ -1389,6 +1389,11 @@ async function entryParts(id, near) {
   box.querySelectorAll("[data-c]").forEach(x => x.removeAttribute("data-c"));
   out.html = box.innerHTML;
   return out;
+}
+// a headword's forms as the search list shows them: one star, before the first form (on its left, as in the book)
+function listForms(w) {
+  const f = w.split("|").map(x => x.replace(/\*/g, "").trim()).filter(x => x && x !== ",").join(" ");
+  return f + (w.includes("*") ? "\u00a0*" : "");
 }
 function rdRow(id) { return S.hw ? S.hw.find(r => r[0] === id) : null; }
 function rdNeighbor(id, dir) {
