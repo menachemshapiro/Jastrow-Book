@@ -64,6 +64,11 @@ fi
 say() { echo "=== $1 ($(date '+%d %b %H:%M'))"; }
 aside() { [ -e "$1" ] && mv "$1" "$1-before-$NOW" && echo "an earlier, unfinished run is now $1-before-$NOW"; return 0; }
 export OMP_NUM_THREADS=5 MKL_NUM_THREADS=5
+# ketos, with its worker processes started by "fork". Since Python 3.14 the usual way on Linux is "forkserver", which hands
+# the worker one open file for every training line (about 14,800); systemd-inhibit lowers the limit to 1,024, and the
+# training died within seconds: "OSError: [Errno 24] Too many open files" (27 Dec 2026, 22:38). A higher limit is no cure:
+# forkserver can pass only some 250 files. r6 was trained on an older Python (fork).
+ketos() { python3 -c 'import multiprocessing, sys; multiprocessing.set_start_method("fork"); sys.argv[0] = "ketos"; from kraken.ketos import cli; cli()' "$@"; }
 # $1: folder  $2, $3: the models to start from  $4: learning rate  $5: most passes
 train() {
   ls "$1"/even/*.xml > "$1/even.lst"; ls "$1"/odd/*.xml > "$1/odd.lst"
