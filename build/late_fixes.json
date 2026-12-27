@@ -33349,6 +33349,158 @@
    "old": "<a class=\"x\" href=\"#E00702\">הַסְחוּס</a></span>",
    "new": "<a class=\"x\" href=\"#H01363\">חַסְחוּס</a>.</span>",
    "why": "The book, against the digital text (the user, review page, 27 Dec 2026, 18:20), line 359:39; checked on the scan."
+  },
+  {
+   "page": "14",
+   "entry": "A00337",
+   "line": "14-12",
+   "card": "blind",
+   "old": "</a>).). ",
+   "new": "</a>). ",
+   "why": "Standing twice in the digital text, once in the book (the user's rule of 26 Dec 2026; seen on the scan), line 14:12."
+  },
+  {
+   "page": "146",
+   "entry": "B00270",
+   "line": "146-74",
+   "card": "blind",
+   "old": "מוצק כלים read: נוסך",
+   "new": "מוצק כלים (read: נוסך",
+   "why": "The book, against the digital text: seen on the scan (second look at the lines that differed in order, 27 Dec 2026, evening), line 146:74."
+  },
+  {
+   "page": "149",
+   "entry": "B00338",
+   "line": "149-33",
+   "card": "blind",
+   "old": "(πυργίον, πύργος) burgus)",
+   "new": "(πυργίον, πύργος burgus)",
+   "why": "The book, against the digital text: seen on the scan (second look at the lines that differed in order, 27 Dec 2026, evening), line 149:33."
+  },
+  {
+   "page": "366",
+   "entry": "E00831",
+   "line": "366-13",
+   "card": "blind",
+   "old": "הִירְדּוּף</a> [",
+   "new": "הִירְדּוּף</a>) [",
+   "why": "The book, against the digital text: seen on the scan (second look at the lines that differed in order, 27 Dec 2026, evening), line 366:13."
+  },
+  {
+   "page": "369",
+   "entry": "",
+   "line": "369-0",
+   "card": "blind",
+   "old": "דמים</a>)) reception",
+   "new": "דמים</a>) reception",
+   "why": "Standing twice in the digital text, once in the book (the user's rule of 26 Dec 2026; seen on the scan), line 369:0."
+  },
+  {
+   "page": "425",
+   "entry": "H00179",
+   "line": "425-93",
+   "card": "blind",
+   "old": "<span class=\"nt\"> pl.). Targ. Is.",
+   "new": "<span class=\"nt\"> Targ. Is.",
+   "why": "Standing twice in the digital text, once in the book (the user's rule of 26 Dec 2026; seen on the scan), line 425:93."
+  },
+  {
+   "page": "420",
+   "entry": "H00085",
+   "line": "420-22",
+   "card": "blind",
+   "old": " I</a>. I.",
+   "new": " I</a>.",
+   "why": "Standing twice in the digital text, once in the book (the user's rule of 26 Dec 2026; seen on the scan), line 420:22."
+  },
+  {
+   "page": "345",
+   "entry": "E00377",
+   "line": "345-63",
+   "card": "blind",
+   "old": "Ib. Ib. 19.",
+   "new": "Ib. 19.",
+   "why": "Standing twice in the digital text, once in the book (the user's rule of 26 Dec 2026; seen on the scan), line 345:63."
+  },
+  {
+   "page": "550",
+   "entry": "I00712",
+   "line": "550-32",
+   "card": "blind",
+   "old": "דִין …",
+   "new": "… דִין",
+   "why": "The book, against the digital text: seen on the scan (second look at the lines that differed in order, 27 Dec 2026, evening), line 550:32."
+  },
+  {
+   "page": "469",
+   "entry": "H01073",
+   "line": "469-75",
+   "card": "blind",
+   "old": "to bore, hollow, pierce</i>, v. <a class=\"x\" href=\"#H01045\">חָלִיל</a>, <a class=\"x\" href=\"#H01076\">חָלָל I</a>. I.",
+   "new": "to bore, hollow, pierce</i>, v. <a class=\"x\" href=\"#H01045\">חָלִיל</a>, <a class=\"x\" href=\"#H01076\">חָלָל I</a>.",
+   "why": "Standing twice in the digital text, once in the book (the user's rule of 26 Dec 2026; seen on the scan), line 469:75."
+  },
+  {
+   "page": "487",
+   "entry": "H01370",
+   "line": "487-39",
+   "card": "blind",
+   "old": "חֲסוּדָה</a>, s. v. <a class=\"x\" href=\"#H01334\">חָסַד I</a>. I.",
+   "new": "חֲסוּדָה</a>, s. v. <a class=\"x\" href=\"#H01334\">חָסַד I</a>.",
+   "why": "Standing twice in the digital text, once in the book (the user's rule of 26 Dec 2026; seen on the scan), line 487:39."
+  },
+  {
+   "page": "545",
+   "entry": "I00619",
+   "line": "545-3",
+   "card": "blind",
+   "old": "<i>requirement</i>, v. <a class=\"x\" href=\"#I00193\">טוֹעַן</a> a. <a class=\"x\" href=\"#I00614\">טָעַן I</a>. I.",
+   "new": "<i>requirement</i>, v. <a class=\"x\" href=\"#I00193\">טוֹעַן</a> a. <a class=\"x\" href=\"#I00614\">טָעַן I</a>.",
+   "why": "Standing twice in the digital text, once in the book (the user's rule of 26 Dec 2026; seen on the scan), line 545:3."
+  },
+  {
+   "page": "236",
+   "entry": "C00679",
+   "line": "236-92",
+   "card": "blind",
+   "old": "גִּיזָּה, גִּזָּה</span> <span class=\"ss\"><span class=\"s\"><span class=\"d\">, f.",
+   "new": "גִּיזָּה, גִּזָּה</span> <span class=\"ss\"><span class=\"s\"><span class=\"d\"> f.",
+   "why": "The book has no comma after the headword: seen on the scan (27 Dec 2026, evening), line 236:92."
+  },
+  {
+   "page": "302",
+   "entry": "D00650",
+   "line": "302-37",
+   "card": "blind",
+   "old": "דִּינָר, דִּינָרָא, דִּינְרָא</span> <span class=\"ss\"><span class=\"s\"><span class=\"d\">, ch.",
+   "new": "דִּינָר, דִּינָרָא, דִּינְרָא</span> <span class=\"ss\"><span class=\"s\"><span class=\"d\"> ch.",
+   "why": "The book has no comma after the headword: seen on the scan (27 Dec 2026, evening), line 302:37."
+  },
+  {
+   "page": "169",
+   "entry": "B00784",
+   "line": "169-99",
+   "card": "blind",
+   "old": "בְּכִיָּה, בְּכִייָּה</span> <span class=\"ss\"><span class=\"s\"><span class=\"d\">, f. =",
+   "new": "בְּכִיָּה, בְּכִייָּה</span> <span class=\"ss\"><span class=\"s\"><span class=\"d\"> f. =",
+   "why": "The book has no comma after the headword: seen on the scan (27 Dec 2026, evening), line 169:99."
+  },
+  {
+   "page": "395",
+   "entry": "G00374",
+   "line": "395-12",
+   "card": "blind",
+   "head": "(זִימְרָא,) זִימְרָה",
+   "why": "The book, against the digital text: seen on the scan (second look at the lines that differed in order, 27 Dec 2026, evening), line 395:12."
+  },
+  {
+   "page": "531",
+   "entry": "I00339",
+   "line": "531-21",
+   "card": "blind",
+   "old": "Ar. s. v. ג׳ דלטייא׃ גרדנא or",
+   "new": "Ar. s. v. גרדנא: ג׳ דלטייא or",
+   "why": "The book, against the digital text: seen on the scan (second look at the lines that differed in order, 27 Dec 2026, evening), line 531:21."
   }
  ]
 }
