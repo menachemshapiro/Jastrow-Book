@@ -345,7 +345,7 @@ while(n=w.nextNode()){for(const m of n.data.matchAll(/[\\u05D0-\\u05EA]+/g)){r.s
         return pos
     L = {"%s-%s" % (l["page"], l["rank"]): l for l in lines}; out = []
     with sync_playwright() as p:
-        ch = next((x for x in ("/usr/bin/google-chrome", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome") if os.path.exists(x)), None)
+        ch = next((x for x in ("/usr/bin/google-chrome", "/snap/bin/chromium", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome") if os.path.exists(x)), None)
         b = p.chromium.launch(**({"executable_path": ch, "args": ["--no-sandbox"]} if ch else {})); g = b.new_page()
         g.set_content("<style>" + css + "</style><style>#a,#a *{white-space:pre!important;float:none!important;position:static!important;visibility:visible!important}"
                       "#a p,#a span,#a a,#a i,#a b,#a sup{display:inline!important}#a div.e{display:block!important}#a{columns:1!important;font-size:10px}</style><div id=a class=cols></div>")
@@ -391,7 +391,7 @@ def sheets(out, lines, scans, folder, kinds):
         if last[0] != p: last[:] = p, next((Image.open(io.BytesIO(z.read("p%04d.png" % p))).convert("L") for a, b, z in Z if a <= p <= b), None)
         return last[1]
     with sync_playwright() as p:
-        ch = next((x for x in ("/usr/bin/google-chrome", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome") if os.path.exists(x)), None)
+        ch = next((x for x in ("/usr/bin/google-chrome", "/snap/bin/chromium", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome") if os.path.exists(x)), None)
         b = p.chromium.launch(**({"executable_path": ch, "args": ["--no-sandbox"]} if ch else {})); g = b.new_page(viewport={"width": 1500, "height": 900})
         for kind in kinds:
             X = [x for x in out if x["kind"] == kind and x.get("id") in L]
