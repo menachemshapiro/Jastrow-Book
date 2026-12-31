@@ -42899,6 +42899,986 @@
    "old": "beg. משלח</span> … שיהיו נושאים מַשׂוֹאֵיהֶם",
    "new": "beg. </span><span class=\"h\">משלח … שיהיו נושאים מַשׂוֹאֵיהֶם</span>",
    "why": "Plain on the enlarged scan; the user, 30 Dec 2026: such things without asking (order of the Hebrew), line 849:73."
+  },
+  {
+   "page": "673",
+   "entry": "K01275",
+   "line": "673-82",
+   "card": "p900-blind",
+   "head": "כַּרְשִׁינָה I, (כַּרְשִׁינָא II)",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma after the headword), line 673:82."
+  },
+  {
+   "page": "793",
+   "entry": "M01604",
+   "line": "793-18",
+   "card": "p900-blind",
+   "head": "מַלְמֵלָה, (מַלְמֵלָא)",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma after the headword), line 793:18."
+  },
+  {
+   "page": "844",
+   "entry": "M02694",
+   "line": "844-4",
+   "card": "p900-blind",
+   "head": "מְרֵית, (מְרַת)",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma after the headword), line 844:4."
+  },
+  {
+   "page": "844",
+   "entry": "M02705",
+   "line": "844-46",
+   "card": "p900-blind",
+   "head": "מַרְכּוֹף, (מַרְכּוֹב)",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma after the headword), line 844:46."
+  },
+  {
+   "page": "759",
+   "entry": "M00857",
+   "line": "759-43",
+   "card": "p900-blind",
+   "head": "מחי, מָחָה, (מָחַח)",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma after the headword), line 759:43."
+  },
+  {
+   "page": "759",
+   "entry": "M00858",
+   "line": "759-101",
+   "card": "p900-blind",
+   "head": "מְחִי, מְחָא I, (מְחַח)",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma after the headword), line 759:101."
+  },
+  {
+   "page": "806",
+   "entry": "M01922",
+   "line": "806-73",
+   "card": "p900-blind",
+   "head": "מְסִימִיס, (מִיסְמֵס, מוּסְ׳)",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma after the headword), line 806:73."
+  },
+  {
+   "page": "874",
+   "entry": "N00156",
+   "line": "874-30",
+   "card": "p900-blind",
+   "head": "נְגִידָא III, (נְגִירָא, נְגִירָה)",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma after the headword), line 874:30."
+  },
+  {
+   "page": "669",
+   "entry": "K01198",
+   "line": "669-70",
+   "card": "p900-blind",
+   "head": "כַּרְכּוֹם II, (כַּרְקוֹם, כּוּרְכּ׳)",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma after the headword), line 669:70."
+  },
+  {
+   "page": "812",
+   "entry": "M02034",
+   "line": "812-26",
+   "card": "p900-blind",
+   "head": "מִסְּתָא, (מִסְתָּא), מִי׳",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma after the headword), line 812:26."
+  },
+  {
+   "page": "767",
+   "entry": "M00994",
+   "line": "767-2",
+   "card": "p900-blind",
+   "head": "מַטַּטְרוֹן, (מִיטַּ׳)",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma after the headword), line 767:2."
+  },
+  {
+   "page": "774",
+   "entry": "M01165",
+   "line": "774-2",
+   "card": "p900-blind",
+   "head": "מִילָּא II, מִלָּא, (מִלָּה)",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma after the headword), line 774:2."
+  },
+  {
+   "page": "856",
+   "entry": "M02927",
+   "line": "856-48",
+   "card": "p900-blind",
+   "head": "מִשְׁמְעָא, (מִשְׁמָעְיָא)",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma after the headword), line 856:48."
+  },
+  {
+   "page": "627",
+   "entry": "K00428",
+   "line": "627-59",
+   "card": "p900-blind",
+   "head": "כּוֹתָל, (כּוֹתֶל)",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma after the headword), line 627:59."
+  },
+  {
+   "page": "704",
+   "entry": "L00375",
+   "line": "704-99",
+   "card": "p900-blind",
+   "head": "לְחָשָׁא, (לְחִישָׁא, לְחִישָׁה)",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma after the headword), line 704:99."
+  },
+  {
+   "page": "838",
+   "entry": "M02559",
+   "line": "838-6",
+   "card": "p900-blind",
+   "head": "מָרָדְתָּא, (מָרְדֵתָא)",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma after the headword), line 838:6."
+  },
+  {
+   "page": "796",
+   "entry": "M01700",
+   "line": "796-72",
+   "card": "p900-blind",
+   "head": "מַנָּא, (מָנָא)",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma after the headword), line 796:72."
+  },
+  {
+   "page": "796",
+   "entry": "M01702",
+   "line": "796-74",
+   "card": "p900-blind",
+   "head": "מָנָא III, (מוֹנָא)",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma after the headword), line 796:74."
+  },
+  {
+   "page": "811",
+   "entry": "M02007",
+   "line": "811-22",
+   "card": "p900-blind",
+   "head": "מְסַר, (מָסַר) I",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma after the headword), line 811:22."
+  },
+  {
+   "page": "790",
+   "entry": "M01568",
+   "line": "790-56",
+   "card": "p900-blind",
+   "head": "מַלְיְתָא, מִלֵּיתָא, מִי׳, (מִלֵּתָא)",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma after the headword), line 790:56."
+  },
+  {
+   "page": "689",
+   "entry": "L00093",
+   "line": "689-79",
+   "card": "p900-blind",
+   "head": "לִבְלָר, לִבְלָרָא, (לַב׳), לִיבְ׳",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma after the headword), line 689:79."
+  },
+  {
+   "page": "728",
+   "entry": "M00171",
+   "line": "728-46",
+   "card": "p900-blind",
+   "head": "מָגֵיר, מָגֵירָא, (מָגֵר, מָגֵרָא), מָגוֹ׳",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma after the headword), line 728:46."
+  },
+  {
+   "page": "742",
+   "entry": "M00488",
+   "line": "742-56",
+   "card": "p900-blind",
+   "head": "מולגיה (מולגייה, מוליגא, מוליגיה)",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma), line 742:56."
+  },
+  {
+   "page": "608",
+   "entry": "K00055",
+   "line": "608-36",
+   "card": "p900-blind",
+   "head": "כְּבִישׁ m., כְּבִישָׁא, כְּבִישְׁתָּא",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (m., f., pl., or missing), line 608:36."
+  },
+  {
+   "page": "844",
+   "entry": "M02718",
+   "line": "844-75",
+   "card": "p900-blind",
+   "head": "מְרָמַם m., מְרַמְמָא",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (m., f., pl., or missing), line 844:75."
+  },
+  {
+   "page": "780",
+   "entry": "M01322",
+   "line": "780-25",
+   "card": "p900-blind",
+   "head": "מִית II m., מֵיתָא, מֵתָא I, מִיתָא",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (m., f., pl., or missing), line 780:25."
+  },
+  {
+   "page": "782",
+   "entry": "M01373",
+   "line": "782-32",
+   "card": "p900-blind",
+   "head": "מַכְחָלָא m., מַכְחַלְתָּא",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (m., f., pl., or missing), line 782:32."
+  },
+  {
+   "page": "745",
+   "entry": "M00556",
+   "line": "745-54",
+   "card": "p900-blind",
+   "head": "מוּעָד m., מוּעֶדֶת",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (m., f., pl., or missing), line 745:54."
+  },
+  {
+   "page": "763",
+   "entry": "M00923",
+   "line": "763-54",
+   "card": "p900-blind",
+   "head": "מַחֲצָל, pl. מַחֲצָלִים, מַחֲצָלִין",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (m., f., pl., or missing), line 763:54."
+  },
+  {
+   "page": "698",
+   "entry": "L00255",
+   "line": "698-0",
+   "card": "p900-blind",
+   "head": "לְוִיָּה, לְיִיָּיה II or לִוְיָה",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (m., f., pl., or missing), line 698:0."
+  },
+  {
+   "page": "755",
+   "entry": "M00765",
+   "line": "755-75",
+   "card": "p900-blind",
+   "head": "מַזְלֵג or מִזְלָג",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (m., f., pl., or missing), line 755:75."
+  },
+  {
+   "page": "854",
+   "entry": "M02904",
+   "line": "854-71",
+   "card": "p900-blind",
+   "head": "מַשְׁכָּן or מַשְׁכֹּן",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (m., f., pl., or missing), line 854:71."
+  },
+  {
+   "page": "877",
+   "entry": "N00198",
+   "line": "877-0",
+   "card": "p900-blind",
+   "head": "נֵד or נֹד",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (m., f., pl., or missing), line 877:0."
+  },
+  {
+   "page": "785",
+   "entry": "M01464",
+   "line": "785-92",
+   "card": "p900-blind",
+   "head": "מְלֹא h., מְלָא",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (m., f., pl., or missing), line 785:92."
+  },
+  {
+   "page": "788",
+   "entry": "M01522",
+   "line": "788-74",
+   "card": "p900-blind",
+   "head": "מְלַח II, Pa. מַלֵּחַ",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (m., f., pl., or missing), line 788:74."
+  },
+  {
+   "page": "763",
+   "entry": "M00915",
+   "line": "763-19",
+   "card": "p900-blind",
+   "head": "מַחְפֵּרָה (or מַחְפֶּרֶת)",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (m., f., pl., or missing), line 763:19."
+  },
+  {
+   "page": "721",
+   "entry": "M00010",
+   "line": "721-61",
+   "card": "p900-blind",
+   "head": "*מָאוּז (or מַאוָז)",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (m., f., pl., or missing), line 721:61."
+  },
+  {
+   "page": "844",
+   "entry": "M02720",
+   "line": "844-83",
+   "card": "p900-blind",
+   "old": "ַמְצָא",
+   "new": "ַמְצָא,",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma), line 844:83."
+  },
+  {
+   "page": "665",
+   "entry": "K01126",
+   "line": "665-41",
+   "card": "p900-blind",
+   "old": "סא</span> ",
+   "new": "סא</span>,",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma), line 665:41."
+  },
+  {
+   "page": "820",
+   "entry": "M02206",
+   "line": "820-82",
+   "card": "p900-blind",
+   "old": "ַת</span> ",
+   "new": "ַת</span>,",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma), line 820:82."
+  },
+  {
+   "page": "739",
+   "entry": "M00414",
+   "line": "739-4",
+   "card": "p900-blind",
+   "old": "ה</span> <span class=\"pos\"> m.",
+   "new": "ה</span> <span class=\"pos\"> m.,",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma), line 739:4."
+  },
+  {
+   "page": "783",
+   "entry": "M01413",
+   "line": "783-68",
+   "card": "p900-blind",
+   "old": "—(",
+   "new": "—[",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a bracket), line 783:68."
+  },
+  {
+   "page": "793",
+   "entry": "M01614",
+   "line": "793-46",
+   "card": "p900-blind",
+   "old": " <span class=\"lr\">same",
+   "new": " <span class=\"lr\">same.",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a stop), line 793:46."
+  },
+  {
+   "page": "817",
+   "entry": "M02126",
+   "line": "817-6",
+   "card": "p900-blind",
+   "old": " <span class=\"lr\">same",
+   "new": " <span class=\"lr\">same.",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a stop), line 817:6."
+  },
+  {
+   "page": "750",
+   "entry": "M00641",
+   "line": "750-0",
+   "card": "p900-blind",
+   "old": "ג</span> <span class=\"lk\"> ch. </span><span class=\"lr\">same",
+   "new": "ג</span> <span class=\"lk\"> ch. </span><span class=\"lr\">same;",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a mark), line 750:0."
+  },
+  {
+   "page": "601",
+   "entry": "J00694",
+   "line": "601-2",
+   "card": "p900-blind",
+   "old": "ָב",
+   "new": "ָב.",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a stop), line 601:2."
+  },
+  {
+   "page": "654",
+   "entry": "K00942",
+   "line": "654-78",
+   "card": "p900-blind",
+   "old": "גְיָא",
+   "new": "גְיָא.",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a stop), line 654:78."
+  },
+  {
+   "page": "607",
+   "entry": "K00037",
+   "line": "607-56",
+   "card": "p900-blind",
+   "old": "14<sup>a",
+   "new": "14<sup>a.",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a stop), line 607:56."
+  },
+  {
+   "page": "669",
+   "entry": "K01187",
+   "line": "669-2",
+   "card": "p900-blind",
+   "old": "ָּרַךְ</a>)",
+   "new": "ָּרַךְ</a>).",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a stop), line 669:2."
+  },
+  {
+   "page": "813",
+   "entry": "M02059",
+   "line": "813-25",
+   "card": "p900-blind",
+   "old": "00<sup>b",
+   "new": "00<sup>b.",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a stop), line 813:25."
+  },
+  {
+   "page": "727",
+   "entry": "M00144",
+   "line": "727-46",
+   "card": "p900-blind",
+   "old": "38<sup>d",
+   "new": "38<sup>d.",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a stop), line 727:46."
+  },
+  {
+   "page": "758",
+   "entry": "M00828",
+   "line": "758-31",
+   "card": "p900-blind",
+   "old": "a <i>maḥol",
+   "new": "a <i>maḥol.",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a stop), line 758:31."
+  },
+  {
+   "page": "603",
+   "entry": "J00720",
+   "line": "603-60",
+   "card": "p900-blind",
+   "old": "38<sup>b",
+   "new": "38<sup>b.",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a stop), line 603:60."
+  },
+  {
+   "page": "742",
+   "entry": "M00497",
+   "line": "742-82",
+   "card": "p900-blind",
+   "old": "ַאי",
+   "new": "ַאי.",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a stop), line 742:82."
+  },
+  {
+   "page": "801",
+   "entry": "M01784",
+   "line": "801-22",
+   "card": "p900-blind",
+   "old": "ַכָּיָיה",
+   "new": "ַכָּיָיה.",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a stop), line 801:22."
+  },
+  {
+   "page": "822",
+   "entry": "M02249",
+   "line": "822-14",
+   "card": "p900-blind",
+   "old": "b</sup></a>, sq",
+   "new": "b</sup></a>, sq.",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a stop), line 822:14."
+  },
+  {
+   "page": "758",
+   "entry": "M00841",
+   "line": "758-78",
+   "card": "p900-blind",
+   "old": " acc",
+   "new": " acc.",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a stop), line 758:78."
+  },
+  {
+   "page": "833",
+   "entry": "M02456",
+   "line": "833-21",
+   "card": "p900-blind",
+   "old": "ar,",
+   "new": "ar;",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a mark), line 833:21."
+  },
+  {
+   "page": "789",
+   "entry": "M01530",
+   "line": "789-14",
+   "card": "p900-blind",
+   "old": "2</a>),",
+   "new": "2</a>);",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a mark), line 789:14."
+  },
+  {
+   "page": "825",
+   "entry": "M02306",
+   "line": "825-29",
+   "card": "p900-blind",
+   "old": "ns),",
+   "new": "ns);",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a mark), line 825:29."
+  },
+  {
+   "page": "775",
+   "entry": "M01204",
+   "line": "775-89",
+   "card": "p900-blind",
+   "old": "9</a>,",
+   "new": "9</a>;",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a mark), line 775:89."
+  },
+  {
+   "page": "721",
+   "entry": "M00003",
+   "line": "721-30",
+   "card": "p900-blind",
+   "old": "<span class=\"lr\"><a class=\"x\" href=\"#M00340\">מָה",
+   "new": "<span class=\"lr\"><a class=\"x\" href=\"#M00340\">מָה,",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma), line 721:30."
+  },
+  {
+   "page": "789",
+   "entry": "M01543",
+   "line": "789-63",
+   "card": "p900-blind",
+   "old": "<a class=\"x\" href=\"#M01165\">מָלֵא",
+   "new": "<a class=\"x\" href=\"#M01165\">מָלֵא,",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma), line 789:63."
+  },
+  {
+   "page": "638",
+   "entry": "K00665",
+   "line": "638-49",
+   "card": "p900-blind",
+   "old": "<span class=\"lr\">same",
+   "new": "<span class=\"lr\">same,",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma), line 638:49."
+  },
+  {
+   "page": "799",
+   "entry": "M01758",
+   "line": "799-4",
+   "card": "p900-blind",
+   "old": "ֹחַ",
+   "new": "ֹחַ,",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma), line 799:4."
+  },
+  {
+   "page": "799",
+   "entry": "M01764",
+   "line": "799-50",
+   "card": "p900-blind",
+   "old": "<span class=\"lr\"><a class=\"x\" href=\"#M01759\">מִנְחָה",
+   "new": "<span class=\"lr\"><a class=\"x\" href=\"#M01759\">מִנְחָה,",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma), line 799:50."
+  },
+  {
+   "page": "808",
+   "entry": "M01963",
+   "line": "808-79",
+   "card": "p900-blind",
+   "old": "<div class=\"e\" id=\"M01963\"><p class=\"ep\"><span class=\"hw\" lang=\"he\" dir=\"rtl\">מַסְמֵס</span> <span class=\"lk\"> ch. </span><span class=\"lr\">same",
+   "new": "<div class=\"e\" id=\"M01963\"><p class=\"ep\"><span class=\"hw\" lang=\"he\" dir=\"rtl\">מַסְמֵס</span> <span class=\"lk\"> ch. </span><span class=\"lr\">same,",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma), line 808:79."
+  },
+  {
+   "page": "808",
+   "entry": "M01965",
+   "line": "808-101",
+   "card": "p900-blind",
+   "old": "<div class=\"e\" id=\"M01965\"><p class=\"ep\"><span class=\"hw\" lang=\"he\" dir=\"rtl\">מַסְמֵס</span> <span class=\"lk\"> ch. </span><span class=\"lr\">same",
+   "new": "<div class=\"e\" id=\"M01965\"><p class=\"ep\"><span class=\"hw\" lang=\"he\" dir=\"rtl\">מַסְמֵס</span> <span class=\"lk\"> ch. </span><span class=\"lr\">same,",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma), line 808:101."
+  },
+  {
+   "page": "775",
+   "entry": "M01203",
+   "line": "775-84",
+   "card": "p900-blind",
+   "old": "ַאֲמַר",
+   "new": "ַאֲמַר,",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma), line 775:84."
+  },
+  {
+   "page": "611",
+   "entry": "K00086",
+   "line": "611-72",
+   "card": "p900-blind",
+   "old": "<a class=\"x\" href=\"#K00081\">כֶּבֶשׁ",
+   "new": "<a class=\"x\" href=\"#K00081\">כֶּבֶשׁ,",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma), line 611:72."
+  },
+  {
+   "page": "862",
+   "entry": "M03073",
+   "line": "862-57",
+   "card": "p900-blind",
+   "old": "ל II",
+   "new": "ל II,",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma), line 862:57."
+  },
+  {
+   "page": "823",
+   "entry": "M02283",
+   "line": "823-74",
+   "card": "p900-blind",
+   "old": "<a class=\"x\" href=\"#M02281\">מְצוּדָה",
+   "new": "<a class=\"x\" href=\"#M02281\">מְצוּדָה,",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a comma), line 823:74."
+  },
+  {
+   "page": "756",
+   "entry": "M00790",
+   "line": "756-83",
+   "card": "p900-blind",
+   "old": " h. ",
+   "new": " h. a. ch.",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (h. a. ch. missing), line 756:83."
+  },
+  {
+   "page": "844",
+   "entry": "M02697",
+   "line": "844-12",
+   "card": "p900-blind",
+   "old": "- ",
+   "new": "",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a stray dash), line 844:12."
+  },
+  {
+   "page": "832",
+   "entry": "M02444",
+   "line": "832-56",
+   "card": "p900-blind",
+   "old": "- ",
+   "new": "",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a stray dash), line 832:56."
+  },
+  {
+   "page": "605",
+   "entry": "J00749",
+   "line": "605-36",
+   "card": "p900-blind",
+   "old": "1</a> י׳",
+   "new": "1</a> י׳ ",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a space), line 605:36."
+  },
+  {
+   "page": "613",
+   "entry": "K00118",
+   "line": "613-19",
+   "card": "p900-blind",
+   "old": "ככ׳ של",
+   "new": "ככ׳ של ",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a space), line 613:19."
+  },
+  {
+   "page": "614",
+   "entry": "K00151",
+   "line": "614-72",
+   "card": "p900-blind",
+   "old": "הכ׳",
+   "new": "הכ׳ ",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a space), line 614:72."
+  },
+  {
+   "page": "618",
+   "entry": "K00238",
+   "line": "618-43",
+   "card": "p900-blind",
+   "old": "o</i> ",
+   "new": "o</i>",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a space), line 618:43."
+  },
+  {
+   "page": "621",
+   "entry": "K00296",
+   "line": "621-86",
+   "card": "p900-blind",
+   "old": "לשבת",
+   "new": "לשבת ",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a space), line 621:86."
+  },
+  {
+   "page": "624",
+   "entry": "K00338",
+   "line": "624-10",
+   "card": "p900-blind",
+   "old": "f <i>a",
+   "new": "f <i>a ",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a space), line 624:10."
+  },
+  {
+   "page": "630",
+   "entry": "K00486",
+   "line": "630-83",
+   "card": "p900-blind",
+   "old": "ִּי ",
+   "new": "ִּי",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a space), line 630:83."
+  },
+  {
+   "page": "650",
+   "entry": "K00865",
+   "line": "650-48",
+   "card": "p900-blind",
+   "old": "של",
+   "new": "של ",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a space), line 650:48."
+  },
+  {
+   "page": "672",
+   "entry": "K01245",
+   "line": "672-50",
+   "card": "p900-blind",
+   "old": "ֵי ",
+   "new": "ֵי",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a space), line 672:50."
+  },
+  {
+   "page": "679",
+   "entry": "K01340",
+   "line": "679-43",
+   "card": "p900-blind",
+   "old": "מא דכ׳",
+   "new": "מא דכ׳ ",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a space), line 679:43."
+  },
+  {
+   "page": "692",
+   "entry": "L00131",
+   "line": "692-64",
+   "card": "p900-blind",
+   "old": "רו",
+   "new": "רו ",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a space), line 692:64."
+  },
+  {
+   "page": "720",
+   "entry": "L00705",
+   "line": "720-22",
+   "card": "p900-blind",
+   "old": "6</a>) ל׳",
+   "new": "6</a>) ל׳ ",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a space), line 720:22."
+  },
+  {
+   "page": "753",
+   "entry": "M00717",
+   "line": "753-63",
+   "card": "p900-blind",
+   "old": "י מ׳",
+   "new": "י מ׳ ",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a space), line 753:63."
+  },
+  {
+   "page": "786",
+   "entry": "M01467",
+   "line": "786-2",
+   "card": "p900-blind",
+   "old": "יס",
+   "new": "יס ",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a space), line 786:2."
+  },
+  {
+   "page": "840",
+   "entry": "M02625",
+   "line": "840-84",
+   "card": "p900-blind",
+   "old": " לא",
+   "new": " לא ",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a space), line 840:84."
+  },
+  {
+   "page": "845",
+   "entry": "M02725",
+   "line": "845-7",
+   "card": "p900-blind",
+   "old": "מׄו ",
+   "new": "מׄו",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a space), line 845:7."
+  },
+  {
+   "page": "874",
+   "entry": "N00159",
+   "line": "874-44",
+   "card": "p900-blind",
+   "old": "פה נ׳",
+   "new": "פה נ׳ ",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a space), line 874:44."
+  },
+  {
+   "page": "601",
+   "entry": "J00700",
+   "line": "601-74",
+   "card": "p900-blind",
+   "old": "ǎ",
+   "new": "ă",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (an accent), line 601:74."
+  },
+  {
+   "page": "896",
+   "entry": "N00510",
+   "line": "896-7",
+   "card": "p900-blind",
+   "old": "ã",
+   "new": "ă",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (an accent), line 896:7."
+  },
+  {
+   "page": "861",
+   "entry": "M03047",
+   "line": "861-81",
+   "card": "p900-blind",
+   "old": "Ṇ",
+   "new": "N",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a speck), line 861:81."
+  },
+  {
+   "page": "832",
+   "entry": "M02452",
+   "line": "832-89",
+   "card": "p900-blind",
+   "old": "g the s",
+   "new": "g the S",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a capital), line 832:89."
+  },
+  {
+   "page": "687",
+   "entry": "L00039",
+   "line": "687-39",
+   "card": "p900-blind",
+   "old": "t. P",
+   "new": "t. p",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a capital), line 687:39."
+  },
+  {
+   "page": "792",
+   "entry": "M01580",
+   "line": "792-8",
+   "card": "p900-blind",
+   "old": "׳, <i>P",
+   "new": "׳, <i>p",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a capital), line 792:8."
+  },
+  {
+   "page": "697",
+   "entry": "L00247",
+   "line": "697-52",
+   "card": "p900-blind",
+   "old": "EX",
+   "new": "Ex",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a capital), line 697:52."
+  },
+  {
+   "page": "743",
+   "entry": "M00512",
+   "line": "743-26",
+   "card": "p900-blind",
+   "old": "  v",
+   "new": "  V",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a capital), line 743:26."
+  },
+  {
+   "page": "675",
+   "entry": "K01303",
+   "line": "675-98",
+   "card": "p900-blind",
+   "old": "—v",
+   "new": "—V",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a capital), line 675:98."
+  },
+  {
+   "page": "627",
+   "entry": "K00413",
+   "line": "627-8",
+   "card": "p900-blind",
+   "old": "—v",
+   "new": "—V",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a capital), line 627:8."
+  },
+  {
+   "page": "762",
+   "entry": "M00905",
+   "line": "762-89",
+   "card": "p900-blind",
+   "old": "  v",
+   "new": "  V",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a capital), line 762:89."
+  },
+  {
+   "page": "615",
+   "entry": "K00166",
+   "line": "615-85",
+   "card": "p900-blind",
+   "old": "—v",
+   "new": "—V",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a capital), line 615:85."
+  },
+  {
+   "page": "605",
+   "entry": "K00003",
+   "line": "605-90",
+   "card": "p900-blind",
+   "old": "—v",
+   "new": "—V",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a capital), line 605:90."
+  },
+  {
+   "page": "675",
+   "entry": "K01285",
+   "line": "675-4",
+   "card": "p900-blind",
+   "old": "</a>, V",
+   "new": "</a>, v",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a small letter), line 675:4."
+  },
+  {
+   "page": "757",
+   "entry": "M00819",
+   "line": "757-94",
+   "card": "p900-blind",
+   "old": " of Mah",
+   "new": " of Maḥ",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (the dot under ḥ), line 757:94."
+  },
+  {
+   "page": "757",
+   "entry": "M00821",
+   "line": "757-98",
+   "card": "p900-blind",
+   "old": "Mah",
+   "new": "Maḥ",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (the dot under ḥ), line 757:98."
+  },
+  {
+   "page": "851",
+   "entry": "M02856",
+   "line": "851-64",
+   "card": "p900-blind",
+   "old": "hh",
+   "new": "hḥ",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (the dot under ḥ), line 851:64."
+  },
+  {
+   "page": "851",
+   "entry": "M02852",
+   "line": "851-34",
+   "card": "p900-blind",
+   "old": "<span class=\"d\"> *<b>משחביב</b> <a",
+   "new": "<span class=\"d\"> <b>משחביב</b>, <a",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a raised letter), line 851:34."
+  },
+  {
+   "page": "717",
+   "entry": "L00676",
+   "line": "717-61",
+   "card": "p900-blind",
+   "old": "Taan. 7a</a>",
+   "new": "Taan. 7<sup>a</sup></a>",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a raised letter), line 717:61."
+  },
+  {
+   "page": "742",
+   "entry": "M00488",
+   "line": "742-56",
+   "card": "p900-blind",
+   "old": "<span class=\"d\">) <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Vayikra_Rabbah.12.3\"",
+   "new": "<span class=\"d\">, <a class=\"r\" target=\"_blank\" rel=\"noopener\" href=\"https://www.sefaria.org/Vayikra_Rabbah.12.3\"",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (a raised letter), line 742:56."
+  },
+  {
+   "page": "763",
+   "entry": "M00915",
+   "line": "763-19",
+   "card": "p900-blind",
+   "old": "<span class=\"d\">) f. (",
+   "new": "<span class=\"d\"> f. (",
+   "why": "Plain on the enlarged scan, found by the blind reading of every line, 31 Dec 2026; such things without asking (m., f., pl., or missing), line 763:19."
   }
  ]
 }
