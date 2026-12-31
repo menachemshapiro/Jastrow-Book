@@ -565,7 +565,7 @@ APART = "\ue001"        # set by a correction between a word and its bracket tha
 LATE, LATE_SEARCH = {}, {}
 for fx in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "late_fixes.json"), encoding="utf-8"))["records"]:
     LATE.setdefault(fx["page"], []).append(fx)
-    if fx.get("search"): LATE_SEARCH[fx["entry"]] = fx["head"]
+    if fx.get("search"): LATE_SEARCH[fx["entry"]] = fx["search"] if isinstance(fx["search"], str) else fx["head"]   # a text: all the forms, where "head" is only a part of the headword
 for p in pages:
     todo = LATE.pop(p["id"], [])
     if not todo: continue
